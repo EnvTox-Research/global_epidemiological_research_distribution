@@ -1,0 +1,683 @@
+node_id	node_type	category	system	association_degree	total_evidence	log_node_degree
+P-Nitrophenol	Chemical	Pesticide metabolite		1	18	0.3010299956639812
+Ethylbenzene	Chemical	Volatile organic compounds(VOC)		5	10	0.7781512503836436
+Styrene	Chemical	Volatile organic compounds(VOC)		6	20	0.8450980400142568
+Nitrogen oxide	Chemical	Ambient air pollutants		1	1	0.3010299956639812
+Trichloramine	Chemical	Disinfection by-products (DBPs)		1	1	0.3010299956639812
+O3	Chemical	Ambient air pollutants		45	338	1.662757831681574
+Radon	Chemical	Ambient air pollutants		3	11	0.6020599913279624
+Triclocarban	Chemical	Antimicrobial agents		1	1	0.3010299956639812
+Malathion dicarboxylic acid	Chemical	Pesticide metabolite		2	19	0.47712125471966244
+NO	Chemical	Ambient air pollutants		8	11	0.9542425094393249
+NO2	Chemical	Ambient air pollutants		60	551	1.7853298350107671
+Microcystin-LR	Chemical	Biotoxins		1	8	0.3010299956639812
+Petroleum Oil	Chemical	Others		1	1	0.3010299956639812
+Heptachlor epoxide	Chemical	Organochlorines(OCPs)		3	4	0.6020599913279624
+Endosulfan sulfate	Chemical	Organochlorines(OCPs)		1	1	0.3010299956639812
+N-acetyl-S-(N-methylcarbamoyl)cysteine	Chemical	Pesticide metabolite		1	1	0.3010299956639812
+Mesotrione	Chemical	Pesticides – Herbicide		1	2	0.3010299956639812
+p-Xylene	Chemical	Volatile organic compounds(VOC)		2	7	0.47712125471966244
+p-Dichlorobenzene	Chemical	Volatile organic compounds(VOC)		2	2	0.47712125471966244
+1,3-Butadiene	Chemical	Volatile organic compounds(VOC)		2	7	0.47712125471966244
+Risperidone	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+1,2-Dichloroethane	Chemical	Volatile organic compounds(VOC)		2	2	0.47712125471966244
+Acrylonitrile	Chemical	Volatile organic compounds(VOC)		2	11	0.47712125471966244
+DBuP	Chemical	Phthalates(PAEs)		2	2	0.47712125471966244
+Glyphosate	Chemical	Pesticides – Herbicide		7	14	0.9030899869919435
+m-Xylene	Chemical	Volatile organic compounds(VOC)		1	6	0.3010299956639812
+Melamine	Chemical	Industrial chemicals		2	2	0.47712125471966244
+Toluene	Chemical	Volatile organic compounds(VOC)		8	15	0.9542425094393249
+Toluene/xylene	Chemical	Volatile organic compounds(VOC)		1	1	0.3010299956639812
+Perfluorohexane sulfonate	Chemical	PFAS		2	3	0.47712125471966244
+Hexane	Chemical	Volatile organic compounds(VOC)		3	8	0.6020599913279624
+Cyclohexane	Chemical	Volatile organic compounds(VOC)		1	6	0.3010299956639812
+Atorvastatin	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Dimethylthiophosphate	Chemical	Pesticide metabolite		1	1	0.3010299956639812
+Freon	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Nicosulfuron	Chemical	Pesticides – Herbicide		1	2	0.3010299956639812
+Dicarboximide	Chemical	Pesticides – Fungicide		1	1	0.3010299956639812
+Propoxur	Chemical	Pesticides – Insecticide		1	1	0.3010299956639812
+Propene	Chemical	Volatile organic compounds(VOC)		1	6	0.3010299956639812
+Endosulfan	Chemical	Organochlorines(OCPs)		2	6	0.47712125471966244
+Dicofol	Chemical	Organochlorines(OCPs)		1	1	0.3010299956639812
+Aldicarb	Chemical	Pesticides – Insecticide		3	3	0.6020599913279624
+Tetrafluoroethylene	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Aflatoxin B1	Chemical	Biotoxins		2	29	0.47712125471966244
+PBDE-209	Chemical	Brominated flame retardants(BFR)		1	1	0.3010299956639812
+Fumonisin B1	Chemical	Biotoxins		1	11	0.3010299956639812
+Aflatoxin	Chemical	Biotoxins		1	4	0.3010299956639812
+Di(2-ethylhexyl) phthalate	Chemical	Phthalates(PAEs)		2	4	0.47712125471966244
+Hydroxychloroquine	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Homomethyl salicylate	Chemical	Pesticides – Other		1	2	0.3010299956639812
+Hexachlorobenzene	Chemical	Organochlorines(OCPs)		9	47	1.0
+Ethylparaben	Chemical	Antimicrobial agents		2	2	0.47712125471966244
+1,2-Dihydroxybenzene	Chemical	Industrial chemicals		1	1	0.3010299956639812
+2,4-Dichlorophenol	Chemical	Industrial chemicals		7	10	0.9030899869919435
+PFHpA	Chemical	PFAS		2	12	0.47712125471966244
+2,4-Dinitrotoluene	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Malathion	Chemical	Pesticides – Insecticide		9	18	1.0
+4-CCT	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Simazine	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Rimsulfuron	Chemical	Pesticides – Herbicide		1	2	0.3010299956639812
+Maleic hydrazide	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Paraldehyde	Chemical	Industrial chemicals		1	1	0.3010299956639812
+2,2′-Thiodiacetic acid	Chemical	Industrial chemicals		2	2	0.47712125471966244
+N-decane	Chemical	Volatile organic compounds(VOC)		2	2	0.47712125471966244
+Carbon dioxide	Chemical	Ambient air pollutants		2	3	0.47712125471966244
+Dibromochloromethane	Chemical	Disinfection by-products (DBPs)		9	17	1.0
+Maneb	Chemical	Pesticides – Fungicide		1	1	0.3010299956639812
+Chloramine	Chemical	Disinfection by-products (DBPs)		2	2	0.47712125471966244
+Pyrene	Chemical	Phthalates(PAEs)		3	4	0.6020599913279624
+Terbufos	Chemical	Pesticides – Insecticide		9	18	1.0
+2,4-Dihydroxybenzophenone	Chemical	Industrial chemicals		1	2	0.3010299956639812
+Benzophenone-3	Chemical	Bisphenols and analogues		6	7	0.8450980400142568
+Mono-n-butyl phthalate	Chemical	Phthalates(PAEs)		11	30	1.0791812460476249
+Dibenzothiophene	Chemical	Industrial chemicals		1	1	0.3010299956639812
+HFPO-DA	Chemical	PFAS		1	5	0.3010299956639812
+Olanzapine	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Captan	Chemical	Pesticides – Fungicide		3	3	0.6020599913279624
+Chloramben	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Xylene	Chemical	Volatile organic compounds(VOC)		4	4	0.6989700043360189
+Asbestos	Chemical	Industrial chemicals		6	25	0.8450980400142568
+Carbon Black	Chemical	Industrial chemicals		4	4	0.6989700043360189
+N,N-Diethyl-m-toluamide	Chemical	Pesticides – Other		1	2	0.3010299956639812
+2-Hydroxynaphthalene	Chemical	Industrial chemicals		4	9	0.6989700043360189
+Repaglinide	Chemical	Pharmaceuticals		1	8	0.3010299956639812
+Phosphonicacid	Chemical	Industrial chemicals		1	1	0.3010299956639812
+2-Aminobenzothiazole	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Thiram	Chemical	Pesticides – Fungicide		2	2	0.47712125471966244
+Mono(carboxynonyl) phthalate	Chemical	Phthalates(PAEs)		2	2	0.47712125471966244
+Sildenafil	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Octylphenol	Chemical	Industrial chemicals		1	1	0.3010299956639812
+MeFOSAA	Chemical	PFAS		2	2	0.47712125471966244
+Isoxaflutole	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Strobin	Chemical	Pesticides – Fungicide		2	2	0.47712125471966244
+Bis(2-butoxyethyl) phosphate	Chemical	Industrial chemicals		1	2	0.3010299956639812
+Chlordecone	Chemical	Organochlorines(OCPs)		1	1	0.3010299956639812
+N-acetyl-S-(n-propyl)-L-cysteine	Chemical	Industrial chemicals		2	2	0.47712125471966244
+(2R)-2-acetamido-3-(3,4-dihydroxybutylsulfanyl)propanoic acid	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Interferon beia-1a	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Cerivastatin	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Cloransulam-methyl	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+PBDE-17	Chemical	Brominated flame retardants(BFR)		1	1	0.3010299956639812
+bisphenol AF	Chemical	Bisphenols and analogues		1	9	0.3010299956639812
+Nitrate	Chemical	Ambient air pollutants		5	16	0.7781512503836436
+Talc	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Silica	Chemical	Industrial chemicals		7	89	0.9030899869919435
+Pregabalin	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Chlorate	Chemical	Disinfection by-products (DBPs)		3	4	0.6020599913279624
+Isolan	Chemical	Biotoxins		2	8	0.47712125471966244
+3-Hydroxyphenanthrene	Chemical	Industrial chemicals		1	6	0.3010299956639812
+Imiglucerase	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Ritonavir	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Carbofuran	Chemical	Pesticides – Insecticide		6	43	0.8450980400142568
+Ibuprofen	Chemical	Pharmaceuticals		3	3	0.6020599913279624
+4,4'-(1-Phenylethylidene)bisphenol	Chemical	Bisphenols and analogues		1	9	0.3010299956639812
+3,6-Dimethylphenanthrene	Chemical	PAHs		1	1	0.3010299956639812
+Trifluralin	Chemical	Pesticides – Herbicide		4	5	0.6989700043360189
+Alachlor	Chemical	Pesticides – Herbicide		6	13	0.8450980400142568
+Trivalent Chromium	Chemical	Heavy metals / Metalloids		1	1	0.3010299956639812
+Methyl tert-butyl ether	Chemical	Volatile organic compounds(VOC)		1	6	0.3010299956639812
+Methomyl	Chemical	Pesticides – Insecticide		4	10	0.6989700043360189
+9-Hydroxyfluorene	Chemical	Industrial chemicals		1	6	0.3010299956639812
+Bromoxynil	Chemical	Pesticides – Herbicide		3	3	0.6020599913279624
+Pyridazinone	Chemical	Industrial chemicals		2	3	0.47712125471966244
+Clopyralid	Chemical	Pesticides – Herbicide		1	2	0.3010299956639812
+4'-Methyl-epigallocatechin	Chemical	Biotoxins		1	18	0.3010299956639812
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Chemical	Organochlorines(OCPs)		15	24	1.2041199826559248
+Rituximab	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Perfluorooctane sulfonate	Chemical	PFAS		12	31	1.1139433523068367
+Benomyl	Chemical	Pesticides – Fungicide		2	2	0.47712125471966244
+PBDE-85	Chemical	Brominated flame retardants(BFR)		1	1	0.3010299956639812
+Hexavalent Chromium	Chemical	Heavy metals / Metalloids		1	9	0.3010299956639812
+Albuterol	Chemical	Pharmaceuticals		2	2	0.47712125471966244
+PBDE-66	Chemical	Brominated flame retardants(BFR)		1	1	0.3010299956639812
+2,2′,4,4′,6-Pentabromodiphenyl ether	Chemical	Brominated flame retardants(BFR)		3	10	0.6020599913279624
+PBDE-183	Chemical	Brominated flame retardants(BFR)		2	3	0.47712125471966244
+Chlorothalonil	Chemical	Pesticides – Fungicide		3	3	0.6020599913279624
+Benzo(g,h,i)perylene	Chemical	PAHs		1	1	0.3010299956639812
+Atrazine	Chemical	Pesticides – Herbicide		8	12	0.9542425094393249
+Dicamba	Chemical	Pesticides – Herbicide		6	28	0.8450980400142568
+Picloram	Chemical	Pesticides – Herbicide		1	2	0.3010299956639812
+Monocarboxyoctyl phthalate	Chemical	Pesticides – Herbicide		5	9	0.7781512503836436
+Lopinavir	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Indeno[1,2,3-cd]pyrene	Chemical	PAHs		2	2	0.47712125471966244
+1,2,3,7,8,9-Hexachlorodibenzo-p-dioxin	Chemical	Organochlorines(OCPs)		1	1	0.3010299956639812
+Nicotine	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Caffeine	Chemical	Industrial chemicals		1	9	0.3010299956639812
+Methotrexate	Chemical	Pharmaceuticals		2	2	0.47712125471966244
+Mepolizumab	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Androstenedione	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Chlorbufam	Chemical	Pesticides – Herbicide		1	2	0.3010299956639812
+PFUnDA	Chemical	PFAS		2	12	0.47712125471966244
+Vinyl chloride	Chemical	Volatile organic compounds(VOC)		5	31	0.7781512503836436
+Methylene chloride	Chemical	Volatile organic compounds(VOC)		3	3	0.6020599913279624
+Trichloroacetic acid	Chemical	Disinfection by-products (DBPs)		2	2	0.47712125471966244
+Chloropicrin	Chemical	Pesticides – Other		1	1	0.3010299956639812
+Trichloroethylene	Chemical	Volatile organic compounds(VOC)		11	17	1.0791812460476249
+Monochloroacetic acid	Chemical	Industrial chemicals		2	2	0.47712125471966244
+Perylene	Chemical	PAHs		1	1	0.3010299956639812
+Bisphenol A	Chemical	Bisphenols and analogues		11	61	1.0791812460476249
+Bisphenol S	Chemical	Bisphenols and analogues		4	18	0.6989700043360189
+Coxibs	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Phenanthrene	Chemical	PAHs		3	7	0.6020599913279624
+Thiocarbamates	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+1,2-Dibromo-3-chloropropane	Chemical	Organochlorines(OCPs)		1	1	0.3010299956639812
+Dinitroaniline	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Memantine	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Butylate	Chemical	Pesticides – Herbicide		6	7	0.8450980400142568
+N-Acetyl-S-(2-carboxyethyl)-L-cysteine Bis(dicyclohexylamine) Salt	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Benzo(b)fluoranthene	Chemical	PAHs		1	1	0.3010299956639812
+PCB-209	Chemical	PCBs		1	1	0.3010299956639812
+PFUdA	Chemical	PFAS		2	6	0.47712125471966244
+Fluoranthene	Chemical	PAHs		2	3	0.47712125471966244
+Benzo(k)fluoranthene	Chemical	PAHs		2	2	0.47712125471966244
+PBDE-154	Chemical	Brominated flame retardants(BFR)		1	1	0.3010299956639812
+Acenaphthylene	Chemical	PAHs		2	6	0.47712125471966244
+Digoxin	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+2-Thioxothiazolidine-4-carboxylic acid	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Metribuzin	Chemical	Pesticides – Herbicide		4	4	0.6989700043360189
+Bisphenol P	Chemical	Bisphenols and analogues		1	9	0.3010299956639812
+Cyanazine	Chemical	Pesticides – Herbicide		5	5	0.7781512503836436
+Naproxen	Chemical	Pharmaceuticals		2	2	0.47712125471966244
+Formetanate	Chemical	Pesticides – Insecticide		2	4	0.47712125471966244
+Thiazolidinedione	Chemical	Industrial chemicals		2	3	0.47712125471966244
+Diallate	Chemical	Pesticides – Herbicide		4	5	0.6989700043360189
+Monoethyl phthalate	Chemical	Phthalates(PAEs)		2	3	0.47712125471966244
+N-Acetyl-S-(3-hydroxypropyl)cysteine	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Butachlor	Chemical	Pesticides – Herbicide		1	5	0.3010299956639812
+Benfluorex	Chemical	Pharmaceuticals		1	5	0.3010299956639812
+Mirex	Chemical	Organochlorines(OCPs)		4	15	0.6989700043360189
+Omalizumab	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Mycophenolic acid	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+1-Hydroxyphenanthrene	Chemical	Industrial chemicals		2	7	0.47712125471966244
+2-Hydroxyfluorene	Chemical	Industrial chemicals		3	11	0.6020599913279624
+Propamocarb	Chemical	Pesticides – Fungicide		2	5	0.47712125471966244
+O,O-diethyl phosphorothioate	Chemical	Pesticide metabolite		2	10	0.47712125471966244
+Bentazon	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Nonylphenol	Chemical	Industrial chemicals		2	5	0.47712125471966244
+Diphenyl chlorophosphate	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Mono-benzyl phthalate	Chemical	Phthalates(PAEs)		7	24	0.9030899869919435
+2-Methylphenanthrene	Chemical	PAHs		1	1	0.3010299956639812
+1-Trichloroethane	Chemical	Volatile organic compounds(VOC)		1	4	0.3010299956639812
+Bromocriptine	Chemical	Pharmaceuticals		1	3	0.3010299956639812
+Mevinphos	Chemical	Pesticides – Insecticide		1	4	0.3010299956639812
+Romiplostim	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+PFPeA	Chemical	PFAS		1	5	0.3010299956639812
+PFPeS	Chemical	PFAS		1	5	0.3010299956639812
+(1,1,3,3-Tetramethylbutyl)phenol	Chemical	Industrial chemicals		2	4	0.47712125471966244
+Oxychlordane	Chemical	Organochlorines(OCPs)		5	18	0.7781512503836436
+Bipyridylium	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+2-Isopropyl-6-methyl-4-pyrimidinol	Chemical	Industrial chemicals		1	18	0.3010299956639812
+Rosuvastatin	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Triazine	Chemical	Pesticides – Herbicide		3	3	0.6020599913279624
+t-PFOS	Chemical	PFAS		1	2	0.3010299956639812
+Chlorpyrifos	Chemical	Pesticides – Insecticide		9	68	1.0
+Phorate	Chemical	Pesticides – Insecticide		7	11	0.9030899869919435
+Disulfoton	Chemical	Pesticides – Insecticide		1	1	0.3010299956639812
+Carbamazepine	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Carbamate	Chemical	Others		1	1	0.3010299956639812
+Ochratoxin A	Chemical	Biotoxins		1	2	0.3010299956639812
+Bis(2-chloroethyl) phosphate	Chemical	Industrial chemicals		4	4	0.6989700043360189
+Acephate	Chemical	Pesticides – Insecticide		1	1	0.3010299956639812
+PFDoA	Chemical	PFAS		1	9	0.3010299956639812
+Interferons	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Monoisobutyl phthalate	Chemical	Phthalates(PAEs)		8	24	0.9542425094393249
+Aldrin	Chemical	Organochlorines(OCPs)		8	10	0.9542425094393249
+2,3′,4,4′,5-Pentachlorobiphenyl	Chemical	PCBs		10	28	1.0413926851582251
+α-Hexachlorocyclohexane	Chemical	Organochlorines(OCPs)		1	2	0.3010299956639812
+β-Hexachlorocyclohexane	Chemical	Organochlorines(OCPs)		7	39	0.9030899869919435
+Dexfenfluramine	Chemical	Pharmaceuticals		1	3	0.3010299956639812
+PCB-66	Chemical	PCBs		2	2	0.47712125471966244
+PCB-77	Chemical	PCBs		4	5	0.6989700043360189
+2,3,3′,4,4′-Pentachlorobiphenyl	Chemical	PCBs		5	19	0.7781512503836436
+Octachlorodibenzo-p-dioxin	Chemical	Organochlorines(OCPs)		2	2	0.47712125471966244
+PCB-74	Chemical	PCBs		3	6	0.6020599913279624
+PCB-169	Chemical	PCBs		1	1	0.3010299956639812
+Linuron	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+N-Acetyl-S-(3-hydroxypropyl-1-methyl)-L-cysteine	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Abatacept	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Diazinon	Chemical	Pesticides – Insecticide		10	34	1.0413926851582251
+Asulam	Chemical	Pesticides – Herbicide		2	3	0.47712125471966244
+Perfluorooctanoate	Chemical	PFAS		13	62	1.146128035678238
+PFDA	Chemical	PFAS		4	21	0.6989700043360189
+Triclosan	Chemical	Antimicrobial agents		5	11	0.7781512503836436
+Acetochlor	Chemical	Pesticides – Herbicide		2	8	0.47712125471966244
+Ranibizumab	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+3'-Hydroxycotinine	Chemical	Industrial chemicals		1	1	0.3010299956639812
+PCB-153	Chemical	PCBs		10	26	1.0413926851582251
+PCB-138	Chemical	PCBs		6	15	0.8450980400142568
+PCB-180	Chemical	PCBs		9	26	1.0
+PCB-170	Chemical	PCBs		7	25	0.9030899869919435
+Epicatechin	Chemical	Biotoxins		1	18	0.3010299956639812
+PFHxS	Chemical	PFAS		8	31	0.9542425094393249
+Belimumab	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+PCB-52	Chemical	PCBs		3	4	0.6020599913279624
+PCB-194	Chemical	PCBs		4	18	0.6989700043360189
+1,2,3,4,6,7,8-Heptachlorodibenzodioxin	Chemical	Organochlorines(OCPs)		2	2	0.47712125471966244
+t,t-Muconic acid	Chemical	Industrial chemicals		1	2	0.3010299956639812
+3-Phenoxybenzoic acid	Chemical	Pesticide metabolite		5	27	0.7781512503836436
+PFBA	Chemical	PFAS		1	5	0.3010299956639812
+PFHpS	Chemical	PFAS		1	5	0.3010299956639812
+PFNA	Chemical	PFAS		8	29	0.9542425094393249
+Tocilizumab	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+PCB-18	Chemical	PCBs		2	2	0.47712125471966244
+PCB-101	Chemical	PCBs		4	5	0.6989700043360189
+PCB-99	Chemical	PCBs		5	13	0.7781512503836436
+PCB-149	Chemical	PCBs		1	1	0.3010299956639812
+PCB-128	Chemical	PCBs		2	2	0.47712125471966244
+PCB-156	Chemical	PCBs		6	27	0.8450980400142568
+Octachlorodibenzofuran	Chemical	Organochlorines(OCPs)		2	2	0.47712125471966244
+Thiofanox	Chemical	Pesticides – Insecticide		2	7	0.47712125471966244
+1,2,3,4,7,8-Hexachlorodibenzodioxin	Chemical	Organochlorines(OCPs)		2	2	0.47712125471966244
+Maalox	Chemical	Industrial chemicals		1	1	0.3010299956639812
+PCB-189	Chemical	PCBs		3	4	0.6020599913279624
+t-Nonachlor	Chemical	Organochlorines(OCPs)		6	22	0.8450980400142568
+PCB-201	Chemical	PCBs		2	5	0.47712125471966244
+PCB-206	Chemical	PCBs		1	3	0.3010299956639812
+1,2,3,7,8-Pentachlorodibenzo-p-dioxin	Chemical	Organochlorines(OCPs)		1	1	0.3010299956639812
+Mono-(2-ethyl-5-oxohexyl) phthalate	Chemical	Phthalates(PAEs)		8	25	0.9542425094393249
+Mono-(2-ethyl-5-hydroxyhexyl) phthalate	Chemical	Phthalates(PAEs)		7	23	0.9030899869919435
+Pendimethalin	Chemical	Pesticides – Herbicide		6	26	0.8450980400142568
+Mono-(2-ethyl-5-carboxypentyl) phthalate	Chemical	Phthalates(PAEs)		9	23	1.0
+PBDE-28	Chemical	Brominated flame retardants(BFR)		2	9	0.47712125471966244
+PCB-44	Chemical	Phthalates(PAEs)		3	4	0.6020599913279624
+PCB-49	Chemical	Phthalates(PAEs)		1	1	0.3010299956639812
+PCB-97	Chemical	Phthalates(PAEs)		1	1	0.3010299956639812
+Tetrachlorodibenzodioxin	Chemical	Organochlorines(OCPs)		1	1	0.3010299956639812
+2-Methylhippuric Acid	Chemical	Industrial chemicals		1	1	0.3010299956639812
+PCB-196	Chemical	PCBs		1	1	0.3010299956639812
+Monomethyl phthalate	Chemical	Phthalates(PAEs)		1	1	0.3010299956639812
+Mono(2-ethylhexyl) phthalate	Chemical	Phthalates(PAEs)		9	44	1.0
+Dithiocarbamate	Chemical	Others		1	1	0.3010299956639812
+Diazepam	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Macitentan	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Genistein	Chemical	Biotoxins		1	1	0.3010299956639812
+Azathioprine	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+PFBS	Chemical	PFAS		1	9	0.3010299956639812
+Paraquat	Chemical	Pesticides – Herbicide		6	10	0.8450980400142568
+Tofacitinib	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+1,7-Dimethylphenanthrene	Chemical	PAHs		1	1	0.3010299956639812
+Cotinine	Chemical	Industrial chemicals		4	5	0.6989700043360189
+Hippuric acid	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Formaldehyde	Chemical	Volatile organic compounds(VOC)		6	32	0.8450980400142568
+DDT	Chemical	Organochlorines(OCPs)		15	48	1.2041199826559248
+Benzo[a]pyrene	Chemical	PAHs		9	11	1.0
+Aspirin	Chemical	Pharmaceuticals		5	8	0.7781512503836436
+Propranolol	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Acifluorfen	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Sodium bentazon	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Cis-Nonachlor	Chemical	Organochlorines(OCPs)		1	4	0.3010299956639812
+2,3,7,8-Tetrachlorodibenzofuran	Chemical	Organochlorines(OCPs)		2	2	0.47712125471966244
+Metolachlor	Chemical	Pesticides – Herbicide		5	17	0.7781512503836436
+Diclofopmethyl	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+2,2′,3,4′,5,5′-Hexachlorobiphenyl	Chemical	PCBs		1	9	0.3010299956639812
+Vitavax	Chemical	Pesticides – Fungicide		1	1	0.3010299956639812
+Phosphonoglycine	Chemical	Pesticides – Herbicide		2	2	0.47712125471966244
+Permethrin	Chemical	Pesticides – Insecticide		4	7	0.6989700043360189
+PCB-151	Chemical	PCBs		2	4	0.47712125471966244
+PCB-187	Chemical	PCBs		5	17	0.7781512503836436
+PCB-183	Chemical	PCBs		3	3	0.6020599913279624
+2,2′,3,3′,4,5′,6′-Heptachlorobiphenyl	Chemical	PCBs		1	4	0.3010299956639812
+PCB-167	Chemical	PCBs		3	8	0.6020599913279624
+2,2′,3,3′,4,5,6,6′-Octachlorobiphenyl	Chemical	PCBs		1	12	0.3010299956639812
+PCB-203	Chemical	PCBs		1	1	0.3010299956639812
+PCB-195	Chemical	PCBs		2	5	0.47712125471966244
+O,O-Diethyl dithiophosphate	Chemical	Pesticide metabolite		1	3	0.3010299956639812
+Dibenz[a,h]anthracene	Chemical	PAHs		2	2	0.47712125471966244
+Indomethacin	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Sirolimus	Chemical	Pharmaceuticals		2	5	0.47712125471966244
+1-Hydroxypyrene	Chemical	Industrial chemicals		2	7	0.47712125471966244
+Mancopper	Chemical	Pesticides – Fungicide		2	3	0.47712125471966244
+Furosemide	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Amifampridine	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+1, 3-Dichloropropene	Chemical	Volatile organic compounds(VOC)		2	3	0.47712125471966244
+Incretins	Chemical	Pharmaceuticals		1	2	0.3010299956639812
+BDE-47	Chemical	Brominated flame retardants(BFR)		6	14	0.8450980400142568
+Nitroglycerin	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Benzo(a)pyrene diol epoxide	Chemical	Industrial chemicals		2	11	0.47712125471966244
+Triclopyr	Chemical	Pesticides – Herbicide		1	2	0.3010299956639812
+Methyldopa	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+1,2,3,4,7,8,9-Heptachlorodibenzofuran	Chemical	Organochlorines(OCPs)		1	1	0.3010299956639812
+Carbon tetrachloride	Chemical	Volatile organic compounds(VOC)		4	5	0.6989700043360189
+Parathion	Chemical	Pesticides – Insecticide		6	7	0.8450980400142568
+Diethylstilbestrol	Chemical	Pharmaceuticals		1	2	0.3010299956639812
+Coumaphos	Chemical	Pesticides – Insecticide		6	9	0.8450980400142568
+4-Hydroxyphenyl-diphenyl phosphate	Chemical	Industrial chemicals		1	2	0.3010299956639812
+Urea	Chemical	Industrial chemicals		2	2	0.47712125471966244
+Chlordane	Chemical	Organochlorines(OCPs)		7	11	0.9030899869919435
+2,3,4,7,8-Pentachlorodibenzofuran	Chemical	Organochlorines(OCPs)		2	2	0.47712125471966244
+1,2,3,7,8-Pentachlorodibenzofuran	Chemical	Organochlorines(OCPs)		1	2	0.3010299956639812
+1,2,3,6,7,8-Hexachlorodibenzofuran	Chemical	Organochlorines(OCPs)		2	2	0.47712125471966244
+PCB-126	Chemical	PCBs		2	3	0.47712125471966244
+2-Aminothiazoline-4-carboxylic acid	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Arginine thiazolidinecarboxylate	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Epicholecalciferol	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+1,2,3,6,7,8-Hexachlorodibenzo-p-dioxin	Chemical	Organochlorines(OCPs)		1	1	0.3010299956639812
+Metalaxyl	Chemical	Pesticides – Fungicide		3	3	0.6020599913279624
+Testosterone	Chemical	Pharmaceuticals		2	2	0.47712125471966244
+Chlordiazepoxide	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+γ-Hexachlorocyclohexane	Chemical	Organochlorines(OCPs)		6	10	0.8450980400142568
+Hydrochlorothiazide	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Hydroxy-naphthalene	Chemical	Industrial chemicals		1	3	0.3010299956639812
+1,2,3,4,6,7,9-Heptachlorodibenzodioxin	Chemical	Organochlorines(OCPs)		1	1	0.3010299956639812
+2,5-Dichlorophenol	Chemical	Industrial chemicals		4	6	0.6989700043360189
+Levodopa	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+2,2',4,4',5,5'-Hexabromobiphenyl	Chemical	Brominated flame retardants(BFR)		1	1	0.3010299956639812
+Oxybate sodium	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Dimethyl phosphorothioate	Chemical	Pesticide metabolite		2	7	0.47712125471966244
+2,3,3',4,4',5'-hexabromobiphenyl	Chemical	Chlorinated paraffins (CPs)		1	1	0.3010299956639812
+Diethyl phosphate	Chemical	Phthalates(PAEs)		2	7	0.47712125471966244
+Sulfasalazine	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Diethyl Ether	Chemical	Solvents		1	2	0.3010299956639812
+Dimethoate	Chemical	Pesticides – Insecticide		2	2	0.47712125471966244
+Dieldrin	Chemical	Organochlorines(OCPs)		7	34	0.9030899869919435
+2,2′,3,4,4′,5′,6-Heptachlorobiphenyl	Chemical	PCBs		1	11	0.3010299956639812
+PBDE-99	Chemical	Brominated flame retardants(BFR)		4	11	0.6989700043360189
+2-Hydroxyphenanthrene	Chemical	Industrial chemicals		1	6	0.3010299956639812
+2,6-Dinitroaniline	Chemical	Industrial chemicals		2	2	0.47712125471966244
+Pentachlorobenzene	Chemical	Organochlorines(OCPs)		1	2	0.3010299956639812
+2,3,4,6,7,8-Hexachlorodibenzofuran	Chemical	Organochlorines(OCPs)		2	2	0.47712125471966244
+Phenylglyoxylic acid	Chemical	Industrial chemicals		1	1	0.3010299956639812
+2-Methylthio-benzothiazole	Chemical	Industrial chemicals		1	2	0.3010299956639812
+Chlorinated alkanes	Chemical	Chlorinated paraffins (CPs)		1	2	0.3010299956639812
+Octocrylene	Chemical	Industrial chemicals		1	2	0.3010299956639812
+2,2-Dichloroethenyl dimethylphosphate	Chemical	Pesticide metabolite		6	9	0.8450980400142568
+N-Nitrosodimethylamine	Chemical	Industrial chemicals		1	4	0.3010299956639812
+Bisphenol F	Chemical	Bisphenols and analogues		3	8	0.6020599913279624
+Riociguat	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Benzoapyrene	Chemical	PAHs		1	1	0.3010299956639812
+Carbaryl	Chemical	Pesticides – Insecticide		9	17	1.0
+Carbon monooxide	Chemical	Ambient air pollutants		34	140	1.5440680443502757
+Dibromoacetic acid	Chemical	Disinfection by-products (DBPs)		2	2	0.47712125471966244
+Silicone	Chemical	Industrial chemicals		2	2	0.47712125471966244
+3-Hydroxyfluorene	Chemical	Industrial chemicals		2	7	0.47712125471966244
+Alcohol	Chemical	Solvents		1	1	0.3010299956639812
+N-methyl carbamate	Chemical	Industrial chemicals		2	2	0.47712125471966244
+Dimetilan	Chemical	Pesticides – Insecticide		2	4	0.47712125471966244
+3,5,6-Trichloro-2-pyridinol	Chemical	Pesticide metabolite		1	18	0.3010299956639812
+PCB-123	Chemical	PCBs		2	3	0.47712125471966244
+Metformin	Chemical	Pharmaceuticals		1	10	0.3010299956639812
+Pergolide	Chemical	Pharmaceuticals		1	6	0.3010299956639812
+Mono-(3-carboxypropyl) phthalate	Chemical	Pesticides – Herbicide		6	12	0.8450980400142568
+Isopropanol	Chemical	Solvents		2	2	0.47712125471966244
+Acetone	Chemical	Solvents		1	1	0.3010299956639812
+Chloroform	Chemical	Volatile organic compounds(VOC)		7	7	0.9030899869919435
+1,2,3,4,6,7,8-Heptachlorodibenzofuran	Chemical	Organochlorines(OCPs)		2	2	0.47712125471966244
+Dimethylphosphine	Chemical	Industrial chemicals		2	7	0.47712125471966244
+BDE-153	Chemical	Brominated flame retardants(BFR)		1	1	0.3010299956639812
+Bacillus thuringiensis	Chemical	Chlorinated paraffins (CPs)		1	1	0.3010299956639812
+Cyfluthrin	Chemical	Pesticides – Insecticide		1	2	0.3010299956639812
+PBDE-153	Chemical	Brominated flame retardants(BFR)		3	18	0.6020599913279624
+Uric acid	Chemical	Industrial chemicals		1	1	0.3010299956639812
+PCB-157	Chemical	PCBs		3	6	0.6020599913279624
+Fluazifop-butyl	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+6⁢m-PFOS	Chemical	PFAS		1	5	0.3010299956639812
+PCB-28	Chemical	PCBs		4	8	0.6989700043360189
+PCB-48	Chemical	PCBs		1	1	0.3010299956639812
+PCB-78	Chemical	PCBs		1	1	0.3010299956639812
+PCB-81	Chemical	PCBs		2	3	0.47712125471966244
+1,2,3,4,7,8-Hexachlorodibenzofuran	Chemical	Organochlorines(OCPs)		2	2	0.47712125471966244
+Cuprobam	Chemical	Pesticides – Fungicide		3	5	0.6020599913279624
+Mecoprop	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Propanil	Chemical	Pesticides – Herbicide		1	4	0.3010299956639812
+Benzene	Chemical	Volatile organic compounds(VOC)		22	55	1.3617278360175928
+1,1,1-Trichloroethane	Chemical	Volatile organic compounds(VOC)		2	2	0.47712125471966244
+Fenoxaprop-p-ethyl	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Abamectin	Chemical	Pesticides – Insecticide		4	8	0.6989700043360189
+Endrin	Chemical	Organochlorines(OCPs)		2	2	0.47712125471966244
+Methoxychlor	Chemical	Organochlorines(OCPs)		1	1	0.3010299956639812
+DDE	Chemical	Organochlorines(OCPs)		13	50	1.146128035678238
+Perfluorononanoate	Chemical	PFAS		1	2	0.3010299956639812
+Fomesafen	Chemical	Pesticides – Herbicide		2	2	0.47712125471966244
+Bis(1,3-dichloro-2-propyl) phosphate	Chemical	Industrial chemicals		5	6	0.7781512503836436
+1,2,3,7,8,9-Hexachlorodibenzofuran	Chemical	Organochlorines(OCPs)		1	1	0.3010299956639812
+Methane	Chemical	Volatile organic compounds(VOC)		1	3	0.3010299956639812
+Methyl Bromide	Chemical	Volatile organic compounds(VOC)		4	4	0.6989700043360189
+Sethoxydim	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Aluminium	Chemical	Heavy metals / Metalloids		2	2	0.47712125471966244
+Ferrum	Chemical	Heavy metals / Metalloids		6	8	0.8450980400142568
+Lead	Chemical	Heavy metals / Metalloids		32	88	1.5185139398778875
+Lithium	Chemical	Heavy metals / Metalloids		1	2	0.3010299956639812
+Magnesium	Chemical	Heavy metals / Metalloids		2	10	0.47712125471966244
+Ｍanganese	Chemical	Heavy metals / Metalloids		12	21	1.1139433523068367
+Mercury	Chemical	Heavy metals / Metalloids		11	29	1.0791812460476249
+Molybdenum	Chemical	Heavy metals / Metalloids		4	6	0.6989700043360189
+Nickel	Chemical	Heavy metals / Metalloids		11	48	1.0791812460476249
+Sodium	Chemical	Heavy metals / Metalloids		1	1	0.3010299956639812
+Strontium	Chemical	Heavy metals / Metalloids		1	2	0.3010299956639812
+Thallium	Chemical	Heavy metals / Metalloids		1	2	0.3010299956639812
+Stannum	Chemical	Heavy metals / Metalloids		1	1	0.3010299956639812
+Titanium	Chemical	Heavy metals / Metalloids		3	7	0.6020599913279624
+Wolfram	Chemical	Heavy metals / Metalloids		2	3	0.47712125471966244
+Antimony	Chemical	Heavy metals / Metalloids		4	23	0.6989700043360189
+Arsenic	Chemical	Heavy metals / Metalloids		21	123	1.3424226808222062
+Barium	Chemical	Heavy metals / Metalloids		8	12	0.9542425094393249
+Beryllium	Chemical	Heavy metals / Metalloids		1	1	0.3010299956639812
+Cadmium	Chemical	Heavy metals / Metalloids		31	114	1.505149978319906
+Cerium	Chemical	Heavy metals / Metalloids		1	2	0.3010299956639812
+Cesium	Chemical	Heavy metals / Metalloids		1	2	0.3010299956639812
+Chromium	Chemical	Heavy metals / Metalloids		8	23	0.9542425094393249
+Cobalt	Chemical	Heavy metals / Metalloids		3	15	0.6020599913279624
+Copper	Chemical	Heavy metals / Metalloids		5	6	0.7781512503836436
+Gallium	Chemical	Heavy metals / Metalloids		1	2	0.3010299956639812
+Aurum	Chemical	Heavy metals / Metalloids		1	2	0.3010299956639812
+Uranium	Chemical	Heavy metals / Metalloids		4	5	0.6989700043360189
+Vanadium	Chemical	Heavy metals / Metalloids		2	10	0.47712125471966244
+Zinc	Chemical	Heavy metals / Metalloids		5	5	0.7781512503836436
+Calcium	Chemical	Heavy metals / Metalloids		1	10	0.3010299956639812
+SO2	Chemical	Ambient air pollutants		42	268	1.6334684555795864
+PCB-114	Chemical	PCBs		1	1	0.3010299956639812
+PCB-158	Chemical	PCBs		3	6	0.6020599913279624
+PCB-191	Chemical	PCBs		1	4	0.3010299956639812
+N-Acetyl-S-(2-cyanoethyl)-L-cysteine	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Ethylchloride	Chemical	Volatile organic compounds(VOC)		1	1	0.3010299956639812
+Acetaldehyde	Chemical	Volatile organic compounds(VOC)		1	1	0.3010299956639812
+Ethylene oxide	Chemical	Volatile organic compounds(VOC)		1	1	0.3010299956639812
+Bromoform	Chemical	Disinfection by-products (DBPs)		3	3	0.6020599913279624
+Bromodichloromethane	Chemical	Disinfection by-products (DBPs)		4	4	0.6989700043360189
+1,1-Dichloroethylene	Chemical	Volatile organic compounds(VOC)		1	4	0.3010299956639812
+Butadiene	Chemical	Volatile organic compounds(VOC)		1	1	0.3010299956639812
+Lovastatin	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+O,O-dimethyl phosphorodithioate	Chemical	Pesticide metabolite		2	7	0.47712125471966244
+6:2 Cl-PFESA	Chemical	PFAS		1	5	0.3010299956639812
+Leflunomide	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+S-ethyl dipropylthiocarbamate	Chemical	Pesticides – Herbicide		4	4	0.6989700043360189
+Heptachlor	Chemical	Organochlorines(OCPs)		4	4	0.6989700043360189
+8:2 Cl-PFESA	Chemical	PFAS		1	5	0.3010299956639812
+SiO2	Chemical	Industrial chemicals		2	26	0.47712125471966244
+Bisphenol B	Chemical	Bisphenols and analogues		4	12	0.6989700043360189
+Sulfur	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Glufosinate-ammonium	Chemical	Pesticides – Herbicide		1	2	0.3010299956639812
+Microcystin	Chemical	Biotoxins		1	3	0.3010299956639812
+4-Fluoro-3-phenoxybenzoic acid	Chemical	Pesticide metabolite		1	1	0.3010299956639812
+Chlorite	Chemical	Disinfection by-products (DBPs)		2	3	0.47712125471966244
+Selenium	Chemical	Heavy metals / Metalloids		7	11	0.9030899869919435
+Chlorine	Chemical	Ambient air pollutants		1	1	0.3010299956639812
+Methylethyl ketone	Chemical	Solvents		1	1	0.3010299956639812
+O,p'-DDT	Chemical	Organochlorines(OCPs)		4	13	0.6989700043360189
+Bis(1-chloro-2-propyl) phosphate	Chemical	Industrial chemicals		4	6	0.6989700043360189
+Dichloroacetic acid	Chemical	Disinfection by-products (DBPs)		2	2	0.47712125471966244
+Oxytetracycline	Chemical	Antibiotics		1	1	0.3010299956639812
+Fenoxycarb	Chemical	Pesticides – Insecticide		2	6	0.47712125471966244
+Thifensulfuron-methyl	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Tefluthrin	Chemical	Pesticides – Insecticide		1	1	0.3010299956639812
+Simvastatin	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Toxaphene	Chemical	Organochlorines(OCPs)		4	5	0.6989700043360189
+Petroleum	Chemical	Others		3	3	0.6020599913279624
+Pyrethroid	Chemical	Pesticides – Insecticide		1	1	0.3010299956639812
+Mancozeb	Chemical	Pesticides – Fungicide		1	1	0.3010299956639812
+Pravastatin	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Dimethylphosphate	Chemical	Pesticide metabolite		1	1	0.3010299956639812
+Imazaquin	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Imazethapyr	Chemical	Pesticides – Herbicide		4	4	0.6989700043360189
+Cabergoline	Chemical	Pharmaceuticals		1	6	0.3010299956639812
+N-Acetyl-S-(2-carbamoylethyl)-L-cysteine	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Clomazone	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Mono-(2-carboxymethylhexyl) phthalate	Chemical	Industrial chemicals		1	3	0.3010299956639812
+Acenaphthene	Chemical	PAHs		1	4	0.3010299956639812
+1-Methylphenanthrene	Chemical	PAHs		1	1	0.3010299956639812
+3-Methylphenanthrene	Chemical	PAHs		1	1	0.3010299956639812
+Diphenyl phosphate	Chemical	Industrial chemicals		5	6	0.7781512503836436
+Di-n-butyl phthalate	Chemical	Phthalates(PAEs)		1	1	0.3010299956639812
+Bisphenol Z	Chemical	Bisphenols and analogues		1	9	0.3010299956639812
+Benzyl butyl phthalate	Chemical	Phthalates(PAEs)		1	1	0.3010299956639812
+Fluorene	Chemical	PAHs		2	5	0.47712125471966244
+2-Hydroxyethyl Methacrylate	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Pentachlorophenol	Chemical	Organochlorines(OCPs)		1	2	0.3010299956639812
+Dimethenamid	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+9-methylphenanthrene	Chemical	PAHs		1	1	0.3010299956639812
+8-Hydroxy-2′-deoxyguanosine	Chemical	Industrial chemicals		3	3	0.6020599913279624
+Mono(carboxyisononyl) phthalate	Chemical	Industrial chemicals		2	4	0.47712125471966244
+1-Hydroxynapthalene	Chemical	Industrial chemicals		5	10	0.7781512503836436
+Insulin	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Chlorimuron ethyl	Chemical	Pesticides – Herbicide		3	3	0.6020599913279624
+Naphthalene	Chemical	PAHs		1	4	0.3010299956639812
+Lambda-cyhalothrin	Chemical	Pesticides – Insecticide		1	1	0.3010299956639812
+2-Hydroxypropyl methacrylate	Chemical	Industrial chemicals		1	1	0.3010299956639812
+PFHxA	Chemical	PFAS		1	5	0.3010299956639812
+1⁢m-PFOS	Chemical	PFAS		1	5	0.3010299956639812
+Fenoprop	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+2,4,5-Trichlorophenoxyacetic acid	Chemical	Pesticides – Herbicide		4	4	0.6989700043360189
+2-Hydroxy-benzothiazole	Chemical	Industrial chemicals		1	2	0.3010299956639812
+Fluvastatin	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Propyl paraben	Chemical	Others		5	5	0.7781512503836436
+(4-chloro-2-Methylphenoxy)acetic acid	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+2,4-Dichlorophenoxyacetic acid	Chemical	Pesticides – Herbicide		6	27	0.8450980400142568
+Benzotriazole	Chemical	Industrial chemicals		1	1	0.3010299956639812
+o-Xylene	Chemical	Volatile organic compounds(VOC)		2	7	0.47712125471966244
+1,2-Dichlorobenzene	Chemical	Volatile organic compounds(VOC)		2	2	0.47712125471966244
+1,2,4-Trimethyl-benzene	Chemical	Volatile organic compounds(VOC)		2	2	0.47712125471966244
+3,4-Dichlorophenol	Chemical	Industrial chemicals		1	1	0.3010299956639812
+Dithiocarbamate-ethylene thiourea	Chemical	Pesticide metabolite		1	1	0.3010299956639812
+Tebupirimfos	Chemical	Pesticides – Insecticide		1	2	0.3010299956639812
+Epigallocatechin	Chemical	Biotoxins		1	18	0.3010299956639812
+Flumetsulam	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Valproic acid	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+Methyl p-hydroxybenzoate	Chemical	Phthalates(PAEs)		4	4	0.6989700043360189
+Clethodim	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Chlorimuron	Chemical	Pesticides – Herbicide		1	1	0.3010299956639812
+Fonofos	Chemical	Pesticides – Insecticide		7	14	0.9030899869919435
+Ondansetron	Chemical	Pharmaceuticals		1	1	0.3010299956639812
+PM1.0	Chemical	Ambient air pollutants		3	3	0.6020599913279624
+PM1.0-2.5	Chemical	Ambient air pollutants		1	1	0.3010299956639812
+PM10	Chemical	Ambient air pollutants		22	56	1.3617278360175928
+PM2.5	Chemical	Ambient air pollutants		30	106	1.4913616938342726
+PM2.5–10	Chemical	Ambient air pollutants		4	10	0.6989700043360189
+n-PFHxS	Chemical	PFAS		1	5	0.3010299956639812
+n-PFOS	Chemical	PFAS		1	5	0.3010299956639812
+Endometriosis	Disease	Reproductive system	Reproductive system	85	293	1.9344984512435677
+Breast cancer	Disease	Reproductive system	Reproductive system	117	217	2.0718820073061255
+Breast carcinoma	Disease	Reproductive system	Reproductive system	17	35	1.255272505103306
+Diabetes mellitus	Disease	Endocrine system	Endocrine system	48	339	1.6901960800285136
+Leukemia	Disease	Immune system	Immune system	36	57	1.568201724066995
+Systemic lupus erythematosus	Disease	Immune system	Immune system	10	10	1.0413926851582251
+End-stage renal disease	Disease	Urinary system	Urinary system	61	62	1.792391689498254
+Lung cancer	Disease	Respiratory system	Respiratory system	48	445	1.6901960800285136
+Renal cell carcinoma	Disease	Urinary system	Urinary system	42	43	1.6334684555795864
+Urinary bladder cancer	Disease	Urinary system	Urinary system	18	30	1.2787536009528289
+Asthma	Disease	Respiratory system	Respiratory system	74	410	1.8750612633917
+Allergic rhinitis	Disease	Respiratory system	Respiratory system	4	6	0.6989700043360189
+Alzheimer	Disease	Nervous system	Nervous system	2	3	0.47712125471966244
+Ankylosing spondylitis	Disease	Musculoskeletal system	Musculoskeletal system	24	28	1.3979400086720377
+Appendicitis	Disease	Digestive system	Digestive system	4	10	0.6989700043360189
+Arthritis	Disease	Musculoskeletal system	Musculoskeletal system	5	28	0.7781512503836436
+Autism	Disease	Nervous system	Nervous system	19	114	1.3010299956639813
+Cardiac arrhythmia	Disease	Cardiovascular system	Cardiovascular system	6	19	0.8450980400142568
+Cardiovascular conditions	Disease	Cardiovascular system	Cardiovascular system	3	3	0.6020599913279624
+Cardiovascular disease	Disease	Cardiovascular system	Cardiovascular system	3	3	0.6020599913279624
+Chronic kidney disease	Disease	Urinary system	Urinary system	36	64	1.568201724066995
+Cleft lip	Disease	Musculoskeletal system	Musculoskeletal system	17	24	1.255272505103306
+Congenital heart disease	Disease	Cardiovascular system	Cardiovascular system	11	18	1.0791812460476249
+Depressive disorder	Disease	Nervous system	Nervous system	10	83	1.0413926851582251
+Dermatitis	Disease	Immune system	Immune system	7	8	0.9030899869919435
+Epilepsy	Disease	Nervous system	Nervous system	4	8	0.6989700043360189
+Gestational diabetes mellitus	Disease	Endocrine system	Endocrine system	6	13	0.8450980400142568
+Hemorrhagic stroke	Disease	Nervous system	Nervous system	2	4	0.47712125471966244
+Hypertension	Disease	Cardiovascular system	Cardiovascular system	20	89	1.3222192947339193
+Hypothyroidism	Disease	Endocrine system	Endocrine system	9	21	1.0
+Intracerebral hemorrhage	Disease	Nervous system	Nervous system	5	6	0.7781512503836436
+Ischemic stroke	Disease	Nervous system	Nervous system	3	5	0.6020599913279624
+Kidney cancer	Disease	Urinary system	Urinary system	10	25	1.0413926851582251
+Myocardial Infarction	Disease	Cardiovascular system	Cardiovascular system	2	2	0.47712125471966244
+Myositis	Disease	Musculoskeletal system	Musculoskeletal system	3	3	0.6020599913279624
+Nasal cavity polyp	Disease	Respiratory system	Respiratory system	6	10	0.8450980400142568
+Obesity	Disease	Endocrine system	Endocrine system	52	101	1.724275869600789
+Osteoporosis	Disease	Musculoskeletal system	Musculoskeletal system	46	77	1.6720978579357175
+Pneumonitis	Disease	Respiratory system	Respiratory system	7	69	0.9030899869919435
+Preeclampsia	Disease	Reproductive system	Reproductive system	23	55	1.380211241711606
+Psoriasis	Disease	Immune system	Immune system	3	3	0.6020599913279624
+Pulmonary embolism	Disease	Cardiovascular system	Cardiovascular system	13	33	1.146128035678238
+Pulmonary fibrosis	Disease	Respiratory system	Respiratory system	3	5	0.6020599913279624
+Pulmonary tuberculosis	Disease	Respiratory system	Respiratory system	6	21	0.8450980400142568
+Retinopathy	Disease	Nervous system	Nervous system	16	31	1.2304489213782739
+Rheumatoid arthritis	Disease	Musculoskeletal system	Musculoskeletal system	64	147	1.8129133566428555
+Rhinitis	Disease	Respiratory system	Respiratory system	6	21	0.8450980400142568
+Stroke	Disease	Nervous system	Nervous system	14	295	1.1760912590556813
+Uterine cancer	Disease	Reproductive system	Reproductive system	18	19	1.2787536009528289
+Uterine fibroid	Disease	Reproductive system	Reproductive system	7	20	0.9030899869919435
+Brain neoplasm	Disease	Nervous system	Nervous system	1	9	0.3010299956639812
+Center nervous system cancer	Disease	Nervous system	Nervous system	19	42	1.3010299956639813
+Ovarian cancer	Disease	Reproductive system	Reproductive system	18	23	1.2787536009528289
+Polycystic ovary syndrome	Disease	Endocrine system	Endocrine system	100	664	2.0043213737826426
+ADHD	Disease	Nervous system	Nervous system	14	15	1.1760912590556813
+Anxiety problem	Disease	Nervous system	Nervous system	4	8	0.6989700043360189
+Bipolar disorder	Disease	Nervous system	Nervous system	1	1	0.3010299956639812
+Brain infarction	Disease	Nervous system	Nervous system	2	18	0.47712125471966244
+Bronchial disease	Disease	Respiratory system	Respiratory system	1	2	0.3010299956639812
+Cervical carcinoma	Disease	Reproductive system	Reproductive system	1	1	0.3010299956639812
+Fatty liver	Disease	Digestive system	Digestive system	27	53	1.4471580313422192
+Heart failure	Disease	Cardiovascular system	Cardiovascular system	12	44	1.1139433523068367
+Hyperuricemia	Disease	Endocrine system	Endocrine system	36	93	1.568201724066995
+Insomnia	Disease	Nervous system	Nervous system	3	3	0.6020599913279624
+Lymphoid leukaemia	Disease	Immune system	Immune system	6	8	0.8450980400142568
+Myeloid leukemia	Disease	Immune system	Immune system	2	4	0.47712125471966244
+Otitis media	Disease	Respiratory system	Respiratory system	10	134	1.0413926851582251
+Peptic ulcer diseases	Disease	Digestive system	Digestive system	4	5	0.6989700043360189
+Prostate cancer	Disease	Reproductive system	Reproductive system	117	204	2.0718820073061255
+Schizophrenia	Disease	Nervous system	Nervous system	2	2	0.47712125471966244
+Type 2 Diabetes	Disease	Endocrine system	Endocrine system	10	15	1.0413926851582251
+Hepatocellular carcinoma	Disease	Digestive system	Digestive system	42	213	1.6334684555795864
+Hyperlipidemia	Disease	Endocrine system	Endocrine system	29	59	1.4771212547196624
+Cleft palate	Disease	Musculoskeletal system	Musculoskeletal system	20	23	1.3222192947339193
+Multiple myeloma	Disease	Immune system	Immune system	72	105	1.863322860120456
+Nephritis	Disease	Urinary system	Urinary system	4	4	0.6989700043360189
+Nephrolithiasis	Disease	Urinary system	Urinary system	1	1	0.3010299956639812
+Impaired glucose tolerance and gestational	Disease	Endocrine system	Endocrine system	3	3	0.6020599913279624
+Spina Bifida	Disease	Musculoskeletal system	Musculoskeletal system	14	15	1.1760912590556813
+Cirrhosis of liver	Disease	Digestive system	Digestive system	2	14	0.47712125471966244
+Gout	Disease	Musculoskeletal system	Musculoskeletal system	7	8	0.9030899869919435
+Gestational hypertensive disorders	Disease	Cardiovascular system	Cardiovascular system	1	1	0.3010299956639812
+Rectum cancer	Disease	Digestive system	Digestive system	4	7	0.6989700043360189
+Primary ovarian insufficiency	Disease	Reproductive system	Reproductive system	14	37	1.1760912590556813
+Uterine Leiomyomata	Disease	Reproductive system	Reproductive system	1	1	0.3010299956639812
+Pancreatitis	Disease	Digestive system	Digestive system	5	23	0.7781512503836436
+Glioma	Disease	Nervous system	Nervous system	14	31	1.1760912590556813
+Anencephaly	Disease	Nervous system	Nervous system	11	11	1.0791812460476249
+Chronic Bronchitis	Disease	Respiratory system	Respiratory system	1	1	0.3010299956639812
+Diabetes	Disease	Endocrine system	Endocrine system	1	1	0.3010299956639812
+Bladder cancer	Disease	Urinary system	Urinary system	1	1	0.3010299956639812
+Testicular cancer	Disease	Reproductive system	Reproductive system	2	3	0.47712125471966244
+Ovarian cyst	Disease	Reproductive system	Reproductive system	4	7	0.6989700043360189
+Meningiomas	Disease	Nervous system	Nervous system	3	3	0.6020599913279624
+Coronary artery disease	Disease	Cardiovascular system	Cardiovascular system	5	8	0.7781512503836436
+Gastric carcinoma	Disease	Digestive system	Digestive system	4	9	0.6989700043360189
+Coronary syndrome	Disease	Cardiovascular system	Cardiovascular system	1	1	0.3010299956639812
+Acute Myelocytic Leukemia	Disease	Immune system	Immune system	1	1	0.3010299956639812
+Acute lymphoblastic leukemia	Disease	Immune system	Immune system	1	1	0.3010299956639812
+Cancer	Disease	Immune system	Immune system	1	1	0.3010299956639812
+Lymphoma	Disease	Immune system	Immune system	1	1	0.3010299956639812
+Non-Hodgkinlymphoma	Disease	Immune system	Immune system	1	1	0.3010299956639812
+Skin neoplasm	Disease	Immune system	Immune system	1	2	0.3010299956639812
+Orofacial clefts	Disease	Musculoskeletal system	Musculoskeletal system	2	2	0.47712125471966244
+Brain cancer	Disease	Nervous system	Nervous system	1	1	0.3010299956639812
+Cataract	Disease	Nervous system	Nervous system	2	3	0.47712125471966244
+High phobic anxiety	Disease	Nervous system	Nervous system	1	1	0.3010299956639812
+Open-angle glaucoma	Disease	Nervous system	Nervous system	1	2	0.3010299956639812
+Parkinson	Disease	Nervous system	Nervous system	8	28	0.9542425094393249
+Pediatric asthma	Disease	Respiratory system	Respiratory system	1	1	0.3010299956639812
+Maternal depressive disorder	Disease	Nervous system	Nervous system	1	1	0.3010299956639812
+Nonalcoholic fatty liver disease	Disease	Digestive system	Digestive system	1	1	0.3010299956639812
+Peripheral neuropathy	Disease	Nervous system	Nervous system	1	1	0.3010299956639812
+Early kidney damage	Disease	Urinary system	Urinary system	1	1	0.3010299956639812
+Endometrial cancer	Disease	Reproductive system	Reproductive system	1	1	0.3010299956639812

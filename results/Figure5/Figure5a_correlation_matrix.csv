@@ -1,0 +1,6 @@
+,z_Ln(GDP),z_Ln(population),"z_Industry (including construction), value added (% of GDP)","z_Ln_Industry (including construction), value",z_articles_per_capita
+z_Ln(GDP),1.0,-0.147,0.164,-0.09,0.839
+z_Ln(population),-0.147,1.0,0.281,0.79,0.006
+"z_Industry (including construction), value added (% of GDP)",0.164,0.281,1.0,0.365,0.019
+"z_Ln_Industry (including construction), value",-0.09,0.79,0.365,1.0,-0.028
+z_articles_per_capita,0.839,0.006,0.019,-0.028,1.0

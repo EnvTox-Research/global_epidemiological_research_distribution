@@ -1,0 +1,2 @@
+Variable,N,Moran_I,Expected_I,Z_sim,P_sim,Permutations,Spatial_weights
+Mismatch_score,169,0.5705847603876042,-0.005952380952380952,9.03983562963889,0.0001,9999,"Queen contiguity, row-standardized"

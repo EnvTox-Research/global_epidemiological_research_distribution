@@ -1,0 +1,169 @@
+ADMIN,ISO_A3,Mismatch_score,LISA_I,LISA_p,LISA_cluster,LISA_label
+Kazakhstan,KAZ,-0.328651599,-0.030916388,0.1594,0,Not significant
+Uzbekistan,UZB,-0.496576216,0.254766266,0.1766,0,Not significant
+Papua New Guinea,PNG,-0.573161087,0.043410135,0.468,0,Not significant
+Indonesia,IDN,-0.322660249,0.011750705,0.3582,0,Not significant
+Argentina,ARG,-0.151348989,0.227663692,0.1667,0,Not significant
+Chile,CHL,0.060201061,0.405733365,0.2615,0,Not significant
+Somalia,SOM,-0.771990638,0.829047216,0.2207,0,Not significant
+Haiti,HTI,-0.640947644,0.168710921,0.4486,0,Not significant
+Dominican Republic,DOM,-0.353244012,0.168710921,0.0983,0,Not significant
+Russia,RUS,-0.120509842,0.159512852,0.1571,0,Not significant
+East Timor,TLS,-0.504322901,0.03213784,0.467,0,Not significant
+South Africa,ZAF,-0.152262197,-0.27767983,0.0875,0,Not significant
+Lesotho,LSO,-0.614570003,-0.53566287,0.2484,0,Not significant
+Uruguay,URY,-0.164021344,0.207150359,0.242,0,Not significant
+Brazil,BRA,-0.208357506,0.127055365,0.1153,0,Not significant
+Bolivia,BOL,-0.302681251,0.00950515,0.1242,0,Not significant
+Peru,PER,-0.175495947,0.210544594,0.1455,0,Not significant
+Colombia,COL,-0.151116349,0.108405864,0.3053,0,Not significant
+Panama,PAN,-0.154357389,0.256146153,0.2185,0,Not significant
+Costa Rica,CRI,-0.167876611,0.163870496,0.2739,0,Not significant
+Nicaragua,NIC,-0.253343888,0.038425019,0.3388,0,Not significant
+Honduras,HND,-0.323040022,0.002818476,0.4953,0,Not significant
+El Salvador,SLV,-0.333357116,0.013438988,0.4531,0,Not significant
+Guatemala,GTM,-0.387811821,-0.103026111,0.2135,0,Not significant
+Belize,BLZ,-0.219589688,0.165100095,0.1988,0,Not significant
+Venezuela,VEN,-0.463800719,-0.151234904,0.2893,0,Not significant
+Guyana,GUY,-0.304999049,-0.000385414,0.4911,0,Not significant
+Suriname,SUR,-0.285680756,0.06220248,0.083,0,Not significant
+Ecuador,ECU,-0.230412046,0.126084094,0.2277,0,Not significant
+Zimbabwe,ZWE,-0.533429582,0.191779565,0.3174,0,Not significant
+Botswana,BWA,-0.281587722,-0.025636357,0.2947,0,Not significant
+Namibia,NAM,-0.371290121,0.044633891,0.3547,0,Not significant
+Mauritania,MRT,-0.559175931,0.546355788,0.1159,0,Not significant
+Togo,TGO,-0.662023758,0.824318973,0.0975,0,Not significant
+Guinea-Bissau,GNB,-0.673452267,1.074986226,0.0854,0,Not significant
+Gabon,GAB,-0.345755421,0.072829774,0.1524,0,Not significant
+Equatorial Guinea,GNQ,-0.336014798,0.055970809,0.1991,0,Not significant
+Malawi,MWI,-0.577944228,0.682269006,0.0793,0,Not significant
+Mozambique,MOZ,-0.581272754,0.436124213,0.1164,0,Not significant
+eSwatini,SWZ,-0.419557586,0.073420754,0.4258,0,Not significant
+Angola,AGO,-0.529550236,0.467236706,0.0922,0,Not significant
+Burundi,BDI,-0.694501311,1.090488447,0.0541,0,Not significant
+Israel,ISR,-0.076271106,0.181830777,0.2857,0,Not significant
+Lebanon,LBN,-0.273253385,0.03718677,0.2906,0,Not significant
+Palestine,PSE,-0.141922553,0.387347004,0.1588,0,Not significant
+Gambia,GMB,-0.565526237,0.511444904,0.3213,0,Not significant
+Tunisia,TUN,-0.287027599,-0.011213115,0.4536,0,Not significant
+Jordan,JOR,-0.124158138,0.166839325,0.259,0,Not significant
+United Arab Emirates,ARE,-0.154467961,0.267793474,0.2104,0,Not significant
+Qatar,QAT,-0.091608882,0.398821212,0.2289,0,Not significant
+Kuwait,KWT,-0.265497352,0.011402945,0.4095,0,Not significant
+Iraq,IRQ,-0.424556356,-0.107385011,0.2398,0,Not significant
+Oman,OMN,-0.161456252,0.101645908,0.3283,0,Not significant
+Cambodia,KHM,-0.494238468,0.23705172,0.2637,0,Not significant
+Thailand,THA,-0.257192975,-0.072499188,0.2002,0,Not significant
+Laos,LAO,-0.65460452,-0.349776581,0.2438,0,Not significant
+Myanmar,MMR,-0.529649593,-0.291524152,0.1912,0,Not significant
+Vietnam,VNM,-0.352919709,-0.05349418,0.251,0,Not significant
+South Korea,KOR,0.31630386,-2.098467227,0.1263,0,Not significant
+India,IND,-0.339396205,-0.006992374,0.4196,0,Not significant
+Bangladesh,BGD,-0.246282451,-0.087636267,0.289,0,Not significant
+Pakistan,PAK,-0.459822485,-0.256564101,0.1577,0,Not significant
+Afghanistan,AFG,-0.570768776,-0.128659916,0.3497,0,Not significant
+Tajikistan,TJK,-0.445781398,-0.145210625,0.2558,0,Not significant
+Kyrgyzstan,KGZ,-0.332505693,-0.034604999,0.1945,0,Not significant
+Turkmenistan,TKM,-0.465002792,0.187736887,0.2421,0,Not significant
+Iran,IRN,-0.262822198,-0.064837572,0.1238,0,Not significant
+Syria,SYR,-0.349373253,-0.040076273,0.2487,0,Not significant
+Armenia,ARM,-0.456140304,0.091512139,0.3707,0,Not significant
+Belarus,BLR,-0.528589391,-0.107236851,0.3573,0,Not significant
+Ukraine,UKR,-0.505743448,-0.159937759,0.2547,0,Not significant
+Poland,POL,-0.032200432,0.249489166,0.2248,0,Not significant
+Hungary,HUN,-0.223802522,0.025651456,0.3843,0,Not significant
+Moldova,MDA,-0.486110407,0.056840589,0.4852,0,Not significant
+Romania,ROU,-0.167300966,-0.167204548,0.2182,0,Not significant
+Lithuania,LTU,-0.311075017,-0.001663854,0.3482,0,Not significant
+Latvia,LVA,-0.354026544,-0.002121622,0.4624,0,Not significant
+Estonia,EST,-0.255614117,0.041649168,0.3293,0,Not significant
+Bulgaria,BGR,-0.549848278,-0.20440469,0.2763,0,Not significant
+Greece,GRC,0.003874364,-0.365886849,0.2537,0,Not significant
+Turkey,TUR,-0.209650504,-0.076516837,0.2643,0,Not significant
+Albania,ALB,-0.404907739,0.004719643,0.4799,0,Not significant
+Croatia,HRV,-0.428295445,0.068563955,0.365,0,Not significant
+Netherlands,NLD,0.148406342,1.692889136,0.0714,0,Not significant
+Denmark,DNK,0.290707249,2.790926334,0.0874,0,Not significant
+United Kingdom,GBR,0.479016371,2.937068774,0.1096,0,Not significant
+Azerbaijan,AZE,-0.464870901,0.008475796,0.4927,0,Not significant
+Georgia,GEO,-0.5152806,0.010996442,0.4893,0,Not significant
+Malaysia,MYS,-0.061981353,0.271190386,0.2595,0,Not significant
+Brunei,BRN,-0.049595434,0.713451899,0.1569,0,Not significant
+Slovenia,SVN,-0.260713128,0.081927461,0.1485,0,Not significant
+Slovakia,SVK,-0.093026385,0.207874878,0.2424,0,Not significant
+Czechia,CZE,-0.14057626,0.473157707,0.0532,0,Not significant
+Eritrea,ERI,-0.645554036,0.759433905,0.1146,0,Not significant
+Paraguay,PRY,-0.277897239,0.029527629,0.2796,0,Not significant
+Yemen,YEM,-0.440487139,-0.230885116,0.2087,0,Not significant
+Saudi Arabia,SAU,-0.143802116,0.1300831,0.2462,0,Not significant
+Morocco,MAR,-0.412827012,-0.003932057,0.433,0,Not significant
+Egypt,EGY,-0.301932918,-0.001613855,0.4826,0,Not significant
+Djibouti,DJI,-0.53462724,0.646696581,0.099,0,Not significant
+Bosnia and Herzegovina,BIH,-0.550713375,0.238961113,0.3256,0,Not significant
+North Macedonia,MKD,-0.486112763,0.011445562,0.4919,0,Not significant
+Republic of Serbia,SRB,-0.304289381,-0.004259763,0.1897,0,Not significant
+Montenegro,MNE,-0.454981347,0.187856589,0.23,0,Not significant
+United Republic of Tanzania,TZA,-0.498451094,0.548603247,0.0029,3,Low-Low
+Democratic Republic of the Congo,COD,-0.615092421,1.09099792,0.0002,3,Low-Low
+Kenya,KEN,-0.455249834,0.528497092,0.0023,3,Low-Low
+Sudan,SDN,-0.511880628,0.818176109,0.0002,3,Low-Low
+Chad,TCD,-1,2.854831891,0.0004,3,Low-Low
+Cuba,CUB,-0.342041676,0,0.0001,3,Low-Low
+Senegal,SEN,-0.48515412,0.647422642,0.002,3,Low-Low
+Mali,MLI,-0.716209026,1.228505929,0.0033,3,Low-Low
+Benin,BEN,-0.602515846,1.262757055,0.0008,3,Low-Low
+Niger,NER,-0.886931325,1.95230631,0.0003,3,Low-Low
+Nigeria,NGA,-0.647320798,1.512874606,0.0038,3,Low-Low
+Cameroon,CMR,-0.627381447,1.270980966,0.0001,3,Low-Low
+Ghana,GHA,-0.379284749,0.234645561,0.0298,3,Low-Low
+Ivory Coast,CIV,-0.57804968,0.86424992,0.0083,3,Low-Low
+Guinea,GIN,-0.655527484,1.305247554,0.0007,3,Low-Low
+Liberia,LBR,-0.650926235,1.363130156,0.01,3,Low-Low
+Sierra Leone,SLE,-0.753903547,1.726195016,0.0296,3,Low-Low
+Burkina Faso,BFA,-0.565226821,0.950322787,0.0009,3,Low-Low
+Central African Republic,CAF,-0.946740573,2.704277656,0.0002,3,Low-Low
+Republic of the Congo,COG,-0.477541752,0.57952925,0.0045,3,Low-Low
+Zambia,ZMB,-0.520576095,0.454150957,0.0274,3,Low-Low
+Madagascar,MDG,-0.717480318,0,0.0001,3,Low-Low
+Vanuatu,VUT,-0.535905075,0,0.0001,3,Low-Low
+Solomon Islands,SLB,-0.614844653,0,0.0001,3,Low-Low
+Sri Lanka,LKA,-0.404519295,0,0.0001,3,Low-Low
+Philippines,PHL,-0.400213307,0,0.0001,3,Low-Low
+Libya,LBY,-0.406455962,0.265645279,0.0151,3,Low-Low
+Ethiopia,ETH,-0.479495874,0.625694816,0.0009,3,Low-Low
+Uganda,UGA,-0.509565659,0.66685471,0.0053,3,Low-Low
+Rwanda,RWA,-0.565349333,0.783097695,0.0216,3,Low-Low
+South Sudan,SSD,-0.88131524,1.789386812,0.0039,3,Low-Low
+North Korea,PRK,-0.60768853,-1.863736514,0.0028,2,Low-High
+Mongolia,MNG,-0.333305055,-0.14712886,0.0142,2,Low-High
+Bhutan,BTN,-0.486230512,-0.819726885,0.0399,2,Low-High
+Nepal,NPL,-0.550618994,-1.11596877,0.0399,2,Low-High
+Fiji,FJI,-0.306215919,0,0.0001,4,High-Low
+The Bahamas,BHS,0,0,0.0001,4,High-Low
+Greenland,GRL,-0.026235787,0,0.0001,4,High-Low
+Puerto Rico,PRI,-0.093856394,0,0.0001,4,High-Low
+Jamaica,JAM,-0.132694771,0,0.0001,4,High-Low
+Algeria,DZA,-0.30471606,-0.008884207,0.0159,4,High-Low
+New Zealand,NZL,-0.17566821,0,0.0001,4,High-Low
+Australia,AUS,0.330736034,0,0.0001,4,High-Low
+China,CHN,0.543596279,-1.227983168,0.0447,4,High-Low
+Iceland,ISL,0.049612997,0,0.0001,4,High-Low
+Japan,JPN,0.136395994,0,0.0001,4,High-Low
+Cyprus,CYP,-0.202838222,0,0.0001,4,High-Low
+Trinidad and Tobago,TTO,-0.26113576,0,0.0001,4,High-Low
+Canada,CAN,0.462449541,9.213835431,0.0071,1,High-High
+United States of America,USA,0.757990245,7.073127492,0.0052,1,High-High
+Norway,-99,0.269788511,3.051996502,0.007,1,High-High
+Mexico,MEX,0.104414013,1.657592347,0.0257,1,High-High
+France,-99,0.332466056,2.330950267,0.0023,1,High-High
+Sweden,SWE,0.436594368,4.419543125,0.0118,1,High-High
+Austria,AUT,-0.207085174,0.296904805,0.0154,1,High-High
+Germany,DEU,0.107471512,1.611148758,0.0009,1,High-High
+Switzerland,CHE,0.045153625,1.692848339,0.0059,1,High-High
+Luxembourg,LUX,-0.036159925,1.323459694,0.0118,1,High-High
+Belgium,BEL,-0.06234654,1.229575899,0.0048,1,High-High
+Portugal,PRT,-0.136618997,1.221017114,0.0436,1,High-High
+Spain,ESP,0.326858171,2.891428846,0.0395,1,High-High
+Ireland,IRL,0.024607745,2.937068774,0.0113,1,High-High
+Italy,ITA,0.24395168,1.767930461,0.0342,1,High-High
+Finland,FIN,0.172289642,2.712156728,0.0051,1,High-High

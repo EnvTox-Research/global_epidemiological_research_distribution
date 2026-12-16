@@ -1,0 +1,683 @@
+node_id	community_raw	node_type	community
+(1,1,3,3-Tetramethylbutyl)phenol	0	Chemical	M1
+(2R)-2-acetamido-3-(3,4-dihydroxybutylsulfanyl)propanoic acid	3	Chemical	M4
+(4-chloro-2-Methylphenoxy)acetic acid	1	Chemical	M2
+1, 3-Dichloropropene	0	Chemical	M1
+1,1,1-Trichloroethane	1	Chemical	M2
+1,1-Dichloroethylene	0	Chemical	M1
+1,2,3,4,6,7,8-Heptachlorodibenzodioxin	0	Chemical	M1
+1,2,3,4,6,7,8-Heptachlorodibenzofuran	0	Chemical	M1
+1,2,3,4,6,7,9-Heptachlorodibenzodioxin	0	Chemical	M1
+1,2,3,4,7,8,9-Heptachlorodibenzofuran	0	Chemical	M1
+1,2,3,4,7,8-Hexachlorodibenzodioxin	0	Chemical	M1
+1,2,3,4,7,8-Hexachlorodibenzofuran	0	Chemical	M1
+1,2,3,6,7,8-Hexachlorodibenzo-p-dioxin	0	Chemical	M1
+1,2,3,6,7,8-Hexachlorodibenzofuran	0	Chemical	M1
+1,2,3,7,8,9-Hexachlorodibenzo-p-dioxin	0	Chemical	M1
+1,2,3,7,8,9-Hexachlorodibenzofuran	0	Chemical	M1
+1,2,3,7,8-Pentachlorodibenzo-p-dioxin	0	Chemical	M1
+1,2,3,7,8-Pentachlorodibenzofuran	0	Chemical	M1
+1,2,4-Trimethyl-benzene	1	Chemical	M2
+1,2-Dibromo-3-chloropropane	0	Chemical	M1
+1,2-Dichlorobenzene	2	Chemical	M3
+1,2-Dichloroethane	4	Chemical	M5
+1,2-Dihydroxybenzene	3	Chemical	M4
+1,3-Butadiene	2	Chemical	M3
+1,7-Dimethylphenanthrene	0	Chemical	M1
+1-Hydroxynapthalene	1	Chemical	M2
+1-Hydroxyphenanthrene	1	Chemical	M2
+1-Hydroxypyrene	1	Chemical	M2
+1-Methylphenanthrene	0	Chemical	M1
+1-Trichloroethane	0	Chemical	M1
+1⁢m-PFOS	0	Chemical	M1
+2,2',4,4',5,5'-Hexabromobiphenyl	3	Chemical	M4
+2,2-Dichloroethenyl dimethylphosphate	1	Chemical	M2
+2,2′,3,3′,4,5,6,6′-Octachlorobiphenyl	0	Chemical	M1
+2,2′,3,3′,4,5′,6′-Heptachlorobiphenyl	0	Chemical	M1
+2,2′,3,4,4′,5′,6-Heptachlorobiphenyl	0	Chemical	M1
+2,2′,3,4′,5,5′-Hexachlorobiphenyl	0	Chemical	M1
+2,2′,4,4′,6-Pentabromodiphenyl ether	0	Chemical	M1
+2,2′-Thiodiacetic acid	2	Chemical	M3
+2,3,3',4,4',5'-hexabromobiphenyl	2	Chemical	M3
+2,3,3′,4,4′-Pentachlorobiphenyl	0	Chemical	M1
+2,3,4,6,7,8-Hexachlorodibenzofuran	0	Chemical	M1
+2,3,4,7,8-Pentachlorodibenzofuran	0	Chemical	M1
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	1	Chemical	M2
+2,3,7,8-Tetrachlorodibenzofuran	0	Chemical	M1
+2,3′,4,4′,5-Pentachlorobiphenyl	0	Chemical	M1
+2,4,5-Trichlorophenoxyacetic acid	1	Chemical	M2
+2,4-Dichlorophenol	0	Chemical	M1
+2,4-Dichlorophenoxyacetic acid	1	Chemical	M2
+2,4-Dihydroxybenzophenone	0	Chemical	M1
+2,4-Dinitrotoluene	0	Chemical	M1
+2,5-Dichlorophenol	0	Chemical	M1
+2,6-Dinitroaniline	4	Chemical	M5
+2-Aminobenzothiazole	2	Chemical	M3
+2-Aminothiazoline-4-carboxylic acid	3	Chemical	M4
+2-Hydroxy-benzothiazole	2	Chemical	M3
+2-Hydroxyethyl Methacrylate	3	Chemical	M4
+2-Hydroxyfluorene	1	Chemical	M2
+2-Hydroxynaphthalene	1	Chemical	M2
+2-Hydroxyphenanthrene	1	Chemical	M2
+2-Hydroxypropyl methacrylate	3	Chemical	M4
+2-Isopropyl-6-methyl-4-pyrimidinol	0	Chemical	M1
+2-Methylhippuric Acid	3	Chemical	M4
+2-Methylphenanthrene	0	Chemical	M1
+2-Methylthio-benzothiazole	2	Chemical	M3
+2-Thioxothiazolidine-4-carboxylic acid	3	Chemical	M4
+3'-Hydroxycotinine	3	Chemical	M4
+3,4-Dichlorophenol	3	Chemical	M4
+3,5,6-Trichloro-2-pyridinol	0	Chemical	M1
+3,6-Dimethylphenanthrene	0	Chemical	M1
+3-Hydroxyfluorene	1	Chemical	M2
+3-Hydroxyphenanthrene	1	Chemical	M2
+3-Methylphenanthrene	0	Chemical	M1
+3-Phenoxybenzoic acid	0	Chemical	M1
+4'-Methyl-epigallocatechin	5	Chemical	M6
+4,4'-(1-Phenylethylidene)bisphenol	0	Chemical	M1
+4-CCT	3	Chemical	M4
+4-Fluoro-3-phenoxybenzoic acid	0	Chemical	M1
+4-Hydroxyphenyl-diphenyl phosphate	2	Chemical	M3
+6:2 Cl-PFESA	0	Chemical	M1
+6⁢m-PFOS	0	Chemical	M1
+8-Hydroxy-2′-deoxyguanosine	0	Chemical	M1
+8:2 Cl-PFESA	0	Chemical	M1
+9-Hydroxyfluorene	1	Chemical	M2
+9-methylphenanthrene	0	Chemical	M1
+Abamectin	4	Chemical	M5
+Abatacept	2	Chemical	M3
+Acenaphthene	0	Chemical	M1
+Acenaphthylene	0	Chemical	M1
+Acephate	1	Chemical	M2
+Acetaldehyde	2	Chemical	M3
+Acetochlor	1	Chemical	M2
+Acetone	1	Chemical	M2
+Acifluorfen	1	Chemical	M2
+Acrylonitrile	1	Chemical	M2
+Aflatoxin	5	Chemical	M6
+Aflatoxin B1	5	Chemical	M6
+Alachlor	1	Chemical	M2
+Albuterol	4	Chemical	M5
+Alcohol	1	Chemical	M2
+Aldicarb	1	Chemical	M2
+Aldrin	1	Chemical	M2
+Aluminium	2	Chemical	M3
+Amifampridine	2	Chemical	M3
+Androstenedione	1	Chemical	M2
+Antimony	2	Chemical	M3
+Arginine thiazolidinecarboxylate	2	Chemical	M3
+Arsenic	2	Chemical	M3
+Asbestos	1	Chemical	M2
+Aspirin	5	Chemical	M6
+Asulam	6	Chemical	M7
+Atorvastatin	5	Chemical	M6
+Atrazine	1	Chemical	M2
+Aurum	3	Chemical	M4
+Azathioprine	2	Chemical	M3
+BDE-153	0	Chemical	M1
+BDE-47	0	Chemical	M1
+Bacillus thuringiensis	1	Chemical	M2
+Barium	2	Chemical	M3
+Belimumab	2	Chemical	M3
+Benfluorex	3	Chemical	M4
+Benomyl	3	Chemical	M4
+Bentazon	1	Chemical	M2
+Benzene	2	Chemical	M3
+Benzo(a)pyrene diol epoxide	1	Chemical	M2
+Benzo(b)fluoranthene	2	Chemical	M3
+Benzo(g,h,i)perylene	2	Chemical	M3
+Benzo(k)fluoranthene	2	Chemical	M3
+Benzo[a]pyrene	2	Chemical	M3
+Benzoapyrene	2	Chemical	M3
+Benzophenone-3	0	Chemical	M1
+Benzotriazole	2	Chemical	M3
+Benzyl butyl phthalate	3	Chemical	M4
+Beryllium	2	Chemical	M3
+Bipyridylium	4	Chemical	M5
+Bis(1,3-dichloro-2-propyl) phosphate	0	Chemical	M1
+Bis(1-chloro-2-propyl) phosphate	0	Chemical	M1
+Bis(2-butoxyethyl) phosphate	2	Chemical	M3
+Bis(2-chloroethyl) phosphate	0	Chemical	M1
+Bisphenol A	0	Chemical	M1
+Bisphenol B	0	Chemical	M1
+Bisphenol F	0	Chemical	M1
+Bisphenol P	0	Chemical	M1
+Bisphenol S	0	Chemical	M1
+Bisphenol Z	0	Chemical	M1
+Bromocriptine	3	Chemical	M4
+Bromodichloromethane	4	Chemical	M5
+Bromoform	4	Chemical	M5
+Bromoxynil	1	Chemical	M2
+Butachlor	1	Chemical	M2
+Butadiene	2	Chemical	M3
+Butylate	1	Chemical	M2
+Cabergoline	3	Chemical	M4
+Cadmium	2	Chemical	M3
+Caffeine	5	Chemical	M6
+Calcium	3	Chemical	M4
+Captan	1	Chemical	M2
+Carbamate	1	Chemical	M2
+Carbamazepine	4	Chemical	M5
+Carbaryl	1	Chemical	M2
+Carbofuran	1	Chemical	M2
+Carbon Black	1	Chemical	M2
+Carbon dioxide	2	Chemical	M3
+Carbon monooxide	3	Chemical	M4
+Carbon tetrachloride	1	Chemical	M2
+Cerium	3	Chemical	M4
+Cerivastatin	5	Chemical	M6
+Cesium	2	Chemical	M3
+Chloramben	1	Chemical	M2
+Chloramine	3	Chemical	M4
+Chlorate	4	Chemical	M5
+Chlorbufam	6	Chemical	M7
+Chlordane	1	Chemical	M2
+Chlordecone	1	Chemical	M2
+Chlordiazepoxide	1	Chemical	M2
+Chlorimuron	1	Chemical	M2
+Chlorimuron ethyl	1	Chemical	M2
+Chlorinated alkanes	1	Chemical	M2
+Chlorine	3	Chemical	M4
+Chlorite	4	Chemical	M5
+Chloroform	4	Chemical	M5
+Chloropicrin	1	Chemical	M2
+Chlorothalonil	1	Chemical	M2
+Chlorpyrifos	1	Chemical	M2
+Chromium	2	Chemical	M3
+Cis-Nonachlor	0	Chemical	M1
+Clethodim	1	Chemical	M2
+Clomazone	1	Chemical	M2
+Clopyralid	1	Chemical	M2
+Cloransulam-methyl	1	Chemical	M2
+Cobalt	2	Chemical	M3
+Copper	2	Chemical	M3
+Cotinine	2	Chemical	M3
+Coumaphos	1	Chemical	M2
+Coxibs	2	Chemical	M3
+Cuprobam	6	Chemical	M7
+Cyanazine	1	Chemical	M2
+Cyclohexane	2	Chemical	M3
+Cyfluthrin	1	Chemical	M2
+DBuP	3	Chemical	M4
+DDE	0	Chemical	M1
+DDT	1	Chemical	M2
+Dexfenfluramine	3	Chemical	M4
+Di(2-ethylhexyl) phthalate	1	Chemical	M2
+Di-n-butyl phthalate	3	Chemical	M4
+Diallate	6	Chemical	M7
+Diazepam	1	Chemical	M2
+Diazinon	1	Chemical	M2
+Dibenz[a,h]anthracene	2	Chemical	M3
+Dibenzothiophene	3	Chemical	M4
+Dibromoacetic acid	4	Chemical	M5
+Dibromochloromethane	4	Chemical	M5
+Dicamba	1	Chemical	M2
+Dicarboximide	4	Chemical	M5
+Dichloroacetic acid	4	Chemical	M5
+Diclofopmethyl	1	Chemical	M2
+Dicofol	1	Chemical	M2
+Dieldrin	1	Chemical	M2
+Diethyl Ether	3	Chemical	M4
+Diethyl phosphate	3	Chemical	M4
+Diethylstilbestrol	3	Chemical	M4
+Digoxin	1	Chemical	M2
+Dimethenamid	1	Chemical	M2
+Dimethoate	1	Chemical	M2
+Dimethyl phosphorothioate	3	Chemical	M4
+Dimethylphosphate	7	Chemical	M8
+Dimethylphosphine	3	Chemical	M4
+Dimethylthiophosphate	7	Chemical	M8
+Dimetilan	6	Chemical	M7
+Dinitroaniline	1	Chemical	M2
+Diphenyl chlorophosphate	3	Chemical	M4
+Diphenyl phosphate	0	Chemical	M1
+Disulfoton	1	Chemical	M2
+Dithiocarbamate	4	Chemical	M5
+Dithiocarbamate-ethylene thiourea	4	Chemical	M5
+Endosulfan	1	Chemical	M2
+Endosulfan sulfate	1	Chemical	M2
+Endrin	2	Chemical	M3
+Epicatechin	5	Chemical	M6
+Epicholecalciferol	1	Chemical	M2
+Epigallocatechin	5	Chemical	M6
+Ethylbenzene	2	Chemical	M3
+Ethylchloride	4	Chemical	M5
+Ethylene oxide	6	Chemical	M7
+Ethylparaben	0	Chemical	M1
+Fenoprop	1	Chemical	M2
+Fenoxaprop-p-ethyl	1	Chemical	M2
+Fenoxycarb	6	Chemical	M7
+Ferrum	2	Chemical	M3
+Fluazifop-butyl	1	Chemical	M2
+Flumetsulam	1	Chemical	M2
+Fluoranthene	2	Chemical	M3
+Fluorene	0	Chemical	M1
+Fluvastatin	5	Chemical	M6
+Fomesafen	1	Chemical	M2
+Fonofos	1	Chemical	M2
+Formaldehyde	3	Chemical	M4
+Formetanate	6	Chemical	M7
+Freon	1	Chemical	M2
+Fumonisin B1	5	Chemical	M6
+Furosemide	1	Chemical	M2
+Gallium	3	Chemical	M4
+Genistein	2	Chemical	M3
+Glufosinate-ammonium	1	Chemical	M2
+Glyphosate	1	Chemical	M2
+HFPO-DA	0	Chemical	M1
+Heptachlor	1	Chemical	M2
+Heptachlor epoxide	0	Chemical	M1
+Hexachlorobenzene	0	Chemical	M1
+Hexane	2	Chemical	M3
+Hexavalent Chromium	1	Chemical	M2
+Hippuric acid	3	Chemical	M4
+Homomethyl salicylate	0	Chemical	M1
+Hydrochlorothiazide	1	Chemical	M2
+Hydroxy-naphthalene	0	Chemical	M1
+Hydroxychloroquine	2	Chemical	M3
+Ibuprofen	4	Chemical	M5
+Imazaquin	1	Chemical	M2
+Imazethapyr	1	Chemical	M2
+Imiglucerase	2	Chemical	M3
+Incretins	5	Chemical	M6
+Indeno[1,2,3-cd]pyrene	2	Chemical	M3
+Indomethacin	1	Chemical	M2
+Insulin	2	Chemical	M3
+Interferon beia-1a	2	Chemical	M3
+Interferons	2	Chemical	M3
+Isolan	6	Chemical	M7
+Isopropanol	1	Chemical	M2
+Isoxaflutole	1	Chemical	M2
+Lambda-cyhalothrin	1	Chemical	M2
+Lead	2	Chemical	M3
+Leflunomide	2	Chemical	M3
+Levodopa	2	Chemical	M3
+Linuron	1	Chemical	M2
+Lithium	2	Chemical	M3
+Lopinavir	2	Chemical	M3
+Lovastatin	5	Chemical	M6
+Maalox	1	Chemical	M2
+Macitentan	2	Chemical	M3
+Magnesium	3	Chemical	M4
+Malathion	1	Chemical	M2
+Malathion dicarboxylic acid	0	Chemical	M1
+Maleic hydrazide	1	Chemical	M2
+Mancopper	6	Chemical	M7
+Mancozeb	3	Chemical	M4
+Maneb	1	Chemical	M2
+MeFOSAA	0	Chemical	M1
+Mecoprop	1	Chemical	M2
+Melamine	3	Chemical	M4
+Memantine	2	Chemical	M3
+Mepolizumab	2	Chemical	M3
+Mercury	2	Chemical	M3
+Mesotrione	1	Chemical	M2
+Metalaxyl	1	Chemical	M2
+Metformin	5	Chemical	M6
+Methane	3	Chemical	M4
+Methomyl	6	Chemical	M7
+Methotrexate	2	Chemical	M3
+Methoxychlor	1	Chemical	M2
+Methyl Bromide	1	Chemical	M2
+Methyl p-hydroxybenzoate	0	Chemical	M1
+Methyl tert-butyl ether	2	Chemical	M3
+Methyldopa	1	Chemical	M2
+Methylene chloride	1	Chemical	M2
+Methylethyl ketone	1	Chemical	M2
+Metolachlor	1	Chemical	M2
+Metribuzin	1	Chemical	M2
+Mevinphos	1	Chemical	M2
+Microcystin	5	Chemical	M6
+Microcystin-LR	5	Chemical	M6
+Mirex	0	Chemical	M1
+Molybdenum	2	Chemical	M3
+Mono(2-ethylhexyl) phthalate	0	Chemical	M1
+Mono(carboxyisononyl) phthalate	3	Chemical	M4
+Mono(carboxynonyl) phthalate	0	Chemical	M1
+Mono-(2-carboxymethylhexyl) phthalate	1	Chemical	M2
+Mono-(2-ethyl-5-carboxypentyl) phthalate	0	Chemical	M1
+Mono-(2-ethyl-5-hydroxyhexyl) phthalate	0	Chemical	M1
+Mono-(2-ethyl-5-oxohexyl) phthalate	0	Chemical	M1
+Mono-(3-carboxypropyl) phthalate	0	Chemical	M1
+Mono-benzyl phthalate	0	Chemical	M1
+Mono-n-butyl phthalate	0	Chemical	M1
+Monocarboxyoctyl phthalate	0	Chemical	M1
+Monochloroacetic acid	4	Chemical	M5
+Monoethyl phthalate	0	Chemical	M1
+Monoisobutyl phthalate	0	Chemical	M1
+Monomethyl phthalate	2	Chemical	M3
+Mycophenolic acid	2	Chemical	M3
+N,N-Diethyl-m-toluamide	0	Chemical	M1
+N-Acetyl-S-(2-carbamoylethyl)-L-cysteine	3	Chemical	M4
+N-Acetyl-S-(2-carboxyethyl)-L-cysteine Bis(dicyclohexylamine) Salt	2	Chemical	M3
+N-Acetyl-S-(2-cyanoethyl)-L-cysteine	3	Chemical	M4
+N-Acetyl-S-(3-hydroxypropyl)cysteine	3	Chemical	M4
+N-Acetyl-S-(3-hydroxypropyl-1-methyl)-L-cysteine	3	Chemical	M4
+N-Nitrosodimethylamine	3	Chemical	M4
+N-acetyl-S-(N-methylcarbamoyl)cysteine	3	Chemical	M4
+N-acetyl-S-(n-propyl)-L-cysteine	2	Chemical	M3
+N-decane	1	Chemical	M2
+N-methyl carbamate	4	Chemical	M5
+NO	3	Chemical	M4
+NO2	3	Chemical	M4
+Naphthalene	0	Chemical	M1
+Naproxen	4	Chemical	M5
+Nickel	2	Chemical	M3
+Nicosulfuron	1	Chemical	M2
+Nicotine	1	Chemical	M2
+Nitrate	1	Chemical	M2
+Nitrogen oxide	3	Chemical	M4
+Nitroglycerin	1	Chemical	M2
+Nonylphenol	0	Chemical	M1
+O,O-Diethyl dithiophosphate	3	Chemical	M4
+O,O-diethyl phosphorothioate	3	Chemical	M4
+O,O-dimethyl phosphorodithioate	3	Chemical	M4
+O,p'-DDT	0	Chemical	M1
+O3	3	Chemical	M4
+Ochratoxin A	5	Chemical	M6
+Octachlorodibenzo-p-dioxin	0	Chemical	M1
+Octachlorodibenzofuran	0	Chemical	M1
+Octocrylene	0	Chemical	M1
+Octylphenol	0	Chemical	M1
+Olanzapine	2	Chemical	M3
+Omalizumab	2	Chemical	M3
+Ondansetron	4	Chemical	M5
+Oxybate sodium	2	Chemical	M3
+Oxychlordane	0	Chemical	M1
+Oxytetracycline	3	Chemical	M4
+P-Nitrophenol	0	Chemical	M1
+PBDE-153	0	Chemical	M1
+PBDE-154	3	Chemical	M4
+PBDE-17	3	Chemical	M4
+PBDE-183	0	Chemical	M1
+PBDE-209	3	Chemical	M4
+PBDE-28	0	Chemical	M1
+PBDE-66	3	Chemical	M4
+PBDE-85	3	Chemical	M4
+PBDE-99	0	Chemical	M1
+PCB-101	0	Chemical	M1
+PCB-114	0	Chemical	M1
+PCB-123	0	Chemical	M1
+PCB-126	0	Chemical	M1
+PCB-128	3	Chemical	M4
+PCB-138	0	Chemical	M1
+PCB-149	0	Chemical	M1
+PCB-151	0	Chemical	M1
+PCB-153	0	Chemical	M1
+PCB-156	0	Chemical	M1
+PCB-157	0	Chemical	M1
+PCB-158	0	Chemical	M1
+PCB-167	0	Chemical	M1
+PCB-169	0	Chemical	M1
+PCB-170	0	Chemical	M1
+PCB-18	0	Chemical	M1
+PCB-180	0	Chemical	M1
+PCB-183	0	Chemical	M1
+PCB-187	0	Chemical	M1
+PCB-189	0	Chemical	M1
+PCB-191	0	Chemical	M1
+PCB-194	0	Chemical	M1
+PCB-195	0	Chemical	M1
+PCB-196	0	Chemical	M1
+PCB-201	0	Chemical	M1
+PCB-203	0	Chemical	M1
+PCB-206	0	Chemical	M1
+PCB-209	0	Chemical	M1
+PCB-28	0	Chemical	M1
+PCB-44	0	Chemical	M1
+PCB-48	0	Chemical	M1
+PCB-49	0	Chemical	M1
+PCB-52	0	Chemical	M1
+PCB-66	0	Chemical	M1
+PCB-74	0	Chemical	M1
+PCB-77	0	Chemical	M1
+PCB-78	0	Chemical	M1
+PCB-81	0	Chemical	M1
+PCB-97	0	Chemical	M1
+PCB-99	0	Chemical	M1
+PFBA	0	Chemical	M1
+PFBS	0	Chemical	M1
+PFDA	0	Chemical	M1
+PFDoA	0	Chemical	M1
+PFHpA	0	Chemical	M1
+PFHpS	0	Chemical	M1
+PFHxA	0	Chemical	M1
+PFHxS	0	Chemical	M1
+PFNA	0	Chemical	M1
+PFPeA	0	Chemical	M1
+PFPeS	0	Chemical	M1
+PFUdA	5	Chemical	M6
+PFUnDA	0	Chemical	M1
+PM1.0	0	Chemical	M1
+PM1.0-2.5	0	Chemical	M1
+PM10	3	Chemical	M4
+PM2.5	3	Chemical	M4
+PM2.5–10	3	Chemical	M4
+Paraldehyde	1	Chemical	M2
+Paraquat	1	Chemical	M2
+Parathion	1	Chemical	M2
+Pendimethalin	1	Chemical	M2
+Pentachlorobenzene	2	Chemical	M3
+Pentachlorophenol	2	Chemical	M3
+Perfluorohexane sulfonate	7	Chemical	M8
+Perfluorononanoate	0	Chemical	M1
+Perfluorooctane sulfonate	0	Chemical	M1
+Perfluorooctanoate	0	Chemical	M1
+Pergolide	3	Chemical	M4
+Permethrin	1	Chemical	M2
+Perylene	3	Chemical	M4
+Petroleum	1	Chemical	M2
+Petroleum Oil	1	Chemical	M2
+Phenanthrene	0	Chemical	M1
+Phenylglyoxylic acid	3	Chemical	M4
+Phorate	1	Chemical	M2
+Phosphonicacid	1	Chemical	M2
+Phosphonoglycine	4	Chemical	M5
+Picloram	1	Chemical	M2
+Pravastatin	5	Chemical	M6
+Pregabalin	2	Chemical	M3
+Propamocarb	6	Chemical	M7
+Propanil	1	Chemical	M2
+Propene	2	Chemical	M3
+Propoxur	1	Chemical	M2
+Propranolol	1	Chemical	M2
+Propyl paraben	0	Chemical	M1
+Pyrene	2	Chemical	M3
+Pyrethroid	4	Chemical	M5
+Pyridazinone	4	Chemical	M5
+Radon	6	Chemical	M7
+Ranibizumab	2	Chemical	M3
+Repaglinide	5	Chemical	M6
+Rimsulfuron	1	Chemical	M2
+Riociguat	2	Chemical	M3
+Risperidone	2	Chemical	M3
+Ritonavir	2	Chemical	M3
+Rituximab	2	Chemical	M3
+Romiplostim	2	Chemical	M3
+Rosuvastatin	5	Chemical	M6
+S-ethyl dipropylthiocarbamate	1	Chemical	M2
+SO2	3	Chemical	M4
+Selenium	2	Chemical	M3
+Sethoxydim	1	Chemical	M2
+SiO2	1	Chemical	M2
+Sildenafil	2	Chemical	M3
+Silica	1	Chemical	M2
+Silicone	4	Chemical	M5
+Simazine	1	Chemical	M2
+Simvastatin	5	Chemical	M6
+Sirolimus	2	Chemical	M3
+Sodium	0	Chemical	M1
+Sodium bentazon	1	Chemical	M2
+Stannum	2	Chemical	M3
+Strobin	4	Chemical	M5
+Strontium	2	Chemical	M3
+Styrene	1	Chemical	M2
+Sulfasalazine	0	Chemical	M1
+Sulfur	3	Chemical	M4
+Talc	0	Chemical	M1
+Tebupirimfos	1	Chemical	M2
+Tefluthrin	1	Chemical	M2
+Terbufos	1	Chemical	M2
+Testosterone	5	Chemical	M6
+Tetrachlorodibenzodioxin	0	Chemical	M1
+Tetrafluoroethylene	2	Chemical	M3
+Thallium	0	Chemical	M1
+Thiazolidinedione	5	Chemical	M6
+Thifensulfuron-methyl	1	Chemical	M2
+Thiocarbamates	1	Chemical	M2
+Thiofanox	6	Chemical	M7
+Thiram	6	Chemical	M7
+Titanium	2	Chemical	M3
+Tocilizumab	2	Chemical	M3
+Tofacitinib	2	Chemical	M3
+Toluene	2	Chemical	M3
+Toluene/xylene	1	Chemical	M2
+Toxaphene	1	Chemical	M2
+Triazine	4	Chemical	M5
+Trichloramine	3	Chemical	M4
+Trichloroacetic acid	4	Chemical	M5
+Trichloroethylene	1	Chemical	M2
+Triclocarban	0	Chemical	M1
+Triclopyr	1	Chemical	M2
+Triclosan	0	Chemical	M1
+Trifluralin	1	Chemical	M2
+Trivalent Chromium	1	Chemical	M2
+Uranium	2	Chemical	M3
+Urea	4	Chemical	M5
+Uric acid	3	Chemical	M4
+Valproic acid	4	Chemical	M5
+Vanadium	2	Chemical	M3
+Vinyl chloride	5	Chemical	M6
+Vitavax	1	Chemical	M2
+Wolfram	2	Chemical	M3
+Xylene	1	Chemical	M2
+Zinc	2	Chemical	M3
+bisphenol AF	0	Chemical	M1
+m-Xylene	2	Chemical	M3
+n-PFHxS	0	Chemical	M1
+n-PFOS	0	Chemical	M1
+o-Xylene	2	Chemical	M3
+p-Dichlorobenzene	2	Chemical	M3
+p-Xylene	2	Chemical	M3
+t,t-Muconic acid	2	Chemical	M3
+t-Nonachlor	0	Chemical	M1
+t-PFOS	0	Chemical	M1
+α-Hexachlorocyclohexane	2	Chemical	M3
+β-Hexachlorocyclohexane	0	Chemical	M1
+γ-Hexachlorocyclohexane	1	Chemical	M2
+Ｍanganese	2	Chemical	M3
+ADHD	2	Disease	M3
+Acute Myelocytic Leukemia	2	Disease	M3
+Acute lymphoblastic leukemia	2	Disease	M3
+Allergic rhinitis	3	Disease	M4
+Alzheimer	3	Disease	M4
+Anencephaly	4	Disease	M5
+Ankylosing spondylitis	0	Disease	M1
+Anxiety problem	3	Disease	M4
+Appendicitis	3	Disease	M4
+Arthritis	3	Disease	M4
+Asthma	3	Disease	M4
+Autism	3	Disease	M4
+Bipolar disorder	3	Disease	M4
+Bladder cancer	1	Disease	M2
+Brain cancer	2	Disease	M3
+Brain infarction	3	Disease	M4
+Brain neoplasm	6	Disease	M7
+Breast cancer	0	Disease	M1
+Breast carcinoma	1	Disease	M2
+Bronchial disease	3	Disease	M4
+Cancer	2	Disease	M3
+Cardiac arrhythmia	3	Disease	M4
+Cardiovascular conditions	3	Disease	M4
+Cardiovascular disease	3	Disease	M4
+Cataract	2	Disease	M3
+Center nervous system cancer	6	Disease	M7
+Cervical carcinoma	3	Disease	M4
+Chronic Bronchitis	1	Disease	M2
+Chronic kidney disease	3	Disease	M4
+Cirrhosis of liver	5	Disease	M6
+Cleft lip	4	Disease	M5
+Cleft palate	4	Disease	M5
+Congenital heart disease	3	Disease	M4
+Coronary artery disease	2	Disease	M3
+Coronary syndrome	3	Disease	M4
+Depressive disorder	3	Disease	M4
+Dermatitis	3	Disease	M4
+Diabetes	1	Disease	M2
+Diabetes mellitus	2	Disease	M3
+Early kidney damage	2	Disease	M3
+End-stage renal disease	1	Disease	M2
+Endometrial cancer	2	Disease	M3
+Endometriosis	0	Disease	M1
+Epilepsy	3	Disease	M4
+Fatty liver	0	Disease	M1
+Gastric carcinoma	3	Disease	M4
+Gestational diabetes mellitus	3	Disease	M4
+Gestational hypertensive disorders	3	Disease	M4
+Glioma	6	Disease	M7
+Gout	0	Disease	M1
+Heart failure	3	Disease	M4
+Hemorrhagic stroke	3	Disease	M4
+Hepatocellular carcinoma	5	Disease	M6
+High phobic anxiety	2	Disease	M3
+Hyperlipidemia	2	Disease	M3
+Hypertension	2	Disease	M3
+Hyperuricemia	0	Disease	M1
+Hypothyroidism	3	Disease	M4
+Impaired glucose tolerance and gestational	7	Disease	M8
+Insomnia	3	Disease	M4
+Intracerebral hemorrhage	3	Disease	M4
+Ischemic stroke	3	Disease	M4
+Kidney cancer	2	Disease	M3
+Leukemia	2	Disease	M3
+Lung cancer	1	Disease	M2
+Lymphoid leukaemia	2	Disease	M3
+Lymphoma	2	Disease	M3
+Maternal depressive disorder	2	Disease	M3
+Meningiomas	6	Disease	M7
+Multiple myeloma	1	Disease	M2
+Myeloid leukemia	2	Disease	M3
+Myocardial Infarction	3	Disease	M4
+Myositis	3	Disease	M4
+Nasal cavity polyp	3	Disease	M4
+Nephritis	1	Disease	M2
+Nephrolithiasis	3	Disease	M4
+Non-Hodgkinlymphoma	2	Disease	M3
+Nonalcoholic fatty liver disease	2	Disease	M3
+Obesity	0	Disease	M1
+Open-angle glaucoma	2	Disease	M3
+Orofacial clefts	2	Disease	M3
+Osteoporosis	2	Disease	M3
+Otitis media	3	Disease	M4
+Ovarian cancer	0	Disease	M1
+Ovarian cyst	2	Disease	M3
+Pancreatitis	2	Disease	M3
+Parkinson	2	Disease	M3
+Pediatric asthma	2	Disease	M3
+Peptic ulcer diseases	3	Disease	M4
+Peripheral neuropathy	2	Disease	M3
+Pneumonitis	3	Disease	M4
+Polycystic ovary syndrome	0	Disease	M1
+Preeclampsia	2	Disease	M3
+Primary ovarian insufficiency	0	Disease	M1
+Prostate cancer	1	Disease	M2
+Psoriasis	3	Disease	M4
+Pulmonary embolism	2	Disease	M3
+Pulmonary fibrosis	3	Disease	M4
+Pulmonary tuberculosis	3	Disease	M4
+Rectum cancer	1	Disease	M2
+Renal cell carcinoma	1	Disease	M2
+Retinopathy	2	Disease	M3
+Rheumatoid arthritis	1	Disease	M2
+Rhinitis	3	Disease	M4
+Schizophrenia	3	Disease	M4
+Skin neoplasm	2	Disease	M3
+Spina Bifida	4	Disease	M5
+Stroke	3	Disease	M4
+Systemic lupus erythematosus	3	Disease	M4
+Testicular cancer	0	Disease	M1
+Type 2 Diabetes	2	Disease	M3
+Urinary bladder cancer	1	Disease	M2
+Uterine Leiomyomata	0	Disease	M1
+Uterine cancer	0	Disease	M1
+Uterine fibroid	3	Disease	M4

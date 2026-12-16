@@ -1,0 +1,1739 @@
+source	target	n_evidence	log_degree	mean_score	source_community	target_community	within_module
+(1,1,3,3-Tetramethylbutyl)phenol	Polycystic ovary syndrome	3.0	0.6020599913279624	0.5	M1	M1	True
+(1,1,3,3-Tetramethylbutyl)phenol	Uterine cancer	1.0	0.3010299956639812	3.0	M1	M1	True
+(2R)-2-acetamido-3-(3,4-dihydroxybutylsulfanyl)propanoic acid	Asthma	1.0	0.3010299956639812	3.0	M4	M4	True
+(4-chloro-2-Methylphenoxy)acetic acid	Multiple myeloma	1.0	0.3010299956639812	-1.0	M2	M2	True
+1, 3-Dichloropropene	Breast cancer	2.0	0.4771212547196624	-1.0	M1	M1	True
+1, 3-Dichloropropene	Prostate cancer	1.0	0.3010299956639812	1.0	M1	M2	False
+1,1,1-Trichloroethane	End-stage renal disease	1.0	0.3010299956639812	3.0	M2	M2	True
+1,1,1-Trichloroethane	Multiple myeloma	1.0	0.3010299956639812	3.0	M2	M2	True
+1,1-Dichloroethylene	Polycystic ovary syndrome	4.0	0.6989700043360189	0.0	M1	M1	True
+1,2,3,4,6,7,8-Heptachlorodibenzodioxin	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+1,2,3,4,6,7,8-Heptachlorodibenzodioxin	Endometriosis	1.0	0.3010299956639812	-1.0	M1	M1	True
+1,2,3,4,6,7,8-Heptachlorodibenzofuran	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+1,2,3,4,6,7,8-Heptachlorodibenzofuran	Endometriosis	1.0	0.3010299956639812	-1.0	M1	M1	True
+1,2,3,4,6,7,9-Heptachlorodibenzodioxin	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+1,2,3,4,7,8,9-Heptachlorodibenzofuran	Endometriosis	1.0	0.3010299956639812	-1.0	M1	M1	True
+1,2,3,4,7,8-Hexachlorodibenzodioxin	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+1,2,3,4,7,8-Hexachlorodibenzodioxin	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+1,2,3,4,7,8-Hexachlorodibenzofuran	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+1,2,3,4,7,8-Hexachlorodibenzofuran	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+1,2,3,6,7,8-Hexachlorodibenzo-p-dioxin	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+1,2,3,6,7,8-Hexachlorodibenzofuran	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+1,2,3,6,7,8-Hexachlorodibenzofuran	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+1,2,3,7,8,9-Hexachlorodibenzo-p-dioxin	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+1,2,3,7,8,9-Hexachlorodibenzofuran	Endometriosis	1.0	0.3010299956639812	-1.0	M1	M1	True
+1,2,3,7,8-Pentachlorodibenzo-p-dioxin	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+1,2,3,7,8-Pentachlorodibenzofuran	Endometriosis	2.0	0.4771212547196624	1.0	M1	M1	True
+1,2,4-Trimethyl-benzene	Breast cancer	1.0	0.3010299956639812	0.0	M2	M1	False
+1,2,4-Trimethyl-benzene	Breast carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+1,2-Dibromo-3-chloropropane	Breast cancer	1.0	0.3010299956639812	3.0	M1	M1	True
+1,2-Dichlorobenzene	End-stage renal disease	1.0	0.3010299956639812	1.0	M3	M2	False
+1,2-Dichlorobenzene	Leukemia	1.0	0.3010299956639812	1.0	M3	M3	True
+1,2-Dichloroethane	Breast cancer	1.0	0.3010299956639812	3.0	M5	M1	False
+1,2-Dichloroethane	Cleft palate	1.0	0.3010299956639812	3.0	M5	M5	True
+1,2-Dihydroxybenzene	Asthma	1.0	0.3010299956639812	3.0	M4	M4	True
+1,3-Butadiene	Diabetes mellitus	6.0	0.8450980400142568	1.666666666666667	M3	M3	True
+1,3-Butadiene	Leukemia	1.0	0.3010299956639812	1.0	M3	M3	True
+1,7-Dimethylphenanthrene	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+1-Hydroxynapthalene	ADHD	1.0	0.3010299956639812	-1.0	M2	M3	False
+1-Hydroxynapthalene	Ankylosing spondylitis	1.0	0.3010299956639812	1.0	M2	M1	False
+1-Hydroxynapthalene	Multiple myeloma	1.0	0.3010299956639812	3.0	M2	M2	True
+1-Hydroxynapthalene	Polycystic ovary syndrome	1.0	0.3010299956639812	1.0	M2	M1	False
+1-Hydroxynapthalene	Rheumatoid arthritis	6.0	0.8450980400142568	0.0	M2	M2	True
+1-Hydroxyphenanthrene	Ankylosing spondylitis	1.0	0.3010299956639812	1.0	M2	M1	False
+1-Hydroxyphenanthrene	Rheumatoid arthritis	6.0	0.8450980400142568	0.3333333333333333	M2	M2	True
+1-Hydroxypyrene	Breast cancer	1.0	0.3010299956639812	-1.0	M2	M1	False
+1-Hydroxypyrene	Rheumatoid arthritis	6.0	0.8450980400142568	0.0	M2	M2	True
+1-Methylphenanthrene	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+1-Trichloroethane	Polycystic ovary syndrome	4.0	0.6989700043360189	0.5	M1	M1	True
+1⁢m-PFOS	Polycystic ovary syndrome	5.0	0.7781512503836436	1.8	M1	M1	True
+2,2',4,4',5,5'-Hexabromobiphenyl	Chronic kidney disease	1.0	0.3010299956639812	1.0	M4	M4	True
+2,2-Dichloroethenyl dimethylphosphate	Breast cancer	1.0	0.3010299956639812	1.0	M2	M1	False
+2,2-Dichloroethenyl dimethylphosphate	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+2,2-Dichloroethenyl dimethylphosphate	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+2,2-Dichloroethenyl dimethylphosphate	Prostate cancer	3.0	0.6020599913279624	-0.3333333333333333	M2	M2	True
+2,2-Dichloroethenyl dimethylphosphate	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+2,2-Dichloroethenyl dimethylphosphate	Rheumatoid arthritis	2.0	0.4771212547196624	1.0	M2	M2	True
+2,2′,3,3′,4,5,6,6′-Octachlorobiphenyl	Polycystic ovary syndrome	12.0	1.1139433523068367	0.75	M1	M1	True
+2,2′,3,3′,4,5′,6′-Heptachlorobiphenyl	Polycystic ovary syndrome	4.0	0.6989700043360189	2.0	M1	M1	True
+2,2′,3,4,4′,5′,6-Heptachlorobiphenyl	Polycystic ovary syndrome	11.0	1.0791812460476249	1.363636363636364	M1	M1	True
+2,2′,3,4′,5,5′-Hexachlorobiphenyl	Polycystic ovary syndrome	9.0	1.0	0.1111111111111111	M1	M1	True
+2,2′,4,4′,6-Pentabromodiphenyl ether	Chronic kidney disease	1.0	0.3010299956639812	3.0	M1	M4	False
+2,2′,4,4′,6-Pentabromodiphenyl ether	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+2,2′,4,4′,6-Pentabromodiphenyl ether	Polycystic ovary syndrome	8.0	0.9542425094393248	-0.625	M1	M1	True
+2,2′-Thiodiacetic acid	Asthma	1.0	0.3010299956639812	3.0	M3	M4	False
+2,2′-Thiodiacetic acid	Diabetes mellitus	1.0	0.3010299956639812	-3.0	M3	M3	True
+2,3,3',4,4',5'-hexabromobiphenyl	ADHD	1.0	0.3010299956639812	1.0	M3	M3	True
+2,3,3′,4,4′-Pentachlorobiphenyl	Breast cancer	1.0	0.3010299956639812	3.0	M1	M1	True
+2,3,3′,4,4′-Pentachlorobiphenyl	Endometriosis	2.0	0.4771212547196624	1.0	M1	M1	True
+2,3,3′,4,4′-Pentachlorobiphenyl	Leukemia	1.0	0.3010299956639812	1.0	M1	M3	False
+2,3,3′,4,4′-Pentachlorobiphenyl	Polycystic ovary syndrome	13.0	1.146128035678238	0.7692307692307693	M1	M1	True
+2,3,3′,4,4′-Pentachlorobiphenyl	Primary ovarian insufficiency	2.0	0.4771212547196624	3.0	M1	M1	True
+2,3,4,6,7,8-Hexachlorodibenzofuran	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+2,3,4,6,7,8-Hexachlorodibenzofuran	Endometriosis	1.0	0.3010299956639812	-1.0	M1	M1	True
+2,3,4,7,8-Pentachlorodibenzofuran	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+2,3,4,7,8-Pentachlorodibenzofuran	Endometriosis	1.0	0.3010299956639812	3.0	M1	M1	True
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Asthma	1.0	0.3010299956639812	-1.0	M2	M4	False
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Breast cancer	2.0	0.4771212547196624	0.5	M2	M1	False
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Breast carcinoma	2.0	0.4771212547196624	1.0	M2	M2	True
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Center nervous system cancer	1.0	0.3010299956639812	3.0	M2	M7	False
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Chronic kidney disease	2.0	0.4771212547196624	3.0	M2	M4	False
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Diabetes	1.0	0.3010299956639812	3.0	M2	M2	True
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Diabetes mellitus	1.0	0.3010299956639812	3.0	M2	M3	False
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Endometriosis	1.0	0.3010299956639812	3.0	M2	M1	False
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Hepatocellular carcinoma	3.0	0.6020599913279624	0.3333333333333333	M2	M6	False
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Hypertension	1.0	0.3010299956639812	3.0	M2	M3	False
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Leukemia	1.0	0.3010299956639812	3.0	M2	M3	False
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Lung cancer	2.0	0.4771212547196624	1.0	M2	M2	True
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Multiple myeloma	3.0	0.6020599913279624	2.333333333333333	M2	M2	True
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Rectum cancer	1.0	0.3010299956639812	3.0	M2	M2	True
+2,3,7,8-Tetrachlorodibenzo-para-dioxin	Uterine fibroid	2.0	0.4771212547196624	-2.0	M2	M4	False
+2,3,7,8-Tetrachlorodibenzofuran	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+2,3,7,8-Tetrachlorodibenzofuran	Endometriosis	1.0	0.3010299956639812	-1.0	M1	M1	True
+2,3′,4,4′,5-Pentachlorobiphenyl	Asthma	2.0	0.4771212547196624	2.0	M1	M4	False
+2,3′,4,4′,5-Pentachlorobiphenyl	Autism	1.0	0.3010299956639812	-3.0	M1	M4	False
+2,3′,4,4′,5-Pentachlorobiphenyl	Breast cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+2,3′,4,4′,5-Pentachlorobiphenyl	Endometriosis	3.0	0.6020599913279624	1.333333333333333	M1	M1	True
+2,3′,4,4′,5-Pentachlorobiphenyl	Hepatocellular carcinoma	4.0	0.6989700043360189	0.0	M1	M6	False
+2,3′,4,4′,5-Pentachlorobiphenyl	Leukemia	1.0	0.3010299956639812	3.0	M1	M3	False
+2,3′,4,4′,5-Pentachlorobiphenyl	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+2,3′,4,4′,5-Pentachlorobiphenyl	Polycystic ovary syndrome	12.0	1.1139433523068367	1.5	M1	M1	True
+2,3′,4,4′,5-Pentachlorobiphenyl	Primary ovarian insufficiency	2.0	0.4771212547196624	1.0	M1	M1	True
+2,3′,4,4′,5-Pentachlorobiphenyl	Prostate cancer	1.0	0.3010299956639812	-1.0	M1	M2	False
+2,4,5-Trichlorophenoxyacetic acid	End-stage renal disease	1.0	0.3010299956639812	-1.0	M2	M2	True
+2,4,5-Trichlorophenoxyacetic acid	Multiple myeloma	1.0	0.3010299956639812	-1.0	M2	M2	True
+2,4,5-Trichlorophenoxyacetic acid	Renal cell carcinoma	1.0	0.3010299956639812	3.0	M2	M2	True
+2,4,5-Trichlorophenoxyacetic acid	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+2,4-Dichlorophenol	Fatty liver	1.0	0.3010299956639812	1.0	M1	M1	True
+2,4-Dichlorophenol	Gout	1.0	0.3010299956639812	-1.0	M1	M1	True
+2,4-Dichlorophenol	Multiple myeloma	2.0	0.4771212547196624	0.5	M1	M2	False
+2,4-Dichlorophenol	Obesity	3.0	0.6020599913279624	-0.3333333333333333	M1	M1	True
+2,4-Dichlorophenol	Ovarian cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+2,4-Dichlorophenol	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M1	M2	False
+2,4-Dichlorophenol	Uterine cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+2,4-Dichlorophenoxyacetic acid	Congenital heart disease	1.0	0.3010299956639812	3.0	M2	M4	False
+2,4-Dichlorophenoxyacetic acid	End-stage renal disease	1.0	0.3010299956639812	0.0	M2	M2	True
+2,4-Dichlorophenoxyacetic acid	Endometriosis	18.0	1.2787536009528289	0.1666666666666667	M2	M1	False
+2,4-Dichlorophenoxyacetic acid	Lung cancer	5.0	0.7781512503836436	0.2	M2	M2	True
+2,4-Dichlorophenoxyacetic acid	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+2,4-Dichlorophenoxyacetic acid	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+2,4-Dihydroxybenzophenone	Endometriosis	2.0	0.4771212547196624	2.0	M1	M1	True
+2,4-Dinitrotoluene	Breast cancer	1.0	0.3010299956639812	3.0	M1	M1	True
+2,5-Dichlorophenol	Asthma	1.0	0.3010299956639812	3.0	M1	M4	False
+2,5-Dichlorophenol	Obesity	3.0	0.6020599913279624	3.0	M1	M1	True
+2,5-Dichlorophenol	Ovarian cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+2,5-Dichlorophenol	Uterine cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+2,6-Dinitroaniline	Anencephaly	1.0	0.3010299956639812	-1.0	M5	M5	True
+2,6-Dinitroaniline	Spina Bifida	1.0	0.3010299956639812	1.0	M5	M5	True
+2-Aminobenzothiazole	Diabetes mellitus	1.0	0.3010299956639812	-1.0	M3	M3	True
+2-Aminothiazoline-4-carboxylic acid	Asthma	1.0	0.3010299956639812	3.0	M4	M4	True
+2-Hydroxy-benzothiazole	Diabetes mellitus	2.0	0.4771212547196624	2.0	M3	M3	True
+2-Hydroxyethyl Methacrylate	Asthma	1.0	0.3010299956639812	1.0	M4	M4	True
+2-Hydroxyfluorene	Ankylosing spondylitis	1.0	0.3010299956639812	1.0	M2	M1	False
+2-Hydroxyfluorene	Polycystic ovary syndrome	4.0	0.6989700043360189	0.75	M2	M1	False
+2-Hydroxyfluorene	Rheumatoid arthritis	6.0	0.8450980400142568	1.0	M2	M2	True
+2-Hydroxynaphthalene	Ankylosing spondylitis	1.0	0.3010299956639812	1.0	M2	M1	False
+2-Hydroxynaphthalene	Breast cancer	1.0	0.3010299956639812	-1.0	M2	M1	False
+2-Hydroxynaphthalene	Chronic kidney disease	1.0	0.3010299956639812	3.0	M2	M4	False
+2-Hydroxynaphthalene	Rheumatoid arthritis	6.0	0.8450980400142568	1.666666666666667	M2	M2	True
+2-Hydroxyphenanthrene	Rheumatoid arthritis	6.0	0.8450980400142568	0.6666666666666666	M2	M2	True
+2-Hydroxypropyl methacrylate	Asthma	1.0	0.3010299956639812	3.0	M4	M4	True
+2-Isopropyl-6-methyl-4-pyrimidinol	Endometriosis	18.0	1.2787536009528289	0.3333333333333333	M1	M1	True
+2-Methylhippuric Acid	Asthma	1.0	0.3010299956639812	3.0	M4	M4	True
+2-Methylphenanthrene	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+2-Methylthio-benzothiazole	Diabetes mellitus	2.0	0.4771212547196624	1.0	M3	M3	True
+2-Thioxothiazolidine-4-carboxylic acid	Asthma	1.0	0.3010299956639812	1.0	M4	M4	True
+3'-Hydroxycotinine	Asthma	1.0	0.3010299956639812	-1.0	M4	M4	True
+3,4-Dichlorophenol	Asthma	1.0	0.3010299956639812	1.0	M4	M4	True
+3,5,6-Trichloro-2-pyridinol	Endometriosis	18.0	1.2787536009528289	0.5	M1	M1	True
+3,6-Dimethylphenanthrene	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+3-Hydroxyfluorene	Ankylosing spondylitis	1.0	0.3010299956639812	1.0	M2	M1	False
+3-Hydroxyfluorene	Rheumatoid arthritis	6.0	0.8450980400142568	0.3333333333333333	M2	M2	True
+3-Hydroxyphenanthrene	Rheumatoid arthritis	6.0	0.8450980400142568	1.5	M2	M2	True
+3-Methylphenanthrene	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+3-Phenoxybenzoic acid	Cardiovascular disease	1.0	0.3010299956639812	3.0	M1	M4	False
+3-Phenoxybenzoic acid	Coronary artery disease	1.0	0.3010299956639812	3.0	M1	M3	False
+3-Phenoxybenzoic acid	Endometriosis	18.0	1.2787536009528289	0.1111111111111111	M1	M1	True
+3-Phenoxybenzoic acid	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+3-Phenoxybenzoic acid	Primary ovarian insufficiency	6.0	0.8450980400142568	1.333333333333333	M1	M1	True
+4'-Methyl-epigallocatechin	Hepatocellular carcinoma	18.0	1.2787536009528289	-0.2222222222222222	M6	M6	True
+4,4'-(1-Phenylethylidene)bisphenol	Polycystic ovary syndrome	9.0	1.0	1.222222222222222	M1	M1	True
+4-CCT	Asthma	1.0	0.3010299956639812	3.0	M4	M4	True
+4-Fluoro-3-phenoxybenzoic acid	Primary ovarian insufficiency	1.0	0.3010299956639812	1.0	M1	M1	True
+4-Hydroxyphenyl-diphenyl phosphate	Hyperlipidemia	2.0	0.4771212547196624	-0.5	M3	M3	True
+6:2 Cl-PFESA	Polycystic ovary syndrome	5.0	0.7781512503836436	2.6	M1	M1	True
+6⁢m-PFOS	Polycystic ovary syndrome	5.0	0.7781512503836436	0.8	M1	M1	True
+8-Hydroxy-2′-deoxyguanosine	Asthma	1.0	0.3010299956639812	3.0	M1	M4	False
+8-Hydroxy-2′-deoxyguanosine	Breast cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+8-Hydroxy-2′-deoxyguanosine	Endometriosis	1.0	0.3010299956639812	3.0	M1	M1	True
+8:2 Cl-PFESA	Polycystic ovary syndrome	5.0	0.7781512503836436	1.0	M1	M1	True
+9-Hydroxyfluorene	Rheumatoid arthritis	6.0	0.8450980400142568	1.666666666666667	M2	M2	True
+9-methylphenanthrene	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+Abamectin	Anencephaly	1.0	0.3010299956639812	1.0	M5	M5	True
+Abamectin	Congenital heart disease	1.0	0.3010299956639812	3.0	M5	M4	False
+Abamectin	Lung cancer	5.0	0.7781512503836436	-0.8	M5	M2	False
+Abamectin	Spina Bifida	1.0	0.3010299956639812	-1.0	M5	M5	True
+Abatacept	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Acenaphthene	Polycystic ovary syndrome	4.0	0.6989700043360189	2.5	M1	M1	True
+Acenaphthylene	Hyperlipidemia	2.0	0.4771212547196624	1.0	M1	M3	False
+Acenaphthylene	Polycystic ovary syndrome	4.0	0.6989700043360189	3.0	M1	M1	True
+Acephate	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Acetaldehyde	Leukemia	1.0	0.3010299956639812	3.0	M3	M3	True
+Acetochlor	Lung cancer	6.0	0.8450980400142568	2.0	M2	M2	True
+Acetochlor	Prostate cancer	2.0	0.4771212547196624	0.0	M2	M2	True
+Acetone	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Acifluorfen	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Acrylonitrile	Lung cancer	10.0	1.0413926851582251	1.4	M2	M2	True
+Acrylonitrile	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Aflatoxin	Hepatocellular carcinoma	4.0	0.6989700043360189	2.5	M6	M6	True
+Aflatoxin B1	Cirrhosis of liver	4.0	0.6989700043360189	2.0	M6	M6	True
+Aflatoxin B1	Hepatocellular carcinoma	25.0	1.414973347970818	1.6	M6	M6	True
+Alachlor	End-stage renal disease	1.0	0.3010299956639812	3.0	M2	M2	True
+Alachlor	Lung cancer	6.0	0.8450980400142568	0.0	M2	M2	True
+Alachlor	Multiple myeloma	3.0	0.6020599913279624	0.3333333333333333	M2	M2	True
+Alachlor	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Alachlor	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Alachlor	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Albuterol	Cleft lip	1.0	0.3010299956639812	3.0	M5	M5	True
+Albuterol	Cleft palate	1.0	0.3010299956639812	3.0	M5	M5	True
+Alcohol	Lung cancer	1.0	0.3010299956639812	3.0	M2	M2	True
+Aldicarb	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Aldicarb	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Aldicarb	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Aldrin	Breast cancer	1.0	0.3010299956639812	0.0	M2	M1	False
+Aldrin	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Aldrin	Endometriosis	2.0	0.4771212547196624	1.0	M2	M1	False
+Aldrin	Hypertension	1.0	0.3010299956639812	-3.0	M2	M3	False
+Aldrin	Multiple myeloma	2.0	0.4771212547196624	0.0	M2	M2	True
+Aldrin	Prostate cancer	1.0	0.3010299956639812	0.0	M2	M2	True
+Aldrin	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Aldrin	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Aluminium	Asthma	1.0	0.3010299956639812	0.0	M3	M4	False
+Aluminium	Orofacial clefts	1.0	0.3010299956639812	3.0	M3	M3	True
+Amifampridine	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Androstenedione	Prostate cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Antimony	Diabetes mellitus	13.0	1.146128035678238	1.307692307692308	M3	M3	True
+Antimony	Hyperlipidemia	2.0	0.4771212547196624	0.0	M3	M3	True
+Antimony	Parkinson	4.0	0.6989700043360189	0.25	M3	M3	True
+Antimony	Preeclampsia	4.0	0.6989700043360189	-0.5	M3	M3	True
+Arginine thiazolidinecarboxylate	Diabetes mellitus	1.0	0.3010299956639812	-3.0	M3	M3	True
+Arsenic	Asthma	2.0	0.4771212547196624	2.0	M3	M4	False
+Arsenic	Chronic kidney disease	5.0	0.7781512503836436	2.6	M3	M4	False
+Arsenic	Diabetes mellitus	19.0	1.3010299956639813	1.842105263157895	M3	M3	True
+Arsenic	Gestational diabetes mellitus	3.0	0.6020599913279624	1.0	M3	M4	False
+Arsenic	Hypertension	28.0	1.462397997898956	1.928571428571429	M3	M3	True
+Arsenic	Kidney cancer	14.0	1.1760912590556811	1.285714285714286	M3	M3	True
+Arsenic	Lung cancer	7.0	0.9030899869919436	0.7142857142857143	M3	M2	False
+Arsenic	Maternal depressive disorder	1.0	0.3010299956639812	3.0	M3	M3	True
+Arsenic	Nonalcoholic fatty liver disease	1.0	0.3010299956639812	3.0	M3	M3	True
+Arsenic	Obesity	1.0	0.3010299956639812	-3.0	M3	M1	False
+Arsenic	Parkinson	4.0	0.6989700043360189	-0.25	M3	M3	True
+Arsenic	Peripheral neuropathy	1.0	0.3010299956639812	3.0	M3	M3	True
+Arsenic	Polycystic ovary syndrome	3.0	0.6020599913279624	1.333333333333333	M3	M1	False
+Arsenic	Preeclampsia	5.0	0.7781512503836436	1.4	M3	M3	True
+Arsenic	Primary ovarian insufficiency	4.0	0.6989700043360189	1.5	M3	M1	False
+Arsenic	Prostate cancer	2.0	0.4771212547196624	3.0	M3	M2	False
+Arsenic	Pulmonary embolism	3.0	0.6020599913279624	1.0	M3	M3	True
+Arsenic	Renal cell carcinoma	1.0	0.3010299956639812	3.0	M3	M2	False
+Arsenic	Stroke	6.0	0.8450980400142568	1.5	M3	M4	False
+Arsenic	Type 2 Diabetes	5.0	0.7781512503836436	2.2	M3	M3	True
+Arsenic	Urinary bladder cancer	8.0	0.9542425094393248	2.0	M3	M2	False
+Asbestos	Kidney cancer	1.0	0.3010299956639812	1.0	M2	M3	False
+Asbestos	Lung cancer	13.0	1.146128035678238	1.153846153846154	M2	M2	True
+Asbestos	Multiple myeloma	4.0	0.6989700043360189	-0.25	M2	M2	True
+Asbestos	Pancreatitis	5.0	0.7781512503836436	2.6	M2	M3	False
+Asbestos	Pneumonitis	1.0	0.3010299956639812	1.0	M2	M4	False
+Asbestos	Urinary bladder cancer	1.0	0.3010299956639812	3.0	M2	M2	True
+Aspirin	Cleft lip	1.0	0.3010299956639812	1.0	M6	M5	False
+Aspirin	Cleft palate	1.0	0.3010299956639812	3.0	M6	M5	False
+Aspirin	Gastric carcinoma	1.0	0.3010299956639812	-3.0	M6	M4	False
+Aspirin	Hepatocellular carcinoma	4.0	0.6989700043360189	-2.5	M6	M6	True
+Aspirin	Multiple myeloma	1.0	0.3010299956639812	1.0	M6	M2	False
+Asulam	Center nervous system cancer	2.0	0.4771212547196624	0.5	M7	M7	True
+Asulam	Glioma	1.0	0.3010299956639812	1.0	M7	M7	True
+Atorvastatin	Hepatocellular carcinoma	1.0	0.3010299956639812	-3.0	M6	M6	True
+Atrazine	Breast cancer	1.0	0.3010299956639812	-1.0	M2	M1	False
+Atrazine	End-stage renal disease	1.0	0.3010299956639812	3.0	M2	M2	True
+Atrazine	Lung cancer	2.0	0.4771212547196624	1.0	M2	M2	True
+Atrazine	Multiple myeloma	2.0	0.4771212547196624	0.0	M2	M2	True
+Atrazine	Prostate cancer	2.0	0.4771212547196624	0.0	M2	M2	True
+Atrazine	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Atrazine	Rheumatoid arthritis	2.0	0.4771212547196624	2.0	M2	M2	True
+Atrazine	Uterine cancer	1.0	0.3010299956639812	-3.0	M2	M1	False
+Aurum	Stroke	2.0	0.4771212547196624	-3.0	M4	M4	True
+Azathioprine	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+BDE-153	Breast cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+BDE-47	ADHD	1.0	0.3010299956639812	1.0	M1	M3	False
+BDE-47	Breast cancer	1.0	0.3010299956639812	3.0	M1	M1	True
+BDE-47	Chronic kidney disease	1.0	0.3010299956639812	3.0	M1	M4	False
+BDE-47	Endometriosis	2.0	0.4771212547196624	-3.0	M1	M1	True
+BDE-47	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+BDE-47	Polycystic ovary syndrome	8.0	0.9542425094393248	-0.5	M1	M1	True
+Bacillus thuringiensis	Prostate cancer	1.0	0.3010299956639812	0.0	M2	M2	True
+Barium	Asthma	1.0	0.3010299956639812	0.0	M3	M4	False
+Barium	Hyperlipidemia	2.0	0.4771212547196624	3.0	M3	M3	True
+Barium	Orofacial clefts	1.0	0.3010299956639812	3.0	M3	M3	True
+Barium	Polycystic ovary syndrome	2.0	0.4771212547196624	1.0	M3	M1	False
+Barium	Preeclampsia	1.0	0.3010299956639812	1.0	M3	M3	True
+Barium	Retinopathy	2.0	0.4771212547196624	1.0	M3	M3	True
+Barium	Stroke	2.0	0.4771212547196624	-3.0	M3	M4	False
+Barium	Type 2 Diabetes	1.0	0.3010299956639812	3.0	M3	M3	True
+Belimumab	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Benfluorex	Heart failure	5.0	0.7781512503836436	2.2	M4	M4	True
+Benomyl	Hypothyroidism	1.0	0.3010299956639812	3.0	M4	M4	True
+Benomyl	Rheumatoid arthritis	1.0	0.3010299956639812	-1.0	M4	M2	False
+Bentazon	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Benzene	Acute Myelocytic Leukemia	1.0	0.3010299956639812	-1.0	M3	M3	True
+Benzene	Acute lymphoblastic leukemia	1.0	0.3010299956639812	1.0	M3	M3	True
+Benzene	Asthma	1.0	0.3010299956639812	3.0	M3	M4	False
+Benzene	Breast cancer	1.0	0.3010299956639812	-1.0	M3	M1	False
+Benzene	Breast carcinoma	1.0	0.3010299956639812	1.0	M3	M2	False
+Benzene	Cancer	1.0	0.3010299956639812	-1.0	M3	M3	True
+Benzene	Center nervous system cancer	1.0	0.3010299956639812	-1.0	M3	M7	False
+Benzene	Diabetes mellitus	6.0	0.8450980400142568	2.666666666666667	M3	M3	True
+Benzene	Glioma	1.0	0.3010299956639812	-1.0	M3	M7	False
+Benzene	Hypertension	2.0	0.4771212547196624	0.0	M3	M3	True
+Benzene	Leukemia	16.0	1.230448921378274	2.0625	M3	M3	True
+Benzene	Lymphoid leukaemia	3.0	0.6020599913279624	1.333333333333333	M3	M3	True
+Benzene	Lymphoma	1.0	0.3010299956639812	-1.0	M3	M3	True
+Benzene	Multiple myeloma	2.0	0.4771212547196624	1.0	M3	M2	False
+Benzene	Myeloid leukemia	2.0	0.4771212547196624	2.0	M3	M3	True
+Benzene	Non-Hodgkinlymphoma	1.0	0.3010299956639812	-1.0	M3	M3	True
+Benzene	Pancreatitis	5.0	0.7781512503836436	2.6	M3	M3	True
+Benzene	Prostate cancer	1.0	0.3010299956639812	3.0	M3	M2	False
+Benzene	Pulmonary embolism	3.0	0.6020599913279624	1.666666666666667	M3	M3	True
+Benzene	Skin neoplasm	2.0	0.4771212547196624	1.0	M3	M3	True
+Benzene	Systemic lupus erythematosus	1.0	0.3010299956639812	1.0	M3	M4	False
+Benzene	Urinary bladder cancer	2.0	0.4771212547196624	3.0	M3	M2	False
+Benzo(a)pyrene diol epoxide	Hepatocellular carcinoma	3.0	0.6020599913279624	2.333333333333333	M2	M6	False
+Benzo(a)pyrene diol epoxide	Lung cancer	8.0	0.9542425094393248	2.0	M2	M2	True
+Benzo(b)fluoranthene	Leukemia	1.0	0.3010299956639812	1.0	M3	M3	True
+Benzo(g,h,i)perylene	Leukemia	1.0	0.3010299956639812	1.0	M3	M3	True
+Benzo(k)fluoranthene	Leukemia	1.0	0.3010299956639812	0.0	M3	M3	True
+Benzo(k)fluoranthene	Lymphoid leukaemia	1.0	0.3010299956639812	1.0	M3	M3	True
+Benzo[a]pyrene	ADHD	1.0	0.3010299956639812	1.0	M3	M3	True
+Benzo[a]pyrene	Breast cancer	1.0	0.3010299956639812	3.0	M3	M1	False
+Benzo[a]pyrene	Hyperlipidemia	2.0	0.4771212547196624	2.0	M3	M3	True
+Benzo[a]pyrene	Leukemia	1.0	0.3010299956639812	1.0	M3	M3	True
+Benzo[a]pyrene	Lung cancer	1.0	0.3010299956639812	3.0	M3	M2	False
+Benzo[a]pyrene	Lymphoid leukaemia	1.0	0.3010299956639812	1.0	M3	M3	True
+Benzo[a]pyrene	Ovarian cyst	1.0	0.3010299956639812	3.0	M3	M3	True
+Benzo[a]pyrene	Pulmonary embolism	2.0	0.4771212547196624	3.0	M3	M3	True
+Benzo[a]pyrene	Urinary bladder cancer	1.0	0.3010299956639812	3.0	M3	M2	False
+Benzoapyrene	Pulmonary embolism	1.0	0.3010299956639812	3.0	M3	M3	True
+Benzophenone-3	Ankylosing spondylitis	1.0	0.3010299956639812	1.0	M1	M1	True
+Benzophenone-3	Asthma	1.0	0.3010299956639812	-3.0	M1	M4	False
+Benzophenone-3	Breast cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Benzophenone-3	Ovarian cancer	1.0	0.3010299956639812	3.0	M1	M1	True
+Benzophenone-3	Polycystic ovary syndrome	2.0	0.4771212547196624	0.0	M1	M1	True
+Benzophenone-3	Uterine cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Benzotriazole	Diabetes mellitus	1.0	0.3010299956639812	-1.0	M3	M3	True
+Benzyl butyl phthalate	Asthma	1.0	0.3010299956639812	3.0	M4	M4	True
+Beryllium	Preeclampsia	1.0	0.3010299956639812	1.0	M3	M3	True
+Bipyridylium	Anencephaly	1.0	0.3010299956639812	1.0	M5	M5	True
+Bis(1,3-dichloro-2-propyl) phosphate	Asthma	1.0	0.3010299956639812	1.0	M1	M4	False
+Bis(1,3-dichloro-2-propyl) phosphate	Fatty liver	1.0	0.3010299956639812	3.0	M1	M1	True
+Bis(1,3-dichloro-2-propyl) phosphate	Gout	1.0	0.3010299956639812	1.0	M1	M1	True
+Bis(1,3-dichloro-2-propyl) phosphate	Hyperlipidemia	2.0	0.4771212547196624	3.0	M1	M3	False
+Bis(1,3-dichloro-2-propyl) phosphate	Hyperuricemia	1.0	0.3010299956639812	3.0	M1	M1	True
+Bis(1-chloro-2-propyl) phosphate	Fatty liver	1.0	0.3010299956639812	1.0	M1	M1	True
+Bis(1-chloro-2-propyl) phosphate	Gout	2.0	0.4771212547196624	2.0	M1	M1	True
+Bis(1-chloro-2-propyl) phosphate	Hyperlipidemia	2.0	0.4771212547196624	2.0	M1	M3	False
+Bis(1-chloro-2-propyl) phosphate	Hyperuricemia	1.0	0.3010299956639812	3.0	M1	M1	True
+Bis(2-butoxyethyl) phosphate	Hyperlipidemia	2.0	0.4771212547196624	2.0	M3	M3	True
+Bis(2-chloroethyl) phosphate	Asthma	1.0	0.3010299956639812	1.0	M1	M4	False
+Bis(2-chloroethyl) phosphate	Fatty liver	1.0	0.3010299956639812	3.0	M1	M1	True
+Bis(2-chloroethyl) phosphate	Gout	1.0	0.3010299956639812	1.0	M1	M1	True
+Bis(2-chloroethyl) phosphate	Hyperuricemia	1.0	0.3010299956639812	3.0	M1	M1	True
+Bisphenol A	Ankylosing spondylitis	1.0	0.3010299956639812	1.0	M1	M1	True
+Bisphenol A	Asthma	1.0	0.3010299956639812	3.0	M1	M4	False
+Bisphenol A	Breast cancer	2.0	0.4771212547196624	0.0	M1	M1	True
+Bisphenol A	Diabetes mellitus	21.0	1.3424226808222062	1.714285714285714	M1	M3	False
+Bisphenol A	Obesity	3.0	0.6020599913279624	1.0	M1	M1	True
+Bisphenol A	Ovarian cancer	1.0	0.3010299956639812	3.0	M1	M1	True
+Bisphenol A	Ovarian cyst	1.0	0.3010299956639812	3.0	M1	M3	False
+Bisphenol A	Polycystic ovary syndrome	23.0	1.380211241711606	1.260869565217391	M1	M1	True
+Bisphenol A	Primary ovarian insufficiency	6.0	0.8450980400142568	1.0	M1	M1	True
+Bisphenol A	Prostate cancer	1.0	0.3010299956639812	1.0	M1	M2	False
+Bisphenol A	Uterine cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Bisphenol B	Breast cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Bisphenol B	Ovarian cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Bisphenol B	Polycystic ovary syndrome	9.0	1.0	1.444444444444444	M1	M1	True
+Bisphenol B	Uterine cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Bisphenol F	Ovarian cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Bisphenol F	Polycystic ovary syndrome	6.0	0.8450980400142568	-1.0	M1	M1	True
+Bisphenol F	Uterine cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Bisphenol P	Polycystic ovary syndrome	9.0	1.0	2.777777777777778	M1	M1	True
+Bisphenol S	Obesity	1.0	0.3010299956639812	0.0	M1	M1	True
+Bisphenol S	Ovarian cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Bisphenol S	Polycystic ovary syndrome	15.0	1.2041199826559248	2.466666666666667	M1	M1	True
+Bisphenol S	Uterine cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Bisphenol Z	Polycystic ovary syndrome	9.0	1.0	3.0	M1	M1	True
+Bromocriptine	Heart failure	3.0	0.6020599913279624	1.0	M4	M4	True
+Bromodichloromethane	Chronic kidney disease	1.0	0.3010299956639812	3.0	M5	M4	False
+Bromodichloromethane	Cleft lip	1.0	0.3010299956639812	-1.0	M5	M5	True
+Bromodichloromethane	Cleft palate	1.0	0.3010299956639812	1.0	M5	M5	True
+Bromodichloromethane	Congenital heart disease	1.0	0.3010299956639812	3.0	M5	M4	False
+Bromoform	Chronic kidney disease	1.0	0.3010299956639812	3.0	M5	M4	False
+Bromoform	Cleft lip	1.0	0.3010299956639812	1.0	M5	M5	True
+Bromoform	Cleft palate	1.0	0.3010299956639812	-1.0	M5	M5	True
+Bromoxynil	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Bromoxynil	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Bromoxynil	Spina Bifida	1.0	0.3010299956639812	3.0	M2	M5	False
+Butachlor	Lung cancer	5.0	0.7781512503836436	-0.2	M2	M2	True
+Butadiene	Leukemia	1.0	0.3010299956639812	3.0	M3	M3	True
+Butylate	End-stage renal disease	1.0	0.3010299956639812	-1.0	M2	M2	True
+Butylate	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Butylate	Nephritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Butylate	Prostate cancer	2.0	0.4771212547196624	3.0	M2	M2	True
+Butylate	Renal cell carcinoma	1.0	0.3010299956639812	3.0	M2	M2	True
+Butylate	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Cabergoline	Heart failure	6.0	0.8450980400142568	2.0	M4	M4	True
+Cadmium	ADHD	1.0	0.3010299956639812	0.0	M3	M3	True
+Cadmium	Breast cancer	3.0	0.6020599913279624	1.0	M3	M1	False
+Cadmium	Cardiovascular conditions	1.0	0.3010299956639812	3.0	M3	M4	False
+Cadmium	Cataract	2.0	0.4771212547196624	1.0	M3	M3	True
+Cadmium	Chronic kidney disease	3.0	0.6020599913279624	3.0	M3	M4	False
+Cadmium	Coronary artery disease	1.0	0.3010299956639812	3.0	M3	M3	True
+Cadmium	Diabetes mellitus	25.0	1.414973347970818	0.68	M3	M3	True
+Cadmium	Early kidney damage	1.0	0.3010299956639812	3.0	M3	M3	True
+Cadmium	End-stage renal disease	1.0	0.3010299956639812	1.0	M3	M2	False
+Cadmium	Endometrial cancer	1.0	0.3010299956639812	-1.0	M3	M3	True
+Cadmium	Endometriosis	1.0	0.3010299956639812	3.0	M3	M1	False
+Cadmium	Gestational diabetes mellitus	1.0	0.3010299956639812	3.0	M3	M4	False
+Cadmium	Heart failure	8.0	0.9542425094393248	2.75	M3	M4	False
+Cadmium	Hepatocellular carcinoma	3.0	0.6020599913279624	2.333333333333333	M3	M6	False
+Cadmium	Hyperlipidemia	2.0	0.4771212547196624	2.0	M3	M3	True
+Cadmium	Hypertension	6.0	0.8450980400142568	1.0	M3	M3	True
+Cadmium	Hyperuricemia	6.0	0.8450980400142568	0.3333333333333333	M3	M1	False
+Cadmium	Lung cancer	2.0	0.4771212547196624	0.5	M3	M2	False
+Cadmium	Multiple myeloma	1.0	0.3010299956639812	-3.0	M3	M2	False
+Cadmium	Osteoporosis	11.0	1.0791812460476249	-2.090909090909091	M3	M3	True
+Cadmium	Ovarian cancer	2.0	0.4771212547196624	0.0	M3	M1	False
+Cadmium	Pancreatitis	3.0	0.6020599913279624	2.333333333333333	M3	M3	True
+Cadmium	Parkinson	4.0	0.6989700043360189	0.25	M3	M3	True
+Cadmium	Polycystic ovary syndrome	2.0	0.4771212547196624	-0.5	M3	M1	False
+Cadmium	Preeclampsia	5.0	0.7781512503836436	-1.4	M3	M3	True
+Cadmium	Primary ovarian insufficiency	4.0	0.6989700043360189	2.0	M3	M1	False
+Cadmium	Prostate cancer	1.0	0.3010299956639812	3.0	M3	M2	False
+Cadmium	Pulmonary embolism	3.0	0.6020599913279624	1.666666666666667	M3	M3	True
+Cadmium	Renal cell carcinoma	1.0	0.3010299956639812	3.0	M3	M2	False
+Cadmium	Retinopathy	2.0	0.4771212547196624	3.0	M3	M3	True
+Cadmium	Stroke	7.0	0.9030899869919436	1.428571428571429	M3	M4	False
+Caffeine	Hepatocellular carcinoma	9.0	1.0	-0.7777777777777778	M6	M6	True
+Calcium	Stroke	10.0	1.0413926851582251	0.6	M4	M4	True
+Captan	Multiple myeloma	1.0	0.3010299956639812	3.0	M2	M2	True
+Captan	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Captan	Rheumatoid arthritis	1.0	0.3010299956639812	-1.0	M2	M2	True
+Carbamate	Multiple myeloma	1.0	0.3010299956639812	3.0	M2	M2	True
+Carbamazepine	Cleft palate	1.0	0.3010299956639812	3.0	M5	M5	True
+Carbaryl	Center nervous system cancer	4.0	0.6989700043360189	2.0	M2	M7	False
+Carbaryl	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Carbaryl	Glioma	4.0	0.6989700043360189	1.0	M2	M7	False
+Carbaryl	Lung cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Carbaryl	Multiple myeloma	2.0	0.4771212547196624	2.0	M2	M2	True
+Carbaryl	Nephritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Carbaryl	Prostate cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Carbaryl	Renal cell carcinoma	1.0	0.3010299956639812	-1.0	M2	M2	True
+Carbaryl	Rheumatoid arthritis	2.0	0.4771212547196624	3.0	M2	M2	True
+Carbofuran	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Carbofuran	Lung cancer	36.0	1.568201724066995	1.138888888888889	M2	M2	True
+Carbofuran	Multiple myeloma	2.0	0.4771212547196624	0.0	M2	M2	True
+Carbofuran	Prostate cancer	2.0	0.4771212547196624	1.0	M2	M2	True
+Carbofuran	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Carbofuran	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Carbon Black	Cardiac arrhythmia	1.0	0.3010299956639812	1.0	M2	M4	False
+Carbon Black	Lung cancer	1.0	0.3010299956639812	3.0	M2	M2	True
+Carbon Black	Rheumatoid arthritis	1.0	0.3010299956639812	-1.0	M2	M2	True
+Carbon Black	Urinary bladder cancer	1.0	0.3010299956639812	3.0	M2	M2	True
+Carbon dioxide	Asthma	1.0	0.3010299956639812	3.0	M3	M4	False
+Carbon dioxide	Osteoporosis	2.0	0.4771212547196624	1.5	M3	M3	True
+Carbon monooxide	Ankylosing spondylitis	2.0	0.4771212547196624	3.0	M4	M1	False
+Carbon monooxide	Appendicitis	1.0	0.3010299956639812	3.0	M4	M4	True
+Carbon monooxide	Arthritis	6.0	0.8450980400142568	2.666666666666667	M4	M4	True
+Carbon monooxide	Asthma	28.0	1.462397997898956	1.964285714285714	M4	M4	True
+Carbon monooxide	Brain infarction	9.0	1.0	3.0	M4	M4	True
+Carbon monooxide	Cardiac arrhythmia	1.0	0.3010299956639812	-1.0	M4	M4	True
+Carbon monooxide	Chronic kidney disease	3.0	0.6020599913279624	1.666666666666667	M4	M4	True
+Carbon monooxide	Cleft lip	3.0	0.6020599913279624	0.0	M4	M5	False
+Carbon monooxide	Congenital heart disease	2.0	0.4771212547196624	0.0	M4	M4	True
+Carbon monooxide	Coronary artery disease	1.0	0.3010299956639812	0.0	M4	M3	False
+Carbon monooxide	Coronary syndrome	1.0	0.3010299956639812	3.0	M4	M4	True
+Carbon monooxide	Dermatitis	1.0	0.3010299956639812	0.0	M4	M4	True
+Carbon monooxide	Diabetes mellitus	5.0	0.7781512503836436	-0.2	M4	M3	False
+Carbon monooxide	Epilepsy	1.0	0.3010299956639812	3.0	M4	M4	True
+Carbon monooxide	Fatty liver	1.0	0.3010299956639812	3.0	M4	M1	False
+Carbon monooxide	Heart failure	1.0	0.3010299956639812	3.0	M4	M4	True
+Carbon monooxide	Hypertension	2.0	0.4771212547196624	-2.0	M4	M3	False
+Carbon monooxide	Hypothyroidism	4.0	0.6989700043360189	0.0	M4	M4	True
+Carbon monooxide	Intracerebral hemorrhage	1.0	0.3010299956639812	1.0	M4	M4	True
+Carbon monooxide	Multiple myeloma	2.0	0.4771212547196624	0.0	M4	M2	False
+Carbon monooxide	Nasal cavity polyp	2.0	0.4771212547196624	1.0	M4	M4	True
+Carbon monooxide	Obesity	1.0	0.3010299956639812	3.0	M4	M1	False
+Carbon monooxide	Osteoporosis	2.0	0.4771212547196624	1.0	M4	M3	False
+Carbon monooxide	Otitis media	28.0	1.462397997898956	0.0357142857142857	M4	M4	True
+Carbon monooxide	Pneumonitis	7.0	0.9030899869919436	1.571428571428571	M4	M4	True
+Carbon monooxide	Preeclampsia	2.0	0.4771212547196624	2.0	M4	M3	False
+Carbon monooxide	Pulmonary embolism	3.0	0.6020599913279624	1.0	M4	M3	False
+Carbon monooxide	Pulmonary tuberculosis	1.0	0.3010299956639812	1.0	M4	M4	True
+Carbon monooxide	Retinopathy	2.0	0.4771212547196624	-1.0	M4	M3	False
+Carbon monooxide	Rheumatoid arthritis	2.0	0.4771212547196624	0.0	M4	M2	False
+Carbon monooxide	Rhinitis	4.0	0.6989700043360189	2.0	M4	M4	True
+Carbon monooxide	Stroke	6.0	0.8450980400142568	0.0	M4	M4	True
+Carbon monooxide	Systemic lupus erythematosus	1.0	0.3010299956639812	1.0	M4	M4	True
+Carbon monooxide	Uterine fibroid	4.0	0.6989700043360189	1.5	M4	M4	True
+Carbon tetrachloride	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Carbon tetrachloride	Leukemia	1.0	0.3010299956639812	-1.0	M2	M3	False
+Carbon tetrachloride	Multiple myeloma	2.0	0.4771212547196624	2.0	M2	M2	True
+Carbon tetrachloride	Urinary bladder cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Cerium	Stroke	2.0	0.4771212547196624	-3.0	M4	M4	True
+Cerivastatin	Hepatocellular carcinoma	1.0	0.3010299956639812	-1.0	M6	M6	True
+Cesium	Hyperlipidemia	2.0	0.4771212547196624	1.0	M3	M3	True
+Chloramben	Multiple myeloma	1.0	0.3010299956639812	-1.0	M2	M2	True
+Chloramine	Gestational diabetes mellitus	1.0	0.3010299956639812	3.0	M4	M4	True
+Chloramine	Gestational hypertensive disorders	1.0	0.3010299956639812	3.0	M4	M4	True
+Chlorate	Cleft lip	2.0	0.4771212547196624	2.0	M5	M5	True
+Chlorate	Cleft palate	1.0	0.3010299956639812	3.0	M5	M5	True
+Chlorate	Spina Bifida	1.0	0.3010299956639812	3.0	M5	M5	True
+Chlorbufam	Center nervous system cancer	2.0	0.4771212547196624	0.5	M7	M7	True
+Chlordane	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Chlordane	Hypothyroidism	1.0	0.3010299956639812	1.0	M2	M4	False
+Chlordane	Lung cancer	2.0	0.4771212547196624	0.0	M2	M2	True
+Chlordane	Multiple myeloma	2.0	0.4771212547196624	1.0	M2	M2	True
+Chlordane	Prostate cancer	3.0	0.6020599913279624	0.3333333333333333	M2	M2	True
+Chlordane	Renal cell carcinoma	1.0	0.3010299956639812	3.0	M2	M2	True
+Chlordane	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Chlordecone	Prostate cancer	1.0	0.3010299956639812	0.0	M2	M2	True
+Chlordiazepoxide	Multiple myeloma	1.0	0.3010299956639812	0.0	M2	M2	True
+Chlorimuron	Rheumatoid arthritis	1.0	0.3010299956639812	3.0	M2	M2	True
+Chlorimuron ethyl	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Chlorimuron ethyl	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Chlorimuron ethyl	Rheumatoid arthritis	1.0	0.3010299956639812	3.0	M2	M2	True
+Chlorinated alkanes	Urinary bladder cancer	2.0	0.4771212547196624	-1.0	M2	M2	True
+Chlorine	Rhinitis	1.0	0.3010299956639812	3.0	M4	M4	True
+Chlorite	Cleft lip	1.0	0.3010299956639812	-1.0	M5	M5	True
+Chlorite	Cleft palate	2.0	0.4771212547196624	0.0	M5	M5	True
+Chloroform	Chronic kidney disease	1.0	0.3010299956639812	1.0	M5	M4	False
+Chloroform	Cleft lip	1.0	0.3010299956639812	-1.0	M5	M5	True
+Chloroform	Cleft palate	1.0	0.3010299956639812	1.0	M5	M5	True
+Chloroform	End-stage renal disease	1.0	0.3010299956639812	1.0	M5	M2	False
+Chloroform	Leukemia	1.0	0.3010299956639812	3.0	M5	M3	False
+Chloroform	Multiple myeloma	1.0	0.3010299956639812	1.0	M5	M2	False
+Chloroform	Prostate cancer	1.0	0.3010299956639812	-1.0	M5	M2	False
+Chloropicrin	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Chlorothalonil	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Chlorothalonil	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Chlorothalonil	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Chlorpyrifos	Breast cancer	1.0	0.3010299956639812	1.0	M2	M1	False
+Chlorpyrifos	Breast carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Chlorpyrifos	End-stage renal disease	1.0	0.3010299956639812	-1.0	M2	M2	True
+Chlorpyrifos	Lung cancer	57.0	1.7634279935629371	1.052631578947368	M2	M2	True
+Chlorpyrifos	Multiple myeloma	2.0	0.4771212547196624	0.0	M2	M2	True
+Chlorpyrifos	Ovarian cancer	1.0	0.3010299956639812	3.0	M2	M1	False
+Chlorpyrifos	Prostate cancer	3.0	0.6020599913279624	-0.3333333333333333	M2	M2	True
+Chlorpyrifos	Renal cell carcinoma	1.0	0.3010299956639812	3.0	M2	M2	True
+Chlorpyrifos	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Chromium	ADHD	1.0	0.3010299956639812	0.0	M3	M3	True
+Chromium	Leukemia	1.0	0.3010299956639812	1.0	M3	M3	True
+Chromium	Lung cancer	1.0	0.3010299956639812	3.0	M3	M2	False
+Chromium	Osteoporosis	5.0	0.7781512503836436	1.4	M3	M3	True
+Chromium	Pancreatitis	5.0	0.7781512503836436	1.0	M3	M3	True
+Chromium	Parkinson	3.0	0.6020599913279624	-0.3333333333333333	M3	M3	True
+Chromium	Preeclampsia	5.0	0.7781512503836436	3.0	M3	M3	True
+Chromium	Retinopathy	2.0	0.4771212547196624	1.0	M3	M3	True
+Cis-Nonachlor	Breast cancer	4.0	0.6989700043360189	0.25	M1	M1	True
+Clethodim	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Clomazone	Prostate cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Clopyralid	Prostate cancer	2.0	0.4771212547196624	-1.0	M2	M2	True
+Cloransulam-methyl	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Cobalt	Diabetes mellitus	9.0	1.0	1.666666666666667	M3	M3	True
+Cobalt	Hyperlipidemia	2.0	0.4771212547196624	0.0	M3	M3	True
+Cobalt	Preeclampsia	4.0	0.6989700043360189	-1.0	M3	M3	True
+Copper	Asthma	1.0	0.3010299956639812	1.0	M3	M4	False
+Copper	Autism	1.0	0.3010299956639812	3.0	M3	M4	False
+Copper	Osteoporosis	2.0	0.4771212547196624	0.0	M3	M3	True
+Copper	Preeclampsia	1.0	0.3010299956639812	-1.0	M3	M3	True
+Copper	Type 2 Diabetes	1.0	0.3010299956639812	3.0	M3	M3	True
+Cotinine	ADHD	1.0	0.3010299956639812	3.0	M3	M3	True
+Cotinine	Autism	1.0	0.3010299956639812	3.0	M3	M4	False
+Cotinine	Endometriosis	1.0	0.3010299956639812	-1.0	M3	M1	False
+Cotinine	Osteoporosis	2.0	0.4771212547196624	1.0	M3	M3	True
+Coumaphos	Breast cancer	1.0	0.3010299956639812	1.0	M2	M1	False
+Coumaphos	Breast carcinoma	2.0	0.4771212547196624	1.0	M2	M2	True
+Coumaphos	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Coumaphos	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Coumaphos	Prostate cancer	3.0	0.6020599913279624	2.333333333333333	M2	M2	True
+Coumaphos	Rheumatoid arthritis	1.0	0.3010299956639812	-1.0	M2	M2	True
+Coxibs	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Cuprobam	Center nervous system cancer	2.0	0.4771212547196624	3.0	M7	M7	True
+Cuprobam	Glioma	2.0	0.4771212547196624	3.0	M7	M7	True
+Cuprobam	Meningiomas	1.0	0.3010299956639812	3.0	M7	M7	True
+Cyanazine	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Cyanazine	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Cyanazine	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Cyanazine	Renal cell carcinoma	1.0	0.3010299956639812	3.0	M2	M2	True
+Cyanazine	Rheumatoid arthritis	1.0	0.3010299956639812	-1.0	M2	M2	True
+Cyclohexane	Diabetes mellitus	6.0	0.8450980400142568	2.0	M3	M3	True
+Cyfluthrin	Prostate cancer	2.0	0.4771212547196624	-1.0	M2	M2	True
+DBuP	Asthma	1.0	0.3010299956639812	1.0	M4	M4	True
+DBuP	Hyperuricemia	1.0	0.3010299956639812	-1.0	M4	M1	False
+DDE	Asthma	2.0	0.4771212547196624	0.0	M1	M4	False
+DDE	Autism	1.0	0.3010299956639812	1.0	M1	M4	False
+DDE	Breast cancer	12.0	1.1139433523068367	-0.1666666666666667	M1	M1	True
+DDE	Chronic kidney disease	1.0	0.3010299956639812	3.0	M1	M4	False
+DDE	Endometriosis	5.0	0.7781512503836436	-0.6	M1	M1	True
+DDE	Hyperlipidemia	2.0	0.4771212547196624	0.0	M1	M3	False
+DDE	Hypertension	4.0	0.6989700043360189	2.5	M1	M3	False
+DDE	Hyperuricemia	1.0	0.3010299956639812	1.0	M1	M1	True
+DDE	Obesity	5.0	0.7781512503836436	1.4	M1	M1	True
+DDE	Otitis media	3.0	0.6020599913279624	1.0	M1	M4	False
+DDE	Polycystic ovary syndrome	9.0	1.0	1.888888888888889	M1	M1	True
+DDE	Prostate cancer	4.0	0.6989700043360189	0.0	M1	M2	False
+DDE	Type 2 Diabetes	1.0	0.3010299956639812	3.0	M1	M3	False
+DDT	Breast cancer	10.0	1.0413926851582251	0.4	M2	M1	False
+DDT	Breast carcinoma	1.0	0.3010299956639812	3.0	M2	M2	True
+DDT	Chronic kidney disease	2.0	0.4771212547196624	3.0	M2	M4	False
+DDT	Diabetes mellitus	1.0	0.3010299956639812	1.0	M2	M3	False
+DDT	End-stage renal disease	1.0	0.3010299956639812	-1.0	M2	M2	True
+DDT	Endometriosis	1.0	0.3010299956639812	-1.0	M2	M1	False
+DDT	Hypertension	2.0	0.4771212547196624	3.0	M2	M3	False
+DDT	Hyperuricemia	1.0	0.3010299956639812	1.0	M2	M1	False
+DDT	Lung cancer	6.0	0.8450980400142568	-0.3333333333333333	M2	M2	True
+DDT	Multiple myeloma	6.0	0.8450980400142568	1.666666666666667	M2	M2	True
+DDT	Obesity	4.0	0.6989700043360189	1.5	M2	M1	False
+DDT	Polycystic ovary syndrome	4.0	0.6989700043360189	-1.0	M2	M1	False
+DDT	Prostate cancer	6.0	0.8450980400142568	0.0	M2	M2	True
+DDT	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+DDT	Rheumatoid arthritis	2.0	0.4771212547196624	1.0	M2	M2	True
+Dexfenfluramine	Heart failure	3.0	0.6020599913279624	1.666666666666667	M4	M4	True
+Di(2-ethylhexyl) phthalate	Breast cancer	1.0	0.3010299956639812	-1.0	M2	M1	False
+Di(2-ethylhexyl) phthalate	Prostate cancer	3.0	0.6020599913279624	1.666666666666667	M2	M2	True
+Di-n-butyl phthalate	Asthma	1.0	0.3010299956639812	3.0	M4	M4	True
+Diallate	Center nervous system cancer	2.0	0.4771212547196624	2.0	M7	M7	True
+Diallate	Glioma	1.0	0.3010299956639812	1.0	M7	M7	True
+Diallate	Meningiomas	1.0	0.3010299956639812	3.0	M7	M7	True
+Diallate	Multiple myeloma	1.0	0.3010299956639812	1.0	M7	M2	False
+Diazepam	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Diazinon	Breast cancer	2.0	0.4771212547196624	0.0	M2	M1	False
+Diazinon	Breast carcinoma	2.0	0.4771212547196624	1.0	M2	M2	True
+Diazinon	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Diazinon	Kidney cancer	1.0	0.3010299956639812	1.0	M2	M3	False
+Diazinon	Lung cancer	21.0	1.3424226808222062	0.7142857142857143	M2	M2	True
+Diazinon	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Diazinon	Ovarian cancer	3.0	0.6020599913279624	1.0	M2	M1	False
+Diazinon	Prostate cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Diazinon	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Diazinon	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Dibenz[a,h]anthracene	Leukemia	1.0	0.3010299956639812	-1.0	M3	M3	True
+Dibenz[a,h]anthracene	Lymphoid leukaemia	1.0	0.3010299956639812	3.0	M3	M3	True
+Dibenzothiophene	Autism	1.0	0.3010299956639812	1.0	M4	M4	True
+Dibromoacetic acid	Cleft lip	1.0	0.3010299956639812	1.0	M5	M5	True
+Dibromoacetic acid	Cleft palate	1.0	0.3010299956639812	3.0	M5	M5	True
+Dibromochloromethane	Chronic kidney disease	1.0	0.3010299956639812	3.0	M5	M4	False
+Dibromochloromethane	Cleft lip	1.0	0.3010299956639812	-1.0	M5	M5	True
+Dibromochloromethane	Cleft palate	2.0	0.4771212547196624	2.0	M5	M5	True
+Dibromochloromethane	End-stage renal disease	1.0	0.3010299956639812	-1.0	M5	M2	False
+Dibromochloromethane	Endometriosis	1.0	0.3010299956639812	-1.0	M5	M1	False
+Dibromochloromethane	Leukemia	1.0	0.3010299956639812	1.0	M5	M3	False
+Dibromochloromethane	Multiple myeloma	1.0	0.3010299956639812	3.0	M5	M2	False
+Dibromochloromethane	Polycystic ovary syndrome	7.0	0.9030899869919436	-0.8571428571428571	M5	M1	False
+Dibromochloromethane	Urinary bladder cancer	2.0	0.4771212547196624	-1.0	M5	M2	False
+Dicamba	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Dicamba	Lung cancer	21.0	1.3424226808222062	0.4285714285714285	M2	M2	True
+Dicamba	Multiple myeloma	3.0	0.6020599913279624	1.0	M2	M2	True
+Dicamba	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Dicamba	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Dicamba	Rheumatoid arthritis	1.0	0.3010299956639812	-1.0	M2	M2	True
+Dicarboximide	Spina Bifida	1.0	0.3010299956639812	-1.0	M5	M5	True
+Dichloroacetic acid	Cleft lip	1.0	0.3010299956639812	-1.0	M5	M5	True
+Dichloroacetic acid	Cleft palate	1.0	0.3010299956639812	1.0	M5	M5	True
+Diclofopmethyl	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Dicofol	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Dieldrin	Breast cancer	7.0	0.9030899869919436	2.285714285714286	M2	M1	False
+Dieldrin	Endometriosis	1.0	0.3010299956639812	-1.0	M2	M1	False
+Dieldrin	Lung cancer	13.0	1.146128035678238	1.538461538461539	M2	M2	True
+Dieldrin	Obesity	5.0	0.7781512503836436	1.8	M2	M1	False
+Dieldrin	Otitis media	3.0	0.6020599913279624	1.0	M2	M4	False
+Dieldrin	Prostate cancer	4.0	0.6989700043360189	1.0	M2	M2	True
+Dieldrin	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Diethyl Ether	Asthma	2.0	0.4771212547196624	2.0	M4	M4	True
+Diethyl phosphate	Depressive disorder	6.0	0.8450980400142568	1.0	M4	M4	True
+Diethyl phosphate	End-stage renal disease	1.0	0.3010299956639812	1.0	M4	M2	False
+Diethylstilbestrol	Uterine fibroid	2.0	0.4771212547196624	3.0	M4	M4	True
+Digoxin	Multiple myeloma	1.0	0.3010299956639812	-1.0	M2	M2	True
+Dimethenamid	Prostate cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Dimethoate	Multiple myeloma	1.0	0.3010299956639812	-1.0	M2	M2	True
+Dimethoate	Prostate cancer	1.0	0.3010299956639812	3.0	M2	M2	True
+Dimethyl phosphorothioate	Depressive disorder	6.0	0.8450980400142568	2.333333333333333	M4	M4	True
+Dimethyl phosphorothioate	End-stage renal disease	1.0	0.3010299956639812	-1.0	M4	M2	False
+Dimethylphosphate	Impaired glucose tolerance and gestational	1.0	0.3010299956639812	-3.0	M8	M8	True
+Dimethylphosphine	Depressive disorder	6.0	0.8450980400142568	2.666666666666667	M4	M4	True
+Dimethylphosphine	End-stage renal disease	1.0	0.3010299956639812	-1.0	M4	M2	False
+Dimethylthiophosphate	Impaired glucose tolerance and gestational	1.0	0.3010299956639812	-3.0	M8	M8	True
+Dimetilan	Center nervous system cancer	2.0	0.4771212547196624	2.0	M7	M7	True
+Dimetilan	Glioma	2.0	0.4771212547196624	1.0	M7	M7	True
+Dinitroaniline	Multiple myeloma	1.0	0.3010299956639812	-1.0	M2	M2	True
+Diphenyl chlorophosphate	Asthma	1.0	0.3010299956639812	1.0	M4	M4	True
+Diphenyl phosphate	Asthma	1.0	0.3010299956639812	1.0	M1	M4	False
+Diphenyl phosphate	Fatty liver	1.0	0.3010299956639812	1.0	M1	M1	True
+Diphenyl phosphate	Gout	1.0	0.3010299956639812	-1.0	M1	M1	True
+Diphenyl phosphate	Hyperlipidemia	2.0	0.4771212547196624	-1.0	M1	M3	False
+Diphenyl phosphate	Hyperuricemia	1.0	0.3010299956639812	-3.0	M1	M1	True
+Disulfoton	Prostate cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Dithiocarbamate	Spina Bifida	1.0	0.3010299956639812	-1.0	M5	M5	True
+Dithiocarbamate-ethylene thiourea	Anencephaly	1.0	0.3010299956639812	0.0	M5	M5	True
+Endosulfan	Lung cancer	5.0	0.7781512503836436	1.0	M2	M2	True
+Endosulfan	Prostate cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Endosulfan sulfate	Prostate cancer	1.0	0.3010299956639812	3.0	M2	M2	True
+Endrin	Breast cancer	1.0	0.3010299956639812	0.0	M3	M1	False
+Endrin	Hypertension	1.0	0.3010299956639812	1.0	M3	M3	True
+Epicatechin	Hepatocellular carcinoma	18.0	1.2787536009528289	-1.444444444444444	M6	M6	True
+Epicholecalciferol	Urinary bladder cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Epigallocatechin	Hepatocellular carcinoma	18.0	1.2787536009528289	0.1111111111111111	M6	M6	True
+Ethylbenzene	Breast cancer	1.0	0.3010299956639812	1.0	M3	M1	False
+Ethylbenzene	Breast carcinoma	1.0	0.3010299956639812	1.0	M3	M2	False
+Ethylbenzene	Diabetes mellitus	6.0	0.8450980400142568	2.333333333333333	M3	M3	True
+Ethylbenzene	Leukemia	1.0	0.3010299956639812	1.0	M3	M3	True
+Ethylbenzene	Systemic lupus erythematosus	1.0	0.3010299956639812	1.0	M3	M4	False
+Ethylchloride	Cleft palate	1.0	0.3010299956639812	3.0	M5	M5	True
+Ethylene oxide	Center nervous system cancer	1.0	0.3010299956639812	0.0	M7	M7	True
+Ethylparaben	Ovarian cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Ethylparaben	Uterine cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Fenoprop	Rheumatoid arthritis	1.0	0.3010299956639812	0.0	M2	M2	True
+Fenoxaprop-p-ethyl	Prostate cancer	1.0	0.3010299956639812	0.0	M2	M2	True
+Fenoxycarb	Center nervous system cancer	3.0	0.6020599913279624	0.3333333333333333	M7	M7	True
+Fenoxycarb	Glioma	3.0	0.6020599913279624	1.0	M7	M7	True
+Ferrum	Asthma	1.0	0.3010299956639812	0.0	M3	M4	False
+Ferrum	Autism	1.0	0.3010299956639812	1.0	M3	M4	False
+Ferrum	Hepatocellular carcinoma	1.0	0.3010299956639812	3.0	M3	M6	False
+Ferrum	Kidney cancer	1.0	0.3010299956639812	3.0	M3	M3	True
+Ferrum	Osteoporosis	2.0	0.4771212547196624	-2.0	M3	M3	True
+Ferrum	Retinopathy	2.0	0.4771212547196624	1.0	M3	M3	True
+Fluazifop-butyl	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Flumetsulam	Prostate cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Fluoranthene	Breast cancer	1.0	0.3010299956639812	3.0	M3	M1	False
+Fluoranthene	Hyperlipidemia	2.0	0.4771212547196624	2.0	M3	M3	True
+Fluorene	Autism	1.0	0.3010299956639812	-3.0	M1	M4	False
+Fluorene	Polycystic ovary syndrome	4.0	0.6989700043360189	2.5	M1	M1	True
+Fluvastatin	Hepatocellular carcinoma	1.0	0.3010299956639812	-3.0	M6	M6	True
+Fomesafen	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Fomesafen	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Fonofos	Breast cancer	1.0	0.3010299956639812	-1.0	M2	M1	False
+Fonofos	Breast carcinoma	2.0	0.4771212547196624	-1.0	M2	M2	True
+Fonofos	End-stage renal disease	1.0	0.3010299956639812	-1.0	M2	M2	True
+Fonofos	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Fonofos	Prostate cancer	6.0	0.8450980400142568	2.333333333333333	M2	M2	True
+Fonofos	Renal cell carcinoma	1.0	0.3010299956639812	-1.0	M2	M2	True
+Fonofos	Rheumatoid arthritis	2.0	0.4771212547196624	3.0	M2	M2	True
+Formaldehyde	Allergic rhinitis	1.0	0.3010299956639812	1.0	M4	M4	True
+Formaldehyde	Asthma	6.0	0.8450980400142568	1.5	M4	M4	True
+Formaldehyde	Leukemia	2.0	0.4771212547196624	1.0	M4	M3	False
+Formaldehyde	Lung cancer	20.0	1.3222192947339193	1.1	M4	M2	False
+Formaldehyde	Multiple myeloma	1.0	0.3010299956639812	1.0	M4	M2	False
+Formaldehyde	Rhinitis	2.0	0.4771212547196624	3.0	M4	M4	True
+Formetanate	Center nervous system cancer	2.0	0.4771212547196624	2.0	M7	M7	True
+Formetanate	Glioma	2.0	0.4771212547196624	2.0	M7	M7	True
+Freon	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Fumonisin B1	Hepatocellular carcinoma	11.0	1.0791812460476249	0.8181818181818182	M6	M6	True
+Furosemide	Multiple myeloma	1.0	0.3010299956639812	-1.0	M2	M2	True
+Gallium	Stroke	2.0	0.4771212547196624	-3.0	M4	M4	True
+Genistein	Ovarian cyst	1.0	0.3010299956639812	-3.0	M3	M3	True
+Glufosinate-ammonium	Prostate cancer	2.0	0.4771212547196624	0.0	M2	M2	True
+Glyphosate	Chronic kidney disease	1.0	0.3010299956639812	3.0	M2	M4	False
+Glyphosate	End-stage renal disease	1.0	0.3010299956639812	-1.0	M2	M2	True
+Glyphosate	Lung cancer	6.0	0.8450980400142568	1.0	M2	M2	True
+Glyphosate	Multiple myeloma	3.0	0.6020599913279624	1.0	M2	M2	True
+Glyphosate	Nephritis	1.0	0.3010299956639812	-1.0	M2	M2	True
+Glyphosate	Renal cell carcinoma	1.0	0.3010299956639812	3.0	M2	M2	True
+Glyphosate	Rheumatoid arthritis	1.0	0.3010299956639812	-1.0	M2	M2	True
+HFPO-DA	Polycystic ovary syndrome	5.0	0.7781512503836436	2.6	M1	M1	True
+Heptachlor	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Heptachlor	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Heptachlor	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Heptachlor	Rheumatoid arthritis	1.0	0.3010299956639812	-1.0	M2	M2	True
+Heptachlor epoxide	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+Heptachlor epoxide	Obesity	1.0	0.3010299956639812	-1.0	M1	M1	True
+Heptachlor epoxide	Prostate cancer	2.0	0.4771212547196624	1.0	M1	M2	False
+Hexachlorobenzene	Asthma	2.0	0.4771212547196624	2.0	M1	M4	False
+Hexachlorobenzene	Breast cancer	12.0	1.1139433523068367	-0.0833333333333333	M1	M1	True
+Hexachlorobenzene	Endometriosis	7.0	0.9030899869919436	0.5714285714285714	M1	M1	True
+Hexachlorobenzene	Hyperlipidemia	2.0	0.4771212547196624	2.0	M1	M3	False
+Hexachlorobenzene	Hyperuricemia	1.0	0.3010299956639812	3.0	M1	M1	True
+Hexachlorobenzene	Obesity	4.0	0.6989700043360189	1.5	M1	M1	True
+Hexachlorobenzene	Otitis media	3.0	0.6020599913279624	1.0	M1	M4	False
+Hexachlorobenzene	Polycystic ovary syndrome	13.0	1.146128035678238	0.5384615384615384	M1	M1	True
+Hexachlorobenzene	Prostate cancer	3.0	0.6020599913279624	1.0	M1	M2	False
+Hexane	Breast cancer	1.0	0.3010299956639812	1.0	M3	M1	False
+Hexane	Breast carcinoma	1.0	0.3010299956639812	1.0	M3	M2	False
+Hexane	Diabetes mellitus	6.0	0.8450980400142568	2.333333333333333	M3	M3	True
+Hexavalent Chromium	Lung cancer	9.0	1.0	0.0	M2	M2	True
+Hippuric acid	Asthma	1.0	0.3010299956639812	-1.0	M4	M4	True
+Homomethyl salicylate	Polycystic ovary syndrome	2.0	0.4771212547196624	1.0	M1	M1	True
+Hydrochlorothiazide	Multiple myeloma	1.0	0.3010299956639812	0.0	M2	M2	True
+Hydroxy-naphthalene	Polycystic ovary syndrome	3.0	0.6020599913279624	1.0	M1	M1	True
+Hydroxychloroquine	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Ibuprofen	Cleft lip	1.0	0.3010299956639812	3.0	M5	M5	True
+Ibuprofen	Cleft palate	1.0	0.3010299956639812	1.0	M5	M5	True
+Ibuprofen	Multiple myeloma	1.0	0.3010299956639812	1.0	M5	M2	False
+Imazaquin	Prostate cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Imazethapyr	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Imazethapyr	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Imazethapyr	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Imazethapyr	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Imiglucerase	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Incretins	Hepatocellular carcinoma	2.0	0.4771212547196624	-1.0	M6	M6	True
+Indeno[1,2,3-cd]pyrene	Leukemia	1.0	0.3010299956639812	1.0	M3	M3	True
+Indeno[1,2,3-cd]pyrene	Lymphoid leukaemia	1.0	0.3010299956639812	3.0	M3	M3	True
+Indomethacin	Multiple myeloma	1.0	0.3010299956639812	-1.0	M2	M2	True
+Insulin	Retinopathy	1.0	0.3010299956639812	0.0	M3	M3	True
+Interferon beia-1a	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Interferons	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Isolan	Center nervous system cancer	4.0	0.6989700043360189	1.5	M7	M7	True
+Isolan	Glioma	4.0	0.6989700043360189	1.5	M7	M7	True
+Isopropanol	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Isopropanol	Urinary bladder cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Isoxaflutole	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Lambda-cyhalothrin	Prostate cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Lead	Anxiety problem	5.0	0.7781512503836436	0.6	M3	M4	False
+Lead	Brain cancer	1.0	0.3010299956639812	-3.0	M3	M3	True
+Lead	Breast cancer	2.0	0.4771212547196624	1.0	M3	M1	False
+Lead	Cataract	1.0	0.3010299956639812	-1.0	M3	M3	True
+Lead	Center nervous system cancer	1.0	0.3010299956639812	1.0	M3	M7	False
+Lead	Chronic kidney disease	4.0	0.6989700043360189	2.5	M3	M4	False
+Lead	Coronary artery disease	4.0	0.6989700043360189	0.5	M3	M3	True
+Lead	Depressive disorder	1.0	0.3010299956639812	3.0	M3	M4	False
+Lead	Diabetes mellitus	11.0	1.0791812460476249	0.8181818181818182	M3	M3	True
+Lead	End-stage renal disease	1.0	0.3010299956639812	3.0	M3	M2	False
+Lead	Endometriosis	1.0	0.3010299956639812	3.0	M3	M1	False
+Lead	Fatty liver	2.0	0.4771212547196624	2.0	M3	M1	False
+Lead	Hepatocellular carcinoma	3.0	0.6020599913279624	-0.3333333333333333	M3	M6	False
+Lead	High phobic anxiety	1.0	0.3010299956639812	1.0	M3	M3	True
+Lead	Hyperlipidemia	2.0	0.4771212547196624	2.0	M3	M3	True
+Lead	Hypertension	9.0	1.0	1.333333333333333	M3	M3	True
+Lead	Hyperuricemia	5.0	0.7781512503836436	2.6	M3	M1	False
+Lead	Hypothyroidism	1.0	0.3010299956639812	0.0	M3	M4	False
+Lead	Leukemia	1.0	0.3010299956639812	1.0	M3	M3	True
+Lead	Meningiomas	1.0	0.3010299956639812	3.0	M3	M7	False
+Lead	Multiple myeloma	1.0	0.3010299956639812	1.0	M3	M2	False
+Lead	Obesity	6.0	0.8450980400142568	-2.666666666666667	M3	M1	False
+Lead	Open-angle glaucoma	2.0	0.4771212547196624	3.0	M3	M3	True
+Lead	Osteoporosis	2.0	0.4771212547196624	0.0	M3	M3	True
+Lead	Parkinson	3.0	0.6020599913279624	-1.0	M3	M3	True
+Lead	Pediatric asthma	1.0	0.3010299956639812	-1.0	M3	M3	True
+Lead	Polycystic ovary syndrome	3.0	0.6020599913279624	1.0	M3	M1	False
+Lead	Preeclampsia	5.0	0.7781512503836436	-0.2	M3	M3	True
+Lead	Pulmonary embolism	3.0	0.6020599913279624	1.666666666666667	M3	M3	True
+Lead	Retinopathy	2.0	0.4771212547196624	1.0	M3	M3	True
+Lead	Stroke	2.0	0.4771212547196624	3.0	M3	M4	False
+Lead	Type 2 Diabetes	1.0	0.3010299956639812	3.0	M3	M3	True
+Leflunomide	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Levodopa	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Linuron	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Lithium	Retinopathy	2.0	0.4771212547196624	3.0	M3	M3	True
+Lopinavir	Osteoporosis	1.0	0.3010299956639812	1.0	M3	M3	True
+Lovastatin	Hepatocellular carcinoma	1.0	0.3010299956639812	-3.0	M6	M6	True
+Maalox	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Macitentan	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Magnesium	Retinopathy	2.0	0.4771212547196624	1.0	M4	M3	False
+Magnesium	Stroke	8.0	0.9542425094393248	0.5	M4	M4	True
+Malathion	Breast cancer	1.0	0.3010299956639812	1.0	M2	M1	False
+Malathion	Breast carcinoma	2.0	0.4771212547196624	1.0	M2	M2	True
+Malathion	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Malathion	Lung cancer	2.0	0.4771212547196624	0.5	M2	M2	True
+Malathion	Multiple myeloma	4.0	0.6989700043360189	0.0	M2	M2	True
+Malathion	Ovarian cancer	3.0	0.6020599913279624	0.3333333333333333	M2	M1	False
+Malathion	Prostate cancer	2.0	0.4771212547196624	0.0	M2	M2	True
+Malathion	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Malathion	Rheumatoid arthritis	2.0	0.4771212547196624	1.0	M2	M2	True
+Malathion dicarboxylic acid	Breast cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Malathion dicarboxylic acid	Endometriosis	18.0	1.2787536009528289	-0.0555555555555555	M1	M1	True
+Maleic hydrazide	Prostate cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Mancopper	Center nervous system cancer	2.0	0.4771212547196624	0.5	M7	M7	True
+Mancopper	Glioma	1.0	0.3010299956639812	1.0	M7	M7	True
+Mancozeb	Hypothyroidism	1.0	0.3010299956639812	3.0	M4	M4	True
+Maneb	Rheumatoid arthritis	1.0	0.3010299956639812	-1.0	M2	M2	True
+MeFOSAA	Breast cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+MeFOSAA	Ovarian cancer	1.0	0.3010299956639812	3.0	M1	M1	True
+Mecoprop	Multiple myeloma	1.0	0.3010299956639812	3.0	M2	M2	True
+Melamine	Chronic kidney disease	1.0	0.3010299956639812	3.0	M4	M4	True
+Melamine	Nephrolithiasis	1.0	0.3010299956639812	3.0	M4	M4	True
+Memantine	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Mepolizumab	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Mercury	Breast cancer	1.0	0.3010299956639812	3.0	M3	M1	False
+Mercury	Chronic kidney disease	1.0	0.3010299956639812	-3.0	M3	M4	False
+Mercury	Diabetes mellitus	4.0	0.6989700043360189	2.0	M3	M3	True
+Mercury	End-stage renal disease	1.0	0.3010299956639812	-3.0	M3	M2	False
+Mercury	Hyperlipidemia	5.0	0.7781512503836436	0.4	M3	M3	True
+Mercury	Hypertension	2.0	0.4771212547196624	1.0	M3	M3	True
+Mercury	Hyperuricemia	4.0	0.6989700043360189	2.0	M3	M1	False
+Mercury	Parkinson	3.0	0.6020599913279624	1.0	M3	M3	True
+Mercury	Polycystic ovary syndrome	2.0	0.4771212547196624	1.0	M3	M1	False
+Mercury	Preeclampsia	5.0	0.7781512503836436	0.6	M3	M3	True
+Mercury	Prostate cancer	1.0	0.3010299956639812	3.0	M3	M2	False
+Mesotrione	Prostate cancer	2.0	0.4771212547196624	-1.0	M2	M2	True
+Metalaxyl	End-stage renal disease	1.0	0.3010299956639812	3.0	M2	M2	True
+Metalaxyl	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Metalaxyl	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Metformin	Hepatocellular carcinoma	10.0	1.0413926851582251	-3.0	M6	M6	True
+Methane	Stroke	3.0	0.6020599913279624	0.0	M4	M4	True
+Methomyl	Center nervous system cancer	4.0	0.6989700043360189	1.5	M7	M7	True
+Methomyl	Glioma	4.0	0.6989700043360189	1.5	M7	M7	True
+Methomyl	Multiple myeloma	1.0	0.3010299956639812	1.0	M7	M2	False
+Methomyl	Prostate cancer	1.0	0.3010299956639812	1.0	M7	M2	False
+Methotrexate	Ankylosing spondylitis	1.0	0.3010299956639812	3.0	M3	M1	False
+Methotrexate	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Methoxychlor	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Methyl Bromide	End-stage renal disease	1.0	0.3010299956639812	-1.0	M2	M2	True
+Methyl Bromide	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Methyl Bromide	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Methyl Bromide	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Methyl p-hydroxybenzoate	Ankylosing spondylitis	1.0	0.3010299956639812	3.0	M1	M1	True
+Methyl p-hydroxybenzoate	Breast cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Methyl p-hydroxybenzoate	Ovarian cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Methyl p-hydroxybenzoate	Uterine cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Methyl tert-butyl ether	Diabetes mellitus	6.0	0.8450980400142568	1.666666666666667	M3	M3	True
+Methyldopa	Multiple myeloma	1.0	0.3010299956639812	-1.0	M2	M2	True
+Methylene chloride	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Methylene chloride	Multiple myeloma	1.0	0.3010299956639812	3.0	M2	M2	True
+Methylene chloride	Urinary bladder cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Methylethyl ketone	End-stage renal disease	1.0	0.3010299956639812	-1.0	M2	M2	True
+Metolachlor	End-stage renal disease	1.0	0.3010299956639812	3.0	M2	M2	True
+Metolachlor	Lung cancer	13.0	1.146128035678238	0.9230769230769232	M2	M2	True
+Metolachlor	Prostate cancer	1.0	0.3010299956639812	-3.0	M2	M2	True
+Metolachlor	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Metolachlor	Rheumatoid arthritis	1.0	0.3010299956639812	-1.0	M2	M2	True
+Metribuzin	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Metribuzin	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Metribuzin	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Metribuzin	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Mevinphos	Lung cancer	4.0	0.6989700043360189	0.0	M2	M2	True
+Microcystin	Hepatocellular carcinoma	3.0	0.6020599913279624	1.333333333333333	M6	M6	True
+Microcystin-LR	Hepatocellular carcinoma	8.0	0.9542425094393248	2.125	M6	M6	True
+Mirex	Breast cancer	5.0	0.7781512503836436	-0.4	M1	M1	True
+Mirex	Endometriosis	4.0	0.6989700043360189	0.5	M1	M1	True
+Mirex	Otitis media	3.0	0.6020599913279624	0.6666666666666666	M1	M4	False
+Mirex	Prostate cancer	3.0	0.6020599913279624	0.3333333333333333	M1	M2	False
+Molybdenum	Diabetes mellitus	1.0	0.3010299956639812	-3.0	M3	M3	True
+Molybdenum	Hyperlipidemia	2.0	0.4771212547196624	0.0	M3	M3	True
+Molybdenum	Preeclampsia	1.0	0.3010299956639812	-1.0	M3	M3	True
+Molybdenum	Retinopathy	2.0	0.4771212547196624	1.0	M3	M3	True
+Mono(2-ethylhexyl) phthalate	Ankylosing spondylitis	1.0	0.3010299956639812	-1.0	M1	M1	True
+Mono(2-ethylhexyl) phthalate	Asthma	3.0	0.6020599913279624	-1.0	M1	M4	False
+Mono(2-ethylhexyl) phthalate	Breast cancer	2.0	0.4771212547196624	-1.0	M1	M1	True
+Mono(2-ethylhexyl) phthalate	Endometriosis	18.0	1.2787536009528289	0.0	M1	M1	True
+Mono(2-ethylhexyl) phthalate	Fatty liver	4.0	0.6989700043360189	1.0	M1	M1	True
+Mono(2-ethylhexyl) phthalate	Hyperuricemia	3.0	0.6020599913279624	1.0	M1	M1	True
+Mono(2-ethylhexyl) phthalate	Obesity	1.0	0.3010299956639812	-1.0	M1	M1	True
+Mono(2-ethylhexyl) phthalate	Polycystic ovary syndrome	8.0	0.9542425094393248	0.75	M1	M1	True
+Mono(2-ethylhexyl) phthalate	Prostate cancer	4.0	0.6989700043360189	0.0	M1	M2	False
+Mono(carboxyisononyl) phthalate	Asthma	3.0	0.6020599913279624	1.666666666666667	M4	M4	True
+Mono(carboxyisononyl) phthalate	Breast cancer	1.0	0.3010299956639812	-1.0	M4	M1	False
+Mono(carboxynonyl) phthalate	Ankylosing spondylitis	1.0	0.3010299956639812	1.0	M1	M1	True
+Mono(carboxynonyl) phthalate	Fatty liver	1.0	0.3010299956639812	3.0	M1	M1	True
+Mono-(2-carboxymethylhexyl) phthalate	Prostate cancer	3.0	0.6020599913279624	1.666666666666667	M2	M2	True
+Mono-(2-ethyl-5-carboxypentyl) phthalate	Ankylosing spondylitis	1.0	0.3010299956639812	1.0	M1	M1	True
+Mono-(2-ethyl-5-carboxypentyl) phthalate	Breast cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Mono-(2-ethyl-5-carboxypentyl) phthalate	Diabetes mellitus	1.0	0.3010299956639812	3.0	M1	M3	False
+Mono-(2-ethyl-5-carboxypentyl) phthalate	Endometriosis	5.0	0.7781512503836436	0.0	M1	M1	True
+Mono-(2-ethyl-5-carboxypentyl) phthalate	Fatty liver	4.0	0.6989700043360189	2.5	M1	M1	True
+Mono-(2-ethyl-5-carboxypentyl) phthalate	Hyperuricemia	3.0	0.6020599913279624	1.666666666666667	M1	M1	True
+Mono-(2-ethyl-5-carboxypentyl) phthalate	Obesity	1.0	0.3010299956639812	0.0	M1	M1	True
+Mono-(2-ethyl-5-carboxypentyl) phthalate	Polycystic ovary syndrome	4.0	0.6989700043360189	2.0	M1	M1	True
+Mono-(2-ethyl-5-carboxypentyl) phthalate	Prostate cancer	3.0	0.6020599913279624	1.666666666666667	M1	M2	False
+Mono-(2-ethyl-5-hydroxyhexyl) phthalate	Breast cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Mono-(2-ethyl-5-hydroxyhexyl) phthalate	Diabetes mellitus	2.0	0.4771212547196624	3.0	M1	M3	False
+Mono-(2-ethyl-5-hydroxyhexyl) phthalate	Endometriosis	6.0	0.8450980400142568	0.0	M1	M1	True
+Mono-(2-ethyl-5-hydroxyhexyl) phthalate	Fatty liver	4.0	0.6989700043360189	2.5	M1	M1	True
+Mono-(2-ethyl-5-hydroxyhexyl) phthalate	Hyperuricemia	3.0	0.6020599913279624	2.333333333333333	M1	M1	True
+Mono-(2-ethyl-5-hydroxyhexyl) phthalate	Polycystic ovary syndrome	4.0	0.6989700043360189	1.0	M1	M1	True
+Mono-(2-ethyl-5-hydroxyhexyl) phthalate	Prostate cancer	3.0	0.6020599913279624	1.0	M1	M2	False
+Mono-(2-ethyl-5-oxohexyl) phthalate	Breast cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Mono-(2-ethyl-5-oxohexyl) phthalate	Diabetes mellitus	2.0	0.4771212547196624	3.0	M1	M3	False
+Mono-(2-ethyl-5-oxohexyl) phthalate	Endometriosis	6.0	0.8450980400142568	-0.3333333333333333	M1	M1	True
+Mono-(2-ethyl-5-oxohexyl) phthalate	Fatty liver	4.0	0.6989700043360189	2.5	M1	M1	True
+Mono-(2-ethyl-5-oxohexyl) phthalate	Hyperuricemia	3.0	0.6020599913279624	1.0	M1	M1	True
+Mono-(2-ethyl-5-oxohexyl) phthalate	Polycystic ovary syndrome	5.0	0.7781512503836436	2.2	M1	M1	True
+Mono-(2-ethyl-5-oxohexyl) phthalate	Primary ovarian insufficiency	1.0	0.3010299956639812	1.0	M1	M1	True
+Mono-(2-ethyl-5-oxohexyl) phthalate	Prostate cancer	3.0	0.6020599913279624	1.0	M1	M2	False
+Mono-(3-carboxypropyl) phthalate	Ankylosing spondylitis	1.0	0.3010299956639812	1.0	M1	M1	True
+Mono-(3-carboxypropyl) phthalate	Asthma	3.0	0.6020599913279624	-0.3333333333333333	M1	M4	False
+Mono-(3-carboxypropyl) phthalate	Breast cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Mono-(3-carboxypropyl) phthalate	Diabetes mellitus	1.0	0.3010299956639812	3.0	M1	M3	False
+Mono-(3-carboxypropyl) phthalate	Fatty liver	3.0	0.6020599913279624	1.0	M1	M1	True
+Mono-(3-carboxypropyl) phthalate	Hyperuricemia	3.0	0.6020599913279624	0.6666666666666666	M1	M1	True
+Mono-benzyl phthalate	Asthma	3.0	0.6020599913279624	-0.3333333333333333	M1	M4	False
+Mono-benzyl phthalate	Breast cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Mono-benzyl phthalate	Endometriosis	9.0	1.0	1.222222222222222	M1	M1	True
+Mono-benzyl phthalate	Fatty liver	3.0	0.6020599913279624	1.666666666666667	M1	M1	True
+Mono-benzyl phthalate	Hyperuricemia	3.0	0.6020599913279624	1.666666666666667	M1	M1	True
+Mono-benzyl phthalate	Polycystic ovary syndrome	2.0	0.4771212547196624	3.0	M1	M1	True
+Mono-benzyl phthalate	Prostate cancer	3.0	0.6020599913279624	1.666666666666667	M1	M2	False
+Mono-n-butyl phthalate	Ankylosing spondylitis	1.0	0.3010299956639812	-1.0	M1	M1	True
+Mono-n-butyl phthalate	Asthma	3.0	0.6020599913279624	-0.6666666666666666	M1	M4	False
+Mono-n-butyl phthalate	Breast cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Mono-n-butyl phthalate	Diabetes mellitus	2.0	0.4771212547196624	3.0	M1	M3	False
+Mono-n-butyl phthalate	Endometriosis	10.0	1.0413926851582251	0.6	M1	M1	True
+Mono-n-butyl phthalate	Fatty liver	3.0	0.6020599913279624	1.666666666666667	M1	M1	True
+Mono-n-butyl phthalate	Hyperuricemia	3.0	0.6020599913279624	1.0	M1	M1	True
+Mono-n-butyl phthalate	Polycystic ovary syndrome	4.0	0.6989700043360189	1.0	M1	M1	True
+Mono-n-butyl phthalate	Primary ovarian insufficiency	1.0	0.3010299956639812	3.0	M1	M1	True
+Mono-n-butyl phthalate	Prostate cancer	1.0	0.3010299956639812	-1.0	M1	M2	False
+Mono-n-butyl phthalate	Uterine Leiomyomata	1.0	0.3010299956639812	1.0	M1	M1	True
+Monocarboxyoctyl phthalate	Ankylosing spondylitis	1.0	0.3010299956639812	1.0	M1	M1	True
+Monocarboxyoctyl phthalate	Asthma	3.0	0.6020599913279624	0.3333333333333333	M1	M4	False
+Monocarboxyoctyl phthalate	Breast cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Monocarboxyoctyl phthalate	Fatty liver	1.0	0.3010299956639812	3.0	M1	M1	True
+Monocarboxyoctyl phthalate	Hyperuricemia	3.0	0.6020599913279624	-0.3333333333333333	M1	M1	True
+Monochloroacetic acid	Cleft lip	1.0	0.3010299956639812	1.0	M5	M5	True
+Monochloroacetic acid	Cleft palate	1.0	0.3010299956639812	-1.0	M5	M5	True
+Monoethyl phthalate	Fatty liver	2.0	0.4771212547196624	0.0	M1	M1	True
+Monoethyl phthalate	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+Monoisobutyl phthalate	Asthma	3.0	0.6020599913279624	1.0	M1	M4	False
+Monoisobutyl phthalate	Breast cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Monoisobutyl phthalate	Diabetes mellitus	2.0	0.4771212547196624	3.0	M1	M3	False
+Monoisobutyl phthalate	Endometriosis	5.0	0.7781512503836436	0.6	M1	M1	True
+Monoisobutyl phthalate	Fatty liver	3.0	0.6020599913279624	1.666666666666667	M1	M1	True
+Monoisobutyl phthalate	Hyperuricemia	3.0	0.6020599913279624	1.0	M1	M1	True
+Monoisobutyl phthalate	Polycystic ovary syndrome	4.0	0.6989700043360189	1.0	M1	M1	True
+Monoisobutyl phthalate	Prostate cancer	3.0	0.6020599913279624	1.333333333333333	M1	M2	False
+Monomethyl phthalate	Diabetes mellitus	1.0	0.3010299956639812	3.0	M3	M3	True
+Mycophenolic acid	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+N,N-Diethyl-m-toluamide	Obesity	2.0	0.4771212547196624	3.0	M1	M1	True
+N-Acetyl-S-(2-carbamoylethyl)-L-cysteine	Asthma	1.0	0.3010299956639812	1.0	M4	M4	True
+N-Acetyl-S-(2-carboxyethyl)-L-cysteine Bis(dicyclohexylamine) Salt	Diabetes mellitus	1.0	0.3010299956639812	-3.0	M3	M3	True
+N-Acetyl-S-(2-cyanoethyl)-L-cysteine	Asthma	1.0	0.3010299956639812	1.0	M4	M4	True
+N-Acetyl-S-(3-hydroxypropyl)cysteine	Asthma	1.0	0.3010299956639812	3.0	M4	M4	True
+N-Acetyl-S-(3-hydroxypropyl-1-methyl)-L-cysteine	Asthma	1.0	0.3010299956639812	3.0	M4	M4	True
+N-Nitrosodimethylamine	Gastric carcinoma	4.0	0.6989700043360189	-1.0	M4	M4	True
+N-acetyl-S-(N-methylcarbamoyl)cysteine	Asthma	1.0	0.3010299956639812	3.0	M4	M4	True
+N-acetyl-S-(n-propyl)-L-cysteine	Asthma	1.0	0.3010299956639812	-1.0	M3	M4	False
+N-acetyl-S-(n-propyl)-L-cysteine	Diabetes mellitus	1.0	0.3010299956639812	-3.0	M3	M3	True
+N-decane	Breast cancer	1.0	0.3010299956639812	1.0	M2	M1	False
+N-decane	Breast carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+N-methyl carbamate	Anencephaly	1.0	0.3010299956639812	1.0	M5	M5	True
+N-methyl carbamate	Spina Bifida	1.0	0.3010299956639812	-1.0	M5	M5	True
+NO	Asthma	2.0	0.4771212547196624	2.0	M4	M4	True
+NO	Congenital heart disease	1.0	0.3010299956639812	3.0	M4	M4	True
+NO	Gestational diabetes mellitus	2.0	0.4771212547196624	3.0	M4	M4	True
+NO	Intracerebral hemorrhage	1.0	0.3010299956639812	3.0	M4	M4	True
+NO	Polycystic ovary syndrome	1.0	0.3010299956639812	3.0	M4	M1	False
+NO	Pulmonary tuberculosis	1.0	0.3010299956639812	3.0	M4	M4	True
+NO	Rheumatoid arthritis	1.0	0.3010299956639812	-1.0	M4	M2	False
+NO	Uterine fibroid	2.0	0.4771212547196624	1.0	M4	M4	True
+NO2	ADHD	2.0	0.4771212547196624	3.0	M4	M3	False
+NO2	Allergic rhinitis	2.0	0.4771212547196624	1.5	M4	M4	True
+NO2	Ankylosing spondylitis	2.0	0.4771212547196624	-3.0	M4	M1	False
+NO2	Anxiety problem	1.0	0.3010299956639812	-1.0	M4	M4	True
+NO2	Appendicitis	4.0	0.6989700043360189	2.5	M4	M4	True
+NO2	Arthritis	7.0	0.9030899869919436	-0.5714285714285714	M4	M4	True
+NO2	Asthma	157.0	2.198657086954422	1.700636942675159	M4	M4	True
+NO2	Autism	35.0	1.5563025007672873	1.028571428571428	M4	M4	True
+NO2	Bipolar disorder	1.0	0.3010299956639812	-3.0	M4	M4	True
+NO2	Brain infarction	9.0	1.0	3.0	M4	M4	True
+NO2	Breast cancer	5.0	0.7781512503836436	2.2	M4	M1	False
+NO2	Bronchial disease	2.0	0.4771212547196624	2.0	M4	M4	True
+NO2	Cardiac arrhythmia	2.0	0.4771212547196624	0.0	M4	M4	True
+NO2	Cardiovascular conditions	1.0	0.3010299956639812	3.0	M4	M4	True
+NO2	Cervical carcinoma	1.0	0.3010299956639812	3.0	M4	M4	True
+NO2	Chronic kidney disease	9.0	1.0	2.333333333333333	M4	M4	True
+NO2	Congenital heart disease	2.0	0.4771212547196624	1.0	M4	M4	True
+NO2	Depressive disorder	8.0	0.9542425094393248	2.0	M4	M4	True
+NO2	Dermatitis	1.0	0.3010299956639812	0.0	M4	M4	True
+NO2	Diabetes mellitus	46.0	1.6720978579357175	1.0	M4	M3	False
+NO2	Epilepsy	5.0	0.7781512503836436	2.2	M4	M4	True
+NO2	Fatty liver	1.0	0.3010299956639812	3.0	M4	M1	False
+NO2	Gestational diabetes mellitus	1.0	0.3010299956639812	3.0	M4	M4	True
+NO2	Heart failure	1.0	0.3010299956639812	3.0	M4	M4	True
+NO2	Hemorrhagic stroke	2.0	0.4771212547196624	3.0	M4	M4	True
+NO2	Hypertension	17.0	1.255272505103306	1.470588235294118	M4	M3	False
+NO2	Hyperuricemia	6.0	0.8450980400142568	2.666666666666667	M4	M1	False
+NO2	Hypothyroidism	4.0	0.6989700043360189	2.0	M4	M4	True
+NO2	Insomnia	1.0	0.3010299956639812	0.0	M4	M4	True
+NO2	Intracerebral hemorrhage	2.0	0.4771212547196624	2.0	M4	M4	True
+NO2	Ischemic stroke	3.0	0.6020599913279624	1.666666666666667	M4	M4	True
+NO2	Kidney cancer	1.0	0.3010299956639812	1.0	M4	M3	False
+NO2	Leukemia	3.0	0.6020599913279624	0.3333333333333333	M4	M3	False
+NO2	Lung cancer	3.0	0.6020599913279624	3.0	M4	M2	False
+NO2	Lymphoid leukaemia	1.0	0.3010299956639812	0.0	M4	M3	False
+NO2	Myeloid leukemia	2.0	0.4771212547196624	2.0	M4	M3	False
+NO2	Myocardial Infarction	1.0	0.3010299956639812	3.0	M4	M4	True
+NO2	Myositis	1.0	0.3010299956639812	3.0	M4	M4	True
+NO2	Nasal cavity polyp	2.0	0.4771212547196624	-1.0	M4	M4	True
+NO2	Obesity	10.0	1.0413926851582251	2.4	M4	M1	False
+NO2	Osteoporosis	7.0	0.9030899869919436	2.142857142857143	M4	M3	False
+NO2	Otitis media	41.0	1.6232492903979006	0.8048780487804879	M4	M4	True
+NO2	Peptic ulcer diseases	1.0	0.3010299956639812	3.0	M4	M4	True
+NO2	Pneumonitis	10.0	1.0413926851582251	1.8	M4	M4	True
+NO2	Polycystic ovary syndrome	1.0	0.3010299956639812	3.0	M4	M1	False
+NO2	Preeclampsia	2.0	0.4771212547196624	3.0	M4	M3	False
+NO2	Prostate cancer	1.0	0.3010299956639812	1.0	M4	M2	False
+NO2	Psoriasis	1.0	0.3010299956639812	3.0	M4	M4	True
+NO2	Pulmonary fibrosis	1.0	0.3010299956639812	3.0	M4	M4	True
+NO2	Pulmonary tuberculosis	8.0	0.9542425094393248	1.0	M4	M4	True
+NO2	Retinopathy	2.0	0.4771212547196624	-0.5	M4	M3	False
+NO2	Rheumatoid arthritis	2.0	0.4771212547196624	-1.5	M4	M2	False
+NO2	Rhinitis	5.0	0.7781512503836436	1.4	M4	M4	True
+NO2	Schizophrenia	1.0	0.3010299956639812	3.0	M4	M4	True
+NO2	Stroke	95.0	1.9822712330395684	0.8631578947368421	M4	M4	True
+NO2	Systemic lupus erythematosus	1.0	0.3010299956639812	-1.0	M4	M4	True
+NO2	Type 2 Diabetes	2.0	0.4771212547196624	1.5	M4	M3	False
+NO2	Urinary bladder cancer	2.0	0.4771212547196624	-0.5	M4	M2	False
+NO2	Uterine cancer	2.0	0.4771212547196624	3.0	M4	M1	False
+NO2	Uterine fibroid	2.0	0.4771212547196624	1.0	M4	M4	True
+Naphthalene	Polycystic ovary syndrome	4.0	0.6989700043360189	3.0	M1	M1	True
+Naproxen	Cleft lip	1.0	0.3010299956639812	3.0	M5	M5	True
+Naproxen	Cleft palate	1.0	0.3010299956639812	1.0	M5	M5	True
+Nickel	Asthma	1.0	0.3010299956639812	3.0	M3	M4	False
+Nickel	Dermatitis	2.0	0.4771212547196624	1.0	M3	M4	False
+Nickel	Diabetes mellitus	13.0	1.146128035678238	1.307692307692308	M3	M3	True
+Nickel	Kidney cancer	1.0	0.3010299956639812	3.0	M3	M3	True
+Nickel	Leukemia	1.0	0.3010299956639812	1.0	M3	M3	True
+Nickel	Lung cancer	9.0	1.0	0.1111111111111111	M3	M2	False
+Nickel	Obesity	4.0	0.6989700043360189	-1.5	M3	M1	False
+Nickel	Pancreatitis	5.0	0.7781512503836436	1.4	M3	M3	True
+Nickel	Parkinson	4.0	0.6989700043360189	0.25	M3	M3	True
+Nickel	Preeclampsia	5.0	0.7781512503836436	-0.6	M3	M3	True
+Nickel	Pulmonary embolism	3.0	0.6020599913279624	-0.3333333333333333	M3	M3	True
+Nicosulfuron	Prostate cancer	2.0	0.4771212547196624	-1.0	M2	M2	True
+Nicotine	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Nitrate	Breast carcinoma	9.0	1.0	0.7777777777777778	M2	M2	True
+Nitrate	Cleft palate	2.0	0.4771212547196624	3.0	M2	M5	False
+Nitrate	Prostate cancer	1.0	0.3010299956639812	3.0	M2	M2	True
+Nitrate	Rectum cancer	3.0	0.6020599913279624	0.0	M2	M2	True
+Nitrate	Urinary bladder cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Nitrogen oxide	Asthma	1.0	0.3010299956639812	1.0	M4	M4	True
+Nitroglycerin	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Nonylphenol	Polycystic ovary syndrome	4.0	0.6989700043360189	1.0	M1	M1	True
+Nonylphenol	Uterine cancer	1.0	0.3010299956639812	3.0	M1	M1	True
+O,O-Diethyl dithiophosphate	Depressive disorder	3.0	0.6020599913279624	1.0	M4	M4	True
+O,O-diethyl phosphorothioate	Depressive disorder	9.0	1.0	0.7777777777777778	M4	M4	True
+O,O-diethyl phosphorothioate	End-stage renal disease	1.0	0.3010299956639812	-1.0	M4	M2	False
+O,O-dimethyl phosphorodithioate	Depressive disorder	6.0	0.8450980400142568	1.0	M4	M4	True
+O,O-dimethyl phosphorodithioate	End-stage renal disease	1.0	0.3010299956639812	-1.0	M4	M2	False
+O,p'-DDT	Breast cancer	8.0	0.9542425094393248	-0.125	M1	M1	True
+O,p'-DDT	Hypertension	1.0	0.3010299956639812	1.0	M1	M3	False
+O,p'-DDT	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+O,p'-DDT	Prostate cancer	3.0	0.6020599913279624	0.3333333333333333	M1	M2	False
+O3	Allergic rhinitis	1.0	0.3010299956639812	3.0	M4	M4	True
+O3	Alzheimer	2.0	0.4771212547196624	2.0	M4	M4	True
+O3	Ankylosing spondylitis	2.0	0.4771212547196624	0.0	M4	M1	False
+O3	Appendicitis	3.0	0.6020599913279624	3.0	M4	M4	True
+O3	Arthritis	6.0	0.8450980400142568	1.333333333333333	M4	M4	True
+O3	Asthma	79.0	1.9030899869919435	1.367088607594937	M4	M4	True
+O3	Autism	29.0	1.4771212547196624	0.2413793103448276	M4	M4	True
+O3	Breast cancer	2.0	0.4771212547196624	-1.0	M4	M1	False
+O3	Cardiac arrhythmia	4.0	0.6989700043360189	2.25	M4	M4	True
+O3	Cardiovascular conditions	1.0	0.3010299956639812	3.0	M4	M4	True
+O3	Cardiovascular disease	1.0	0.3010299956639812	1.0	M4	M4	True
+O3	Chronic kidney disease	7.0	0.9030899869919436	0.4285714285714285	M4	M4	True
+O3	Cleft lip	3.0	0.6020599913279624	2.333333333333333	M4	M5	False
+O3	Congenital heart disease	2.0	0.4771212547196624	-1.0	M4	M4	True
+O3	Depressive disorder	32.0	1.5185139398778875	0.3125	M4	M4	True
+O3	Dermatitis	1.0	0.3010299956639812	0.0	M4	M4	True
+O3	Diabetes mellitus	18.0	1.2787536009528289	0.5	M4	M3	False
+O3	Epilepsy	1.0	0.3010299956639812	-3.0	M4	M4	True
+O3	Gestational diabetes mellitus	5.0	0.7781512503836436	0.2	M4	M4	True
+O3	Hemorrhagic stroke	2.0	0.4771212547196624	3.0	M4	M4	True
+O3	Hypertension	2.0	0.4771212547196624	2.0	M4	M3	False
+O3	Hypothyroidism	4.0	0.6989700043360189	3.0	M4	M4	True
+O3	Intracerebral hemorrhage	1.0	0.3010299956639812	1.0	M4	M4	True
+O3	Ischemic stroke	1.0	0.3010299956639812	-1.0	M4	M4	True
+O3	Kidney cancer	1.0	0.3010299956639812	-1.0	M4	M3	False
+O3	Leukemia	1.0	0.3010299956639812	-1.0	M4	M3	False
+O3	Lung cancer	1.0	0.3010299956639812	1.0	M4	M2	False
+O3	Myocardial Infarction	1.0	0.3010299956639812	3.0	M4	M4	True
+O3	Myositis	1.0	0.3010299956639812	-3.0	M4	M4	True
+O3	Nasal cavity polyp	2.0	0.4771212547196624	1.0	M4	M4	True
+O3	Obesity	7.0	0.9030899869919436	2.142857142857143	M4	M1	False
+O3	Osteoporosis	2.0	0.4771212547196624	-0.5	M4	M3	False
+O3	Pneumonitis	11.0	1.0791812460476249	0.8181818181818182	M4	M4	True
+O3	Preeclampsia	1.0	0.3010299956639812	3.0	M4	M3	False
+O3	Psoriasis	1.0	0.3010299956639812	3.0	M4	M4	True
+O3	Pulmonary embolism	3.0	0.6020599913279624	-1.0	M4	M3	False
+O3	Pulmonary fibrosis	1.0	0.3010299956639812	3.0	M4	M4	True
+O3	Pulmonary tuberculosis	2.0	0.4771212547196624	1.5	M4	M4	True
+O3	Retinopathy	2.0	0.4771212547196624	1.0	M4	M3	False
+O3	Rheumatoid arthritis	2.0	0.4771212547196624	3.0	M4	M2	False
+O3	Rhinitis	5.0	0.7781512503836436	1.0	M4	M4	True
+O3	Stroke	79.0	1.9030899869919435	1.936708860759494	M4	M4	True
+O3	Systemic lupus erythematosus	1.0	0.3010299956639812	-1.0	M4	M4	True
+O3	Uterine cancer	1.0	0.3010299956639812	-1.0	M4	M1	False
+O3	Uterine fibroid	4.0	0.6989700043360189	3.0	M4	M4	True
+Ochratoxin A	Hepatocellular carcinoma	2.0	0.4771212547196624	3.0	M6	M6	True
+Octachlorodibenzo-p-dioxin	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+Octachlorodibenzo-p-dioxin	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+Octachlorodibenzofuran	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+Octachlorodibenzofuran	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+Octocrylene	Polycystic ovary syndrome	2.0	0.4771212547196624	1.0	M1	M1	True
+Octylphenol	Polycystic ovary syndrome	1.0	0.3010299956639812	0.0	M1	M1	True
+Olanzapine	Hyperlipidemia	1.0	0.3010299956639812	3.0	M3	M3	True
+Omalizumab	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Ondansetron	Cleft palate	1.0	0.3010299956639812	1.0	M5	M5	True
+Oxybate sodium	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Oxychlordane	Breast cancer	5.0	0.7781512503836436	-0.8	M1	M1	True
+Oxychlordane	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+Oxychlordane	Obesity	1.0	0.3010299956639812	0.0	M1	M1	True
+Oxychlordane	Polycystic ovary syndrome	8.0	0.9542425094393248	0.125	M1	M1	True
+Oxychlordane	Prostate cancer	3.0	0.6020599913279624	1.0	M1	M2	False
+Oxytetracycline	Asthma	1.0	0.3010299956639812	3.0	M4	M4	True
+P-Nitrophenol	Endometriosis	18.0	1.2787536009528289	0.3333333333333333	M1	M1	True
+PBDE-153	Chronic kidney disease	1.0	0.3010299956639812	1.0	M1	M4	False
+PBDE-153	Obesity	1.0	0.3010299956639812	0.0	M1	M1	True
+PBDE-153	Polycystic ovary syndrome	16.0	1.230448921378274	-0.25	M1	M1	True
+PBDE-154	Chronic kidney disease	1.0	0.3010299956639812	3.0	M4	M4	True
+PBDE-17	Chronic kidney disease	1.0	0.3010299956639812	1.0	M4	M4	True
+PBDE-183	Chronic kidney disease	1.0	0.3010299956639812	1.0	M1	M4	False
+PBDE-183	Endometriosis	2.0	0.4771212547196624	2.0	M1	M1	True
+PBDE-209	Chronic kidney disease	1.0	0.3010299956639812	-1.0	M4	M4	True
+PBDE-28	Chronic kidney disease	1.0	0.3010299956639812	3.0	M1	M4	False
+PBDE-28	Polycystic ovary syndrome	8.0	0.9542425094393248	-0.125	M1	M1	True
+PBDE-66	Chronic kidney disease	1.0	0.3010299956639812	1.0	M4	M4	True
+PBDE-85	Chronic kidney disease	1.0	0.3010299956639812	3.0	M4	M4	True
+PBDE-99	Autism	1.0	0.3010299956639812	-3.0	M1	M4	False
+PBDE-99	Chronic kidney disease	1.0	0.3010299956639812	3.0	M1	M4	False
+PBDE-99	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+PBDE-99	Polycystic ovary syndrome	8.0	0.9542425094393248	0.0	M1	M1	True
+PCB-101	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-101	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+PCB-101	Polycystic ovary syndrome	1.0	0.3010299956639812	1.0	M1	M1	True
+PCB-101	Prostate cancer	2.0	0.4771212547196624	-1.0	M1	M2	False
+PCB-114	Endometriosis	1.0	0.3010299956639812	3.0	M1	M1	True
+PCB-123	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+PCB-123	Primary ovarian insufficiency	2.0	0.4771212547196624	1.0	M1	M1	True
+PCB-126	Endometriosis	1.0	0.3010299956639812	3.0	M1	M1	True
+PCB-126	Primary ovarian insufficiency	2.0	0.4771212547196624	3.0	M1	M1	True
+PCB-128	Autism	1.0	0.3010299956639812	-1.0	M4	M4	True
+PCB-128	Breast cancer	1.0	0.3010299956639812	0.0	M4	M1	False
+PCB-138	Breast cancer	2.0	0.4771212547196624	1.0	M1	M1	True
+PCB-138	Endometriosis	2.0	0.4771212547196624	1.5	M1	M1	True
+PCB-138	Hepatocellular carcinoma	4.0	0.6989700043360189	1.0	M1	M6	False
+PCB-138	Leukemia	1.0	0.3010299956639812	3.0	M1	M3	False
+PCB-138	Polycystic ovary syndrome	5.0	0.7781512503836436	2.6	M1	M1	True
+PCB-138	Prostate cancer	1.0	0.3010299956639812	-1.0	M1	M2	False
+PCB-149	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-151	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-151	Endometriosis	3.0	0.6020599913279624	1.333333333333333	M1	M1	True
+PCB-153	Autism	1.0	0.3010299956639812	-1.0	M1	M4	False
+PCB-153	Breast cancer	2.0	0.4771212547196624	1.0	M1	M1	True
+PCB-153	Endometriosis	2.0	0.4771212547196624	2.0	M1	M1	True
+PCB-153	Hepatocellular carcinoma	4.0	0.6989700043360189	1.0	M1	M6	False
+PCB-153	Hypertension	1.0	0.3010299956639812	1.0	M1	M3	False
+PCB-153	Leukemia	1.0	0.3010299956639812	3.0	M1	M3	False
+PCB-153	Obesity	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-153	Polycystic ovary syndrome	9.0	1.0	0.5555555555555556	M1	M1	True
+PCB-153	Prostate cancer	4.0	0.6989700043360189	-1.5	M1	M2	False
+PCB-153	Type 2 Diabetes	1.0	0.3010299956639812	1.0	M1	M3	False
+PCB-156	Asthma	1.0	0.3010299956639812	0.0	M1	M4	False
+PCB-156	Breast cancer	2.0	0.4771212547196624	0.5	M1	M1	True
+PCB-156	Endometriosis	5.0	0.7781512503836436	-0.4	M1	M1	True
+PCB-156	Hepatocellular carcinoma	5.0	0.7781512503836436	0.0	M1	M6	False
+PCB-156	Polycystic ovary syndrome	13.0	1.146128035678238	1.0	M1	M1	True
+PCB-156	Prostate cancer	1.0	0.3010299956639812	-1.0	M1	M2	False
+PCB-157	Asthma	1.0	0.3010299956639812	1.0	M1	M4	False
+PCB-157	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+PCB-157	Polycystic ovary syndrome	4.0	0.6989700043360189	1.0	M1	M1	True
+PCB-158	Asthma	1.0	0.3010299956639812	1.0	M1	M4	False
+PCB-158	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-158	Polycystic ovary syndrome	4.0	0.6989700043360189	1.0	M1	M1	True
+PCB-167	Breast cancer	1.0	0.3010299956639812	-3.0	M1	M1	True
+PCB-167	Endometriosis	2.0	0.4771212547196624	1.0	M1	M1	True
+PCB-167	Polycystic ovary syndrome	5.0	0.7781512503836436	1.8	M1	M1	True
+PCB-169	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+PCB-170	Breast cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+PCB-170	Endometriosis	2.0	0.4771212547196624	1.5	M1	M1	True
+PCB-170	Hepatocellular carcinoma	4.0	0.6989700043360189	0.0	M1	M6	False
+PCB-170	Leukemia	1.0	0.3010299956639812	1.0	M1	M3	False
+PCB-170	Obesity	1.0	0.3010299956639812	-3.0	M1	M1	True
+PCB-170	Polycystic ovary syndrome	15.0	1.2041199826559248	1.0	M1	M1	True
+PCB-170	Prostate cancer	1.0	0.3010299956639812	-1.0	M1	M2	False
+PCB-18	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-18	Endometriosis	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-180	Breast cancer	2.0	0.4771212547196624	0.0	M1	M1	True
+PCB-180	Diabetes mellitus	1.0	0.3010299956639812	1.0	M1	M3	False
+PCB-180	Endometriosis	2.0	0.4771212547196624	1.0	M1	M1	True
+PCB-180	Hepatocellular carcinoma	4.0	0.6989700043360189	1.0	M1	M6	False
+PCB-180	Hypertension	1.0	0.3010299956639812	1.0	M1	M3	False
+PCB-180	Leukemia	1.0	0.3010299956639812	1.0	M1	M3	False
+PCB-180	Obesity	1.0	0.3010299956639812	-3.0	M1	M1	True
+PCB-180	Polycystic ovary syndrome	11.0	1.0791812460476249	1.363636363636364	M1	M1	True
+PCB-180	Prostate cancer	3.0	0.6020599913279624	-1.0	M1	M2	False
+PCB-183	Breast cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+PCB-183	Polycystic ovary syndrome	1.0	0.3010299956639812	3.0	M1	M1	True
+PCB-183	Prostate cancer	1.0	0.3010299956639812	-1.0	M1	M2	False
+PCB-187	Autism	1.0	0.3010299956639812	-3.0	M1	M4	False
+PCB-187	Breast cancer	2.0	0.4771212547196624	0.0	M1	M1	True
+PCB-187	Endometriosis	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-187	Polycystic ovary syndrome	12.0	1.1139433523068367	1.166666666666667	M1	M1	True
+PCB-187	Prostate cancer	1.0	0.3010299956639812	-1.0	M1	M2	False
+PCB-189	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-189	Endometriosis	1.0	0.3010299956639812	3.0	M1	M1	True
+PCB-189	Prostate cancer	2.0	0.4771212547196624	-1.0	M1	M2	False
+PCB-191	Polycystic ovary syndrome	4.0	0.6989700043360189	3.0	M1	M1	True
+PCB-194	Breast cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+PCB-194	Endometriosis	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-194	Hepatocellular carcinoma	4.0	0.6989700043360189	2.0	M1	M6	False
+PCB-194	Polycystic ovary syndrome	12.0	1.1139433523068367	0.6666666666666666	M1	M1	True
+PCB-195	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-195	Polycystic ovary syndrome	4.0	0.6989700043360189	3.0	M1	M1	True
+PCB-196	Endometriosis	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-201	Breast cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+PCB-201	Endometriosis	4.0	0.6989700043360189	0.75	M1	M1	True
+PCB-203	Breast cancer	1.0	0.3010299956639812	3.0	M1	M1	True
+PCB-206	Endometriosis	3.0	0.6020599913279624	-2.333333333333333	M1	M1	True
+PCB-209	Endometriosis	1.0	0.3010299956639812	-1.0	M1	M1	True
+PCB-28	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-28	Endometriosis	5.0	0.7781512503836436	0.6	M1	M1	True
+PCB-28	Obesity	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-28	Polycystic ovary syndrome	1.0	0.3010299956639812	-1.0	M1	M1	True
+PCB-44	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-44	Endometriosis	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-44	Prostate cancer	2.0	0.4771212547196624	-3.0	M1	M2	False
+PCB-48	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-49	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+PCB-52	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-52	Endometriosis	2.0	0.4771212547196624	0.0	M1	M1	True
+PCB-52	Polycystic ovary syndrome	1.0	0.3010299956639812	1.0	M1	M1	True
+PCB-66	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-66	Endometriosis	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-74	Breast cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+PCB-74	Endometriosis	4.0	0.6989700043360189	-0.5	M1	M1	True
+PCB-74	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+PCB-77	Autism	1.0	0.3010299956639812	-1.0	M1	M4	False
+PCB-77	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-77	Endometriosis	1.0	0.3010299956639812	-1.0	M1	M1	True
+PCB-77	Primary ovarian insufficiency	2.0	0.4771212547196624	3.0	M1	M1	True
+PCB-78	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-81	Endometriosis	1.0	0.3010299956639812	-1.0	M1	M1	True
+PCB-81	Primary ovarian insufficiency	2.0	0.4771212547196624	3.0	M1	M1	True
+PCB-97	Breast cancer	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-99	Breast cancer	2.0	0.4771212547196624	1.0	M1	M1	True
+PCB-99	Endometriosis	1.0	0.3010299956639812	0.0	M1	M1	True
+PCB-99	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+PCB-99	Polycystic ovary syndrome	8.0	0.9542425094393248	-1.0	M1	M1	True
+PCB-99	Prostate cancer	1.0	0.3010299956639812	-1.0	M1	M2	False
+PFBA	Polycystic ovary syndrome	5.0	0.7781512503836436	-1.4	M1	M1	True
+PFBS	Polycystic ovary syndrome	9.0	1.0	-0.3333333333333333	M1	M1	True
+PFDA	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+PFDA	Hepatocellular carcinoma	2.0	0.4771212547196624	-1.0	M1	M6	False
+PFDA	Hyperuricemia	3.0	0.6020599913279624	-1.0	M1	M1	True
+PFDA	Polycystic ovary syndrome	15.0	1.2041199826559248	0.0666666666666666	M1	M1	True
+PFDoA	Polycystic ovary syndrome	9.0	1.0	2.333333333333333	M1	M1	True
+PFHpA	Hyperuricemia	3.0	0.6020599913279624	2.333333333333333	M1	M1	True
+PFHpA	Polycystic ovary syndrome	9.0	1.0	0.5555555555555556	M1	M1	True
+PFHpS	Polycystic ovary syndrome	5.0	0.7781512503836436	1.0	M1	M1	True
+PFHxA	Polycystic ovary syndrome	5.0	0.7781512503836436	2.2	M1	M1	True
+PFHxS	Asthma	1.0	0.3010299956639812	1.0	M1	M4	False
+PFHxS	Breast cancer	2.0	0.4771212547196624	-1.0	M1	M1	True
+PFHxS	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+PFHxS	Fatty liver	2.0	0.4771212547196624	-1.0	M1	M1	True
+PFHxS	Hepatocellular carcinoma	2.0	0.4771212547196624	1.0	M1	M6	False
+PFHxS	Hyperuricemia	3.0	0.6020599913279624	-1.0	M1	M1	True
+PFHxS	Obesity	1.0	0.3010299956639812	-3.0	M1	M1	True
+PFHxS	Polycystic ovary syndrome	19.0	1.3010299956639813	1.0	M1	M1	True
+PFNA	Asthma	1.0	0.3010299956639812	1.0	M1	M4	False
+PFNA	Breast cancer	2.0	0.4771212547196624	-1.0	M1	M1	True
+PFNA	Endometriosis	1.0	0.3010299956639812	3.0	M1	M1	True
+PFNA	Fatty liver	2.0	0.4771212547196624	-1.0	M1	M1	True
+PFNA	Hepatocellular carcinoma	2.0	0.4771212547196624	1.0	M1	M6	False
+PFNA	Hyperuricemia	3.0	0.6020599913279624	0.3333333333333333	M1	M1	True
+PFNA	Obesity	1.0	0.3010299956639812	-3.0	M1	M1	True
+PFNA	Polycystic ovary syndrome	17.0	1.255272505103306	0.8235294117647058	M1	M1	True
+PFPeA	Polycystic ovary syndrome	5.0	0.7781512503836436	1.0	M1	M1	True
+PFPeS	Polycystic ovary syndrome	5.0	0.7781512503836436	1.8	M1	M1	True
+PFUdA	Hepatocellular carcinoma	2.0	0.4771212547196624	1.0	M6	M6	True
+PFUdA	Polycystic ovary syndrome	4.0	0.6989700043360189	-1.5	M6	M1	False
+PFUnDA	Breast cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+PFUnDA	Polycystic ovary syndrome	11.0	1.0791812460476249	-0.4545454545454545	M1	M1	True
+PM1.0	Hyperuricemia	1.0	0.3010299956639812	3.0	M1	M1	True
+PM1.0	Obesity	1.0	0.3010299956639812	3.0	M1	M1	True
+PM1.0	Osteoporosis	1.0	0.3010299956639812	3.0	M1	M3	False
+PM1.0-2.5	Hyperuricemia	1.0	0.3010299956639812	3.0	M1	M1	True
+PM10	ADHD	1.0	0.3010299956639812	0.0	M4	M3	False
+PM10	Ankylosing spondylitis	1.0	0.3010299956639812	1.0	M4	M1	False
+PM10	Arthritis	3.0	0.6020599913279624	-1.0	M4	M4	True
+PM10	Asthma	1.0	0.3010299956639812	3.0	M4	M4	True
+PM10	Autism	12.0	1.1139433523068367	-0.3333333333333333	M4	M4	True
+PM10	Breast cancer	3.0	0.6020599913279624	1.0	M4	M1	False
+PM10	Chronic kidney disease	1.0	0.3010299956639812	3.0	M4	M4	True
+PM10	Dermatitis	1.0	0.3010299956639812	-1.0	M4	M4	True
+PM10	Fatty liver	1.0	0.3010299956639812	3.0	M4	M1	False
+PM10	Gastric carcinoma	2.0	0.4771212547196624	0.0	M4	M4	True
+PM10	Gout	1.0	0.3010299956639812	1.0	M4	M1	False
+PM10	Heart failure	1.0	0.3010299956639812	3.0	M4	M4	True
+PM10	Hyperuricemia	1.0	0.3010299956639812	3.0	M4	M1	False
+PM10	Myositis	1.0	0.3010299956639812	1.0	M4	M4	True
+PM10	Nasal cavity polyp	1.0	0.3010299956639812	1.0	M4	M4	True
+PM10	Obesity	1.0	0.3010299956639812	3.0	M4	M1	False
+PM10	Osteoporosis	1.0	0.3010299956639812	3.0	M4	M3	False
+PM10	Otitis media	7.0	0.9030899869919436	1.714285714285714	M4	M4	True
+PM10	Pneumonitis	11.0	1.0791812460476249	2.272727272727273	M4	M4	True
+PM10	Pulmonary embolism	3.0	0.6020599913279624	2.333333333333333	M4	M3	False
+PM10	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M4	M2	False
+PM10	Systemic lupus erythematosus	1.0	0.3010299956639812	-1.0	M4	M4	True
+PM2.5	ADHD	1.0	0.3010299956639812	3.0	M4	M3	False
+PM2.5	Alzheimer	1.0	0.3010299956639812	3.0	M4	M4	True
+PM2.5	Ankylosing spondylitis	1.0	0.3010299956639812	-1.0	M4	M1	False
+PM2.5	Anxiety problem	1.0	0.3010299956639812	3.0	M4	M4	True
+PM2.5	Asthma	4.0	0.6989700043360189	2.0	M4	M4	True
+PM2.5	Autism	12.0	1.1139433523068367	0.5833333333333334	M4	M4	True
+PM2.5	Breast cancer	6.0	0.8450980400142568	1.666666666666667	M4	M1	False
+PM2.5	Cardiac arrhythmia	10.0	1.0413926851582251	0.9	M4	M4	True
+PM2.5	Chronic kidney disease	1.0	0.3010299956639812	3.0	M4	M4	True
+PM2.5	Depressive disorder	6.0	0.8450980400142568	1.666666666666667	M4	M4	True
+PM2.5	Dermatitis	1.0	0.3010299956639812	3.0	M4	M4	True
+PM2.5	Fatty liver	1.0	0.3010299956639812	3.0	M4	M1	False
+PM2.5	Gastric carcinoma	2.0	0.4771212547196624	3.0	M4	M4	True
+PM2.5	Gout	1.0	0.3010299956639812	3.0	M4	M1	False
+PM2.5	Heart failure	8.0	0.9542425094393248	3.0	M4	M4	True
+PM2.5	Hyperuricemia	2.0	0.4771212547196624	3.0	M4	M1	False
+PM2.5	Kidney cancer	1.0	0.3010299956639812	3.0	M4	M3	False
+PM2.5	Lung cancer	3.0	0.6020599913279624	1.333333333333333	M4	M2	False
+PM2.5	Nasal cavity polyp	1.0	0.3010299956639812	3.0	M4	M4	True
+PM2.5	Obesity	1.0	0.3010299956639812	3.0	M4	M1	False
+PM2.5	Osteoporosis	2.0	0.4771212547196624	2.0	M4	M3	False
+PM2.5	Otitis media	11.0	1.0791812460476249	1.909090909090909	M4	M4	True
+PM2.5	Peptic ulcer diseases	2.0	0.4771212547196624	2.0	M4	M4	True
+PM2.5	Pneumonitis	18.0	1.2787536009528289	1.5	M4	M4	True
+PM2.5	Prostate cancer	2.0	0.4771212547196624	3.0	M4	M2	False
+PM2.5	Pulmonary embolism	2.0	0.4771212547196624	3.0	M4	M3	False
+PM2.5	Rheumatoid arthritis	1.0	0.3010299956639812	3.0	M4	M2	False
+PM2.5	Systemic lupus erythematosus	1.0	0.3010299956639812	3.0	M4	M4	True
+PM2.5	Urinary bladder cancer	2.0	0.4771212547196624	1.0	M4	M2	False
+PM2.5	Uterine cancer	1.0	0.3010299956639812	1.0	M4	M1	False
+PM2.5–10	Heart failure	1.0	0.3010299956639812	3.0	M4	M4	True
+PM2.5–10	Otitis media	7.0	0.9030899869919436	1.857142857142857	M4	M4	True
+PM2.5–10	Peptic ulcer diseases	1.0	0.3010299956639812	3.0	M4	M4	True
+PM2.5–10	Pulmonary embolism	1.0	0.3010299956639812	1.0	M4	M3	False
+Paraldehyde	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Paraquat	End-stage renal disease	1.0	0.3010299956639812	3.0	M2	M2	True
+Paraquat	Hypothyroidism	1.0	0.3010299956639812	3.0	M2	M4	False
+Paraquat	Lung cancer	5.0	0.7781512503836436	1.0	M2	M2	True
+Paraquat	Nephritis	1.0	0.3010299956639812	3.0	M2	M2	True
+Paraquat	Renal cell carcinoma	1.0	0.3010299956639812	3.0	M2	M2	True
+Paraquat	Rheumatoid arthritis	1.0	0.3010299956639812	-1.0	M2	M2	True
+Parathion	Breast cancer	1.0	0.3010299956639812	1.0	M2	M1	False
+Parathion	Breast carcinoma	2.0	0.4771212547196624	0.0	M2	M2	True
+Parathion	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Parathion	Lung cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Parathion	Prostate cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Parathion	Rheumatoid arthritis	1.0	0.3010299956639812	-1.0	M2	M2	True
+Pendimethalin	End-stage renal disease	1.0	0.3010299956639812	3.0	M2	M2	True
+Pendimethalin	Lung cancer	21.0	1.3424226808222062	0.6666666666666666	M2	M2	True
+Pendimethalin	Prostate cancer	1.0	0.3010299956639812	0.0	M2	M2	True
+Pendimethalin	Rectum cancer	1.0	0.3010299956639812	3.0	M2	M2	True
+Pendimethalin	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Pendimethalin	Rheumatoid arthritis	1.0	0.3010299956639812	-1.0	M2	M2	True
+Pentachlorobenzene	Hyperlipidemia	2.0	0.4771212547196624	2.0	M3	M3	True
+Pentachlorophenol	Hyperlipidemia	2.0	0.4771212547196624	0.0	M3	M3	True
+Perfluorohexane sulfonate	Impaired glucose tolerance and gestational	1.0	0.3010299956639812	3.0	M8	M8	True
+Perfluorohexane sulfonate	Polycystic ovary syndrome	2.0	0.4771212547196624	1.0	M8	M1	False
+Perfluorononanoate	Polycystic ovary syndrome	2.0	0.4771212547196624	1.0	M1	M1	True
+Perfluorooctane sulfonate	ADHD	1.0	0.3010299956639812	-1.0	M1	M3	False
+Perfluorooctane sulfonate	Asthma	1.0	0.3010299956639812	1.0	M1	M4	False
+Perfluorooctane sulfonate	Breast cancer	3.0	0.6020599913279624	0.3333333333333333	M1	M1	True
+Perfluorooctane sulfonate	Endometriosis	1.0	0.3010299956639812	1.0	M1	M1	True
+Perfluorooctane sulfonate	Fatty liver	2.0	0.4771212547196624	-1.0	M1	M1	True
+Perfluorooctane sulfonate	Hepatocellular carcinoma	2.0	0.4771212547196624	3.0	M1	M6	False
+Perfluorooctane sulfonate	Hyperuricemia	3.0	0.6020599913279624	-1.0	M1	M1	True
+Perfluorooctane sulfonate	Insomnia	1.0	0.3010299956639812	-3.0	M1	M4	False
+Perfluorooctane sulfonate	Obesity	1.0	0.3010299956639812	-3.0	M1	M1	True
+Perfluorooctane sulfonate	Ovarian cancer	1.0	0.3010299956639812	3.0	M1	M1	True
+Perfluorooctane sulfonate	Polycystic ovary syndrome	14.0	1.1760912590556811	1.285714285714286	M1	M1	True
+Perfluorooctane sulfonate	Prostate cancer	1.0	0.3010299956639812	-1.0	M1	M2	False
+Perfluorooctanoate	ADHD	1.0	0.3010299956639812	1.0	M1	M3	False
+Perfluorooctanoate	Asthma	1.0	0.3010299956639812	1.0	M1	M4	False
+Perfluorooctanoate	Breast cancer	3.0	0.6020599913279624	-0.3333333333333333	M1	M1	True
+Perfluorooctanoate	Diabetes mellitus	24.0	1.3979400086720375	0.375	M1	M3	False
+Perfluorooctanoate	Endometriosis	1.0	0.3010299956639812	3.0	M1	M1	True
+Perfluorooctanoate	Fatty liver	2.0	0.4771212547196624	0.0	M1	M1	True
+Perfluorooctanoate	Hepatocellular carcinoma	2.0	0.4771212547196624	1.0	M1	M6	False
+Perfluorooctanoate	Hyperuricemia	3.0	0.6020599913279624	1.0	M1	M1	True
+Perfluorooctanoate	Lung cancer	2.0	0.4771212547196624	-1.0	M1	M2	False
+Perfluorooctanoate	Obesity	1.0	0.3010299956639812	-3.0	M1	M1	True
+Perfluorooctanoate	Polycystic ovary syndrome	19.0	1.3010299956639813	0.2631578947368421	M1	M1	True
+Perfluorooctanoate	Prostate cancer	1.0	0.3010299956639812	-1.0	M1	M2	False
+Perfluorooctanoate	Testicular cancer	2.0	0.4771212547196624	1.0	M1	M1	True
+Pergolide	Heart failure	6.0	0.8450980400142568	1.666666666666667	M4	M4	True
+Permethrin	End-stage renal disease	2.0	0.4771212547196624	1.0	M2	M2	True
+Permethrin	Prostate cancer	1.0	0.3010299956639812	3.0	M2	M2	True
+Permethrin	Renal cell carcinoma	2.0	0.4771212547196624	1.0	M2	M2	True
+Permethrin	Rheumatoid arthritis	2.0	0.4771212547196624	1.0	M2	M2	True
+Perylene	Autism	1.0	0.3010299956639812	-1.0	M4	M4	True
+Petroleum	Multiple myeloma	1.0	0.3010299956639812	3.0	M2	M2	True
+Petroleum	Renal cell carcinoma	1.0	0.3010299956639812	-1.0	M2	M2	True
+Petroleum	Rheumatoid arthritis	1.0	0.3010299956639812	-1.0	M2	M2	True
+Petroleum Oil	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Phenanthrene	Hyperlipidemia	2.0	0.4771212547196624	2.0	M1	M3	False
+Phenanthrene	Obesity	1.0	0.3010299956639812	1.0	M1	M1	True
+Phenanthrene	Polycystic ovary syndrome	4.0	0.6989700043360189	1.5	M1	M1	True
+Phenylglyoxylic acid	Asthma	1.0	0.3010299956639812	-3.0	M4	M4	True
+Phorate	Breast cancer	1.0	0.3010299956639812	-1.0	M2	M1	False
+Phorate	Breast carcinoma	2.0	0.4771212547196624	0.0	M2	M2	True
+Phorate	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Phorate	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Phorate	Prostate cancer	4.0	0.6989700043360189	1.0	M2	M2	True
+Phorate	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Phorate	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Phosphonicacid	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Phosphonoglycine	Anencephaly	1.0	0.3010299956639812	-1.0	M5	M5	True
+Phosphonoglycine	Spina Bifida	1.0	0.3010299956639812	-1.0	M5	M5	True
+Picloram	Prostate cancer	2.0	0.4771212547196624	-1.0	M2	M2	True
+Pravastatin	Hepatocellular carcinoma	1.0	0.3010299956639812	-1.0	M6	M6	True
+Pregabalin	Osteoporosis	1.0	0.3010299956639812	1.0	M3	M3	True
+Propamocarb	Center nervous system cancer	3.0	0.6020599913279624	0.3333333333333333	M7	M7	True
+Propamocarb	Glioma	2.0	0.4771212547196624	3.0	M7	M7	True
+Propanil	Lung cancer	4.0	0.6989700043360189	0.5	M2	M2	True
+Propene	Diabetes mellitus	6.0	0.8450980400142568	1.666666666666667	M3	M3	True
+Propoxur	Lung cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Propranolol	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Propyl paraben	Ankylosing spondylitis	1.0	0.3010299956639812	1.0	M1	M1	True
+Propyl paraben	Breast cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Propyl paraben	Obesity	1.0	0.3010299956639812	3.0	M1	M1	True
+Propyl paraben	Ovarian cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Propyl paraben	Uterine cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Pyrene	ADHD	1.0	0.3010299956639812	1.0	M3	M3	True
+Pyrene	Hyperlipidemia	2.0	0.4771212547196624	2.0	M3	M3	True
+Pyrene	Obesity	1.0	0.3010299956639812	1.0	M3	M1	False
+Pyrethroid	Anencephaly	1.0	0.3010299956639812	1.0	M5	M5	True
+Pyridazinone	Congenital heart disease	1.0	0.3010299956639812	3.0	M5	M4	False
+Pyridazinone	Spina Bifida	2.0	0.4771212547196624	0.0	M5	M5	True
+Radon	Brain neoplasm	9.0	1.0	0.5555555555555556	M7	M7	True
+Radon	Center nervous system cancer	1.0	0.3010299956639812	1.0	M7	M7	True
+Radon	Lung cancer	1.0	0.3010299956639812	1.0	M7	M2	False
+Ranibizumab	Osteoporosis	1.0	0.3010299956639812	1.0	M3	M3	True
+Repaglinide	Hepatocellular carcinoma	8.0	0.9542425094393248	2.0	M6	M6	True
+Rimsulfuron	Prostate cancer	2.0	0.4771212547196624	-1.0	M2	M2	True
+Riociguat	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Risperidone	Hyperlipidemia	1.0	0.3010299956639812	1.0	M3	M3	True
+Ritonavir	Osteoporosis	1.0	0.3010299956639812	1.0	M3	M3	True
+Rituximab	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Romiplostim	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Rosuvastatin	Hepatocellular carcinoma	1.0	0.3010299956639812	-3.0	M6	M6	True
+S-ethyl dipropylthiocarbamate	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+S-ethyl dipropylthiocarbamate	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+S-ethyl dipropylthiocarbamate	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+S-ethyl dipropylthiocarbamate	Rheumatoid arthritis	1.0	0.3010299956639812	-3.0	M2	M2	True
+SO2	Allergic rhinitis	2.0	0.4771212547196624	1.5	M4	M4	True
+SO2	Ankylosing spondylitis	2.0	0.4771212547196624	-1.0	M4	M1	False
+SO2	Anxiety problem	1.0	0.3010299956639812	-1.0	M4	M4	True
+SO2	Appendicitis	2.0	0.4771212547196624	3.0	M4	M4	True
+SO2	Arthritis	6.0	0.8450980400142568	-1.0	M4	M4	True
+SO2	Asthma	45.0	1.662757831681574	2.022222222222222	M4	M4	True
+SO2	Autism	12.0	1.1139433523068367	1.916666666666667	M4	M4	True
+SO2	Cardiac arrhythmia	1.0	0.3010299956639812	-1.0	M4	M4	True
+SO2	Cardiovascular disease	1.0	0.3010299956639812	3.0	M4	M4	True
+SO2	Chronic kidney disease	2.0	0.4771212547196624	0.0	M4	M4	True
+SO2	Cleft lip	3.0	0.6020599913279624	-1.0	M4	M5	False
+SO2	Congenital heart disease	5.0	0.7781512503836436	-0.6	M4	M4	True
+SO2	Coronary artery disease	1.0	0.3010299956639812	0.0	M4	M3	False
+SO2	Dermatitis	1.0	0.3010299956639812	0.0	M4	M4	True
+SO2	Diabetes mellitus	15.0	1.2041199826559248	1.733333333333333	M4	M3	False
+SO2	Epilepsy	1.0	0.3010299956639812	-3.0	M4	M4	True
+SO2	Heart failure	1.0	0.3010299956639812	3.0	M4	M4	True
+SO2	Hypertension	6.0	0.8450980400142568	1.666666666666667	M4	M3	False
+SO2	Hyperuricemia	6.0	0.8450980400142568	0.6666666666666666	M4	M1	False
+SO2	Hypothyroidism	4.0	0.6989700043360189	0.0	M4	M4	True
+SO2	Insomnia	1.0	0.3010299956639812	0.0	M4	M4	True
+SO2	Intracerebral hemorrhage	1.0	0.3010299956639812	3.0	M4	M4	True
+SO2	Ischemic stroke	1.0	0.3010299956639812	-1.0	M4	M4	True
+SO2	Nasal cavity polyp	2.0	0.4771212547196624	-1.0	M4	M4	True
+SO2	Obesity	4.0	0.6989700043360189	1.0	M4	M1	False
+SO2	Osteoporosis	2.0	0.4771212547196624	1.0	M4	M3	False
+SO2	Otitis media	28.0	1.462397997898956	0.9642857142857144	M4	M4	True
+SO2	Peptic ulcer diseases	1.0	0.3010299956639812	1.0	M4	M4	True
+SO2	Pneumonitis	11.0	1.0791812460476249	0.8181818181818182	M4	M4	True
+SO2	Polycystic ovary syndrome	1.0	0.3010299956639812	3.0	M4	M1	False
+SO2	Preeclampsia	1.0	0.3010299956639812	3.0	M4	M3	False
+SO2	Psoriasis	1.0	0.3010299956639812	3.0	M4	M4	True
+SO2	Pulmonary embolism	3.0	0.6020599913279624	-0.3333333333333333	M4	M3	False
+SO2	Pulmonary tuberculosis	8.0	0.9542425094393248	3.0	M4	M4	True
+SO2	Retinopathy	2.0	0.4771212547196624	1.0	M4	M3	False
+SO2	Rheumatoid arthritis	2.0	0.4771212547196624	-2.0	M4	M2	False
+SO2	Rhinitis	4.0	0.6989700043360189	1.25	M4	M4	True
+SO2	Schizophrenia	1.0	0.3010299956639812	3.0	M4	M4	True
+SO2	Stroke	71.0	1.8573324964312683	0.971830985915493	M4	M4	True
+SO2	Systemic lupus erythematosus	1.0	0.3010299956639812	1.0	M4	M4	True
+SO2	Type 2 Diabetes	1.0	0.3010299956639812	-1.0	M4	M3	False
+SO2	Uterine fibroid	4.0	0.6989700043360189	0.5	M4	M4	True
+Selenium	Chronic kidney disease	1.0	0.3010299956639812	-3.0	M3	M4	False
+Selenium	Hyperuricemia	3.0	0.6020599913279624	1.666666666666667	M3	M1	False
+Selenium	Leukemia	1.0	0.3010299956639812	-1.0	M3	M3	True
+Selenium	Osteoporosis	2.0	0.4771212547196624	-1.0	M3	M3	True
+Selenium	Preeclampsia	1.0	0.3010299956639812	-3.0	M3	M3	True
+Selenium	Prostate cancer	1.0	0.3010299956639812	-3.0	M3	M2	False
+Selenium	Retinopathy	2.0	0.4771212547196624	-1.0	M3	M3	True
+Sethoxydim	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+SiO2	Lung cancer	1.0	0.3010299956639812	3.0	M2	M2	True
+SiO2	Rheumatoid arthritis	25.0	1.414973347970818	2.6	M2	M2	True
+Sildenafil	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Silica	Asthma	1.0	0.3010299956639812	1.0	M2	M4	False
+Silica	Chronic Bronchitis	1.0	0.3010299956639812	0.0	M2	M2	True
+Silica	Lung cancer	80.0	1.9084850188786493	1.25	M2	M2	True
+Silica	Pulmonary fibrosis	3.0	0.6020599913279624	3.0	M2	M4	False
+Silica	Pulmonary tuberculosis	1.0	0.3010299956639812	3.0	M2	M4	False
+Silica	Rheumatoid arthritis	2.0	0.4771212547196624	3.0	M2	M2	True
+Silica	Urinary bladder cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Silicone	Anencephaly	1.0	0.3010299956639812	-1.0	M5	M5	True
+Silicone	Spina Bifida	1.0	0.3010299956639812	-3.0	M5	M5	True
+Simazine	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Simvastatin	Hepatocellular carcinoma	1.0	0.3010299956639812	-3.0	M6	M6	True
+Sirolimus	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Sirolimus	Ovarian cyst	4.0	0.6989700043360189	1.5	M3	M3	True
+Sodium	Fatty liver	1.0	0.3010299956639812	3.0	M1	M1	True
+Sodium bentazon	Prostate cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Stannum	Preeclampsia	1.0	0.3010299956639812	-1.0	M3	M3	True
+Strobin	Anencephaly	1.0	0.3010299956639812	0.0	M5	M5	True
+Strobin	Spina Bifida	1.0	0.3010299956639812	-1.0	M5	M5	True
+Strontium	Retinopathy	2.0	0.4771212547196624	2.0	M3	M3	True
+Styrene	Diabetes mellitus	6.0	0.8450980400142568	1.666666666666667	M2	M3	False
+Styrene	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Styrene	Leukemia	1.0	0.3010299956639812	1.0	M2	M3	False
+Styrene	Lung cancer	10.0	1.0413926851582251	-0.6	M2	M2	True
+Styrene	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Styrene	Urinary bladder cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Sulfasalazine	Ankylosing spondylitis	1.0	0.3010299956639812	3.0	M1	M1	True
+Sulfur	Asthma	1.0	0.3010299956639812	3.0	M4	M4	True
+Talc	Uterine cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Tebupirimfos	Prostate cancer	2.0	0.4771212547196624	0.0	M2	M2	True
+Tefluthrin	Prostate cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Terbufos	Breast cancer	1.0	0.3010299956639812	1.0	M2	M1	False
+Terbufos	Breast carcinoma	4.0	0.6989700043360189	1.0	M2	M2	True
+Terbufos	End-stage renal disease	1.0	0.3010299956639812	-1.0	M2	M2	True
+Terbufos	Leukemia	2.0	0.4771212547196624	2.0	M2	M3	False
+Terbufos	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Terbufos	Prostate cancer	5.0	0.7781512503836436	1.0	M2	M2	True
+Terbufos	Rectum cancer	2.0	0.4771212547196624	1.0	M2	M2	True
+Terbufos	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Terbufos	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Testosterone	Hepatocellular carcinoma	1.0	0.3010299956639812	3.0	M6	M6	True
+Testosterone	Prostate cancer	1.0	0.3010299956639812	1.0	M6	M2	False
+Tetrachlorodibenzodioxin	Breast cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Tetrafluoroethylene	Kidney cancer	1.0	0.3010299956639812	1.0	M3	M3	True
+Thallium	Primary ovarian insufficiency	2.0	0.4771212547196624	3.0	M1	M1	True
+Thiazolidinedione	Hepatocellular carcinoma	2.0	0.4771212547196624	-1.0	M6	M6	True
+Thiazolidinedione	Osteoporosis	1.0	0.3010299956639812	3.0	M6	M3	False
+Thifensulfuron-methyl	Prostate cancer	1.0	0.3010299956639812	-1.0	M2	M2	True
+Thiocarbamates	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Thiofanox	Center nervous system cancer	4.0	0.6989700043360189	0.25	M7	M7	True
+Thiofanox	Glioma	3.0	0.6020599913279624	0.3333333333333333	M7	M7	True
+Thiram	Center nervous system cancer	1.0	0.3010299956639812	3.0	M7	M7	True
+Thiram	Glioma	1.0	0.3010299956639812	3.0	M7	M7	True
+Titanium	Diabetes mellitus	4.0	0.6989700043360189	-0.5	M3	M3	True
+Titanium	Hyperlipidemia	2.0	0.4771212547196624	0.0	M3	M3	True
+Titanium	Preeclampsia	1.0	0.3010299956639812	-1.0	M3	M3	True
+Tocilizumab	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Tofacitinib	Osteoporosis	1.0	0.3010299956639812	3.0	M3	M3	True
+Toluene	Asthma	1.0	0.3010299956639812	1.0	M3	M4	False
+Toluene	Diabetes mellitus	6.0	0.8450980400142568	2.333333333333333	M3	M3	True
+Toluene	End-stage renal disease	1.0	0.3010299956639812	1.0	M3	M2	False
+Toluene	Hypertension	1.0	0.3010299956639812	-3.0	M3	M3	True
+Toluene	Leukemia	3.0	0.6020599913279624	2.333333333333333	M3	M3	True
+Toluene	Multiple myeloma	1.0	0.3010299956639812	1.0	M3	M2	False
+Toluene	Systemic lupus erythematosus	1.0	0.3010299956639812	1.0	M3	M4	False
+Toluene	Urinary bladder cancer	1.0	0.3010299956639812	3.0	M3	M2	False
+Toluene/xylene	End-stage renal disease	1.0	0.3010299956639812	3.0	M2	M2	True
+Toxaphene	End-stage renal disease	1.0	0.3010299956639812	-1.0	M2	M2	True
+Toxaphene	Prostate cancer	1.0	0.3010299956639812	0.0	M2	M2	True
+Toxaphene	Renal cell carcinoma	1.0	0.3010299956639812	-1.0	M2	M2	True
+Toxaphene	Rheumatoid arthritis	2.0	0.4771212547196624	2.0	M2	M2	True
+Triazine	Anencephaly	1.0	0.3010299956639812	-1.0	M5	M5	True
+Triazine	Congenital heart disease	1.0	0.3010299956639812	1.0	M5	M4	False
+Triazine	Spina Bifida	1.0	0.3010299956639812	1.0	M5	M5	True
+Trichloramine	Asthma	1.0	0.3010299956639812	3.0	M4	M4	True
+Trichloroacetic acid	Cleft lip	1.0	0.3010299956639812	1.0	M5	M5	True
+Trichloroacetic acid	Cleft palate	1.0	0.3010299956639812	1.0	M5	M5	True
+Trichloroethylene	Asthma	4.0	0.6989700043360189	0.0	M2	M4	False
+Trichloroethylene	Bladder cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Trichloroethylene	Breast cancer	1.0	0.3010299956639812	3.0	M2	M1	False
+Trichloroethylene	Breast carcinoma	1.0	0.3010299956639812	3.0	M2	M2	True
+Trichloroethylene	Congenital heart disease	1.0	0.3010299956639812	1.0	M2	M4	False
+Trichloroethylene	End-stage renal disease	1.0	0.3010299956639812	3.0	M2	M2	True
+Trichloroethylene	Kidney cancer	3.0	0.6020599913279624	3.0	M2	M3	False
+Trichloroethylene	Leukemia	1.0	0.3010299956639812	-3.0	M2	M3	False
+Trichloroethylene	Lung cancer	1.0	0.3010299956639812	1.0	M2	M2	True
+Trichloroethylene	Multiple myeloma	2.0	0.4771212547196624	2.0	M2	M2	True
+Trichloroethylene	Testicular cancer	1.0	0.3010299956639812	3.0	M2	M1	False
+Triclocarban	Ovarian cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Triclopyr	Prostate cancer	2.0	0.4771212547196624	-3.0	M2	M2	True
+Triclosan	Ankylosing spondylitis	1.0	0.3010299956639812	1.0	M1	M1	True
+Triclosan	Breast cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Triclosan	Ovarian cancer	1.0	0.3010299956639812	-1.0	M1	M1	True
+Triclosan	Polycystic ovary syndrome	7.0	0.9030899869919436	1.285714285714286	M1	M1	True
+Triclosan	Uterine cancer	1.0	0.3010299956639812	1.0	M1	M1	True
+Trifluralin	End-stage renal disease	1.0	0.3010299956639812	-1.0	M2	M2	True
+Trifluralin	Multiple myeloma	2.0	0.4771212547196624	0.0	M2	M2	True
+Trifluralin	Renal cell carcinoma	1.0	0.3010299956639812	1.0	M2	M2	True
+Trifluralin	Rheumatoid arthritis	1.0	0.3010299956639812	1.0	M2	M2	True
+Trivalent Chromium	Lung cancer	1.0	0.3010299956639812	0.0	M2	M2	True
+Uranium	Breast cancer	1.0	0.3010299956639812	3.0	M3	M1	False
+Uranium	Chronic kidney disease	1.0	0.3010299956639812	3.0	M3	M4	False
+Uranium	Hyperlipidemia	2.0	0.4771212547196624	1.0	M3	M3	True
+Uranium	Preeclampsia	1.0	0.3010299956639812	-1.0	M3	M3	True
+Urea	Anencephaly	1.0	0.3010299956639812	0.0	M5	M5	True
+Urea	Spina Bifida	1.0	0.3010299956639812	1.0	M5	M5	True
+Uric acid	Chronic kidney disease	1.0	0.3010299956639812	3.0	M4	M4	True
+Valproic acid	Cleft palate	1.0	0.3010299956639812	3.0	M5	M5	True
+Vanadium	Asthma	1.0	0.3010299956639812	-1.0	M3	M4	False
+Vanadium	Diabetes mellitus	9.0	1.0	1.222222222222222	M3	M3	True
+Vinyl chloride	Breast cancer	1.0	0.3010299956639812	3.0	M6	M1	False
+Vinyl chloride	Cirrhosis of liver	10.0	1.0413926851582251	2.4	M6	M6	True
+Vinyl chloride	Hepatocellular carcinoma	9.0	1.0	2.777777777777778	M6	M6	True
+Vinyl chloride	Lung cancer	10.0	1.0413926851582251	0.0	M6	M2	False
+Vinyl chloride	Renal cell carcinoma	1.0	0.3010299956639812	-1.0	M6	M2	False
+Vitavax	Multiple myeloma	1.0	0.3010299956639812	-1.0	M2	M2	True
+Wolfram	Hyperlipidemia	2.0	0.4771212547196624	0.0	M3	M3	True
+Wolfram	Preeclampsia	1.0	0.3010299956639812	1.0	M3	M3	True
+Xylene	End-stage renal disease	1.0	0.3010299956639812	1.0	M2	M2	True
+Xylene	Multiple myeloma	1.0	0.3010299956639812	1.0	M2	M2	True
+Xylene	Systemic lupus erythematosus	1.0	0.3010299956639812	-1.0	M2	M4	False
+Xylene	Urinary bladder cancer	1.0	0.3010299956639812	3.0	M2	M2	True
+Zinc	Hypertension	1.0	0.3010299956639812	3.0	M3	M3	True
+Zinc	Preeclampsia	1.0	0.3010299956639812	-1.0	M3	M3	True
+Zinc	Prostate cancer	1.0	0.3010299956639812	-1.0	M3	M2	False
+Zinc	Spina Bifida	1.0	0.3010299956639812	1.0	M3	M5	False
+Zinc	Type 2 Diabetes	1.0	0.3010299956639812	3.0	M3	M3	True
+bisphenol AF	Polycystic ovary syndrome	9.0	1.0	3.0	M1	M1	True
+m-Xylene	Diabetes mellitus	6.0	0.8450980400142568	2.333333333333333	M3	M3	True
+n-PFHxS	Polycystic ovary syndrome	5.0	0.7781512503836436	-0.2	M1	M1	True
+n-PFOS	Polycystic ovary syndrome	5.0	0.7781512503836436	1.8	M1	M1	True
+o-Xylene	Diabetes mellitus	6.0	0.8450980400142568	2.333333333333333	M3	M3	True
+o-Xylene	Leukemia	1.0	0.3010299956639812	1.0	M3	M3	True
+p-Dichlorobenzene	Asthma	1.0	0.3010299956639812	3.0	M3	M4	False
+p-Dichlorobenzene	Leukemia	1.0	0.3010299956639812	1.0	M3	M3	True
+p-Xylene	Diabetes mellitus	6.0	0.8450980400142568	2.333333333333333	M3	M3	True
+p-Xylene	Leukemia	1.0	0.3010299956639812	1.0	M3	M3	True
+t,t-Muconic acid	Diabetes mellitus	2.0	0.4771212547196624	3.0	M3	M3	True
+t-Nonachlor	Breast cancer	4.0	0.6989700043360189	-1.0	M1	M1	True
+t-Nonachlor	Endometriosis	4.0	0.6989700043360189	1.0	M1	M1	True
+t-Nonachlor	Hyperuricemia	1.0	0.3010299956639812	3.0	M1	M1	True
+t-Nonachlor	Obesity	2.0	0.4771212547196624	0.0	M1	M1	True
+t-Nonachlor	Polycystic ovary syndrome	8.0	0.9542425094393248	0.125	M1	M1	True
+t-Nonachlor	Prostate cancer	3.0	0.6020599913279624	0.3333333333333333	M1	M2	False
+t-PFOS	Polycystic ovary syndrome	2.0	0.4771212547196624	3.0	M1	M1	True
+α-Hexachlorocyclohexane	Hyperlipidemia	2.0	0.4771212547196624	1.0	M3	M3	True
+β-Hexachlorocyclohexane	Breast cancer	11.0	1.0791812460476249	-0.1818181818181818	M1	M1	True
+β-Hexachlorocyclohexane	Endometriosis	7.0	0.9030899869919436	0.7142857142857143	M1	M1	True
+β-Hexachlorocyclohexane	Hyperlipidemia	2.0	0.4771212547196624	0.0	M1	M3	False
+β-Hexachlorocyclohexane	Hyperuricemia	1.0	0.3010299956639812	1.0	M1	M1	True
+β-Hexachlorocyclohexane	Obesity	2.0	0.4771212547196624	2.0	M1	M1	True
+β-Hexachlorocyclohexane	Polycystic ovary syndrome	12.0	1.1139433523068367	0.8333333333333334	M1	M1	True
+β-Hexachlorocyclohexane	Prostate cancer	4.0	0.6989700043360189	1.0	M1	M2	False
+γ-Hexachlorocyclohexane	Endometriosis	1.0	0.3010299956639812	3.0	M2	M1	False
+γ-Hexachlorocyclohexane	Hypertension	1.0	0.3010299956639812	-1.0	M2	M3	False
+γ-Hexachlorocyclohexane	Multiple myeloma	3.0	0.6020599913279624	1.0	M2	M2	True
+γ-Hexachlorocyclohexane	Prostate cancer	2.0	0.4771212547196624	1.0	M2	M2	True
+γ-Hexachlorocyclohexane	Renal cell carcinoma	1.0	0.3010299956639812	0.0	M2	M2	True
+γ-Hexachlorocyclohexane	Rheumatoid arthritis	2.0	0.4771212547196624	1.0	M2	M2	True
+Ｍanganese	ADHD	1.0	0.3010299956639812	1.0	M3	M3	True
+Ｍanganese	Autism	1.0	0.3010299956639812	-1.0	M3	M4	False
+Ｍanganese	Chronic kidney disease	1.0	0.3010299956639812	-3.0	M3	M4	False
+Ｍanganese	Diabetes mellitus	4.0	0.6989700043360189	1.0	M3	M3	True
+Ｍanganese	Fatty liver	1.0	0.3010299956639812	-3.0	M3	M1	False
+Ｍanganese	Hyperuricemia	3.0	0.6020599913279624	0.3333333333333333	M3	M1	False
+Ｍanganese	Osteoporosis	2.0	0.4771212547196624	0.0	M3	M3	True
+Ｍanganese	Parkinson	3.0	0.6020599913279624	1.0	M3	M3	True
+Ｍanganese	Preeclampsia	1.0	0.3010299956639812	1.0	M3	M3	True
+Ｍanganese	Prostate cancer	1.0	0.3010299956639812	-1.0	M3	M2	False
+Ｍanganese	Retinopathy	2.0	0.4771212547196624	-1.0	M3	M3	True
+Ｍanganese	Type 2 Diabetes	1.0	0.3010299956639812	3.0	M3	M3	True

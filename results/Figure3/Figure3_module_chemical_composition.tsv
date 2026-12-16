@@ -1,0 +1,79 @@
+community	category	n_chemicals	chemical_fraction	rank
+M1	Ambient air pollutants	2	0.011695906432748537	12
+M1	Antimicrobial agents	3	0.017543859649122806	10
+M1	Bisphenols and analogues	9	0.05263157894736842	7
+M1	Brominated flame retardants(BFR)	7	0.04093567251461988	8
+M1	Heavy metals / Metalloids	2	0.011695906432748537	13
+M1	Industrial chemicals	16	0.0935672514619883	4
+M1	Organochlorines(OCPs)	28	0.16374269005847952	2
+M1	Others	1	0.005847953216374269	16
+M1	PAHs	11	0.06432748538011696	6
+M1	PCBs	42	0.24561403508771928	1
+M1	PFAS	24	0.14035087719298245	3
+M1	Pesticide metabolite	5	0.029239766081871343	9
+M1	Pesticides – Herbicide	2	0.011695906432748537	14
+M1	Pesticides – Other	2	0.011695906432748537	15
+M1	Pharmaceuticals	1	0.005847953216374269	17
+M1	Phthalates(PAEs)	13	0.07602339181286549	5
+M1	Volatile organic compounds(VOC)	3	0.017543859649122806	11
+M2	Ambient air pollutants	1	0.006711409395973154	12
+M2	Chlorinated paraffins (CPs)	2	0.013422818791946308	10
+M2	Heavy metals / Metalloids	2	0.013422818791946308	11
+M2	Industrial chemicals	21	0.14093959731543623	2
+M2	Organochlorines(OCPs)	13	0.087248322147651	4
+M2	Others	3	0.020134228187919462	9
+M2	Pesticide metabolite	1	0.006711409395973154	13
+M2	Pesticides – Fungicide	5	0.03355704697986577	7
+M2	Pesticides – Herbicide	52	0.348993288590604	1
+M2	Pesticides – Insecticide	21	0.14093959731543623	3
+M2	Pesticides – Other	1	0.006711409395973154	14
+M2	Pharmaceuticals	11	0.0738255033557047	5
+M2	Phthalates(PAEs)	1	0.006711409395973154	15
+M2	Solvents	4	0.026845637583892617	8
+M2	Volatile organic compounds(VOC)	11	0.0738255033557047	6
+M3	Ambient air pollutants	1	0.00980392156862745	8
+M3	Biotoxins	1	0.00980392156862745	9
+M3	Chlorinated paraffins (CPs)	1	0.00980392156862745	10
+M3	Heavy metals / Metalloids	25	0.24509803921568626	2
+M3	Industrial chemicals	13	0.12745098039215685	4
+M3	Organochlorines(OCPs)	4	0.0392156862745098	6
+M3	PAHs	8	0.0784313725490196	5
+M3	Pharmaceuticals	32	0.3137254901960784	1
+M3	Phthalates(PAEs)	2	0.0196078431372549	7
+M3	Volatile organic compounds(VOC)	15	0.14705882352941177	3
+M4	Ambient air pollutants	10	0.14285714285714285	2
+M4	Antibiotics	1	0.014285714285714285	11
+M4	Brominated flame retardants(BFR)	6	0.08571428571428572	3
+M4	Disinfection by-products (DBPs)	2	0.02857142857142857	8
+M4	Heavy metals / Metalloids	5	0.07142857142857142	5
+M4	Industrial chemicals	24	0.34285714285714286	1
+M4	PAHs	1	0.014285714285714285	12
+M4	PCBs	1	0.014285714285714285	13
+M4	Pesticide metabolite	5	0.07142857142857142	6
+M4	Pesticides – Fungicide	2	0.02857142857142857	9
+M4	Pharmaceuticals	6	0.08571428571428572	4
+M4	Phthalates(PAEs)	4	0.05714285714285714	7
+M4	Solvents	1	0.014285714285714285	14
+M4	Volatile organic compounds(VOC)	2	0.02857142857142857	10
+M5	Disinfection by-products (DBPs)	8	0.25	1
+M5	Industrial chemicals	6	0.1875	2
+M5	Others	1	0.03125	8
+M5	Pesticide metabolite	1	0.03125	9
+M5	Pesticides – Fungicide	2	0.0625	6
+M5	Pesticides – Herbicide	3	0.09375	4
+M5	Pesticides – Insecticide	2	0.0625	7
+M5	Pharmaceuticals	6	0.1875	3
+M5	Volatile organic compounds(VOC)	3	0.09375	5
+M6	Biotoxins	9	0.36	2
+M6	Industrial chemicals	2	0.08	3
+M6	PFAS	1	0.04	4
+M6	Pharmaceuticals	12	0.48	1
+M6	Volatile organic compounds(VOC)	1	0.04	5
+M7	Ambient air pollutants	1	0.06666666666666667	4
+M7	Biotoxins	1	0.06666666666666667	5
+M7	Pesticides – Fungicide	4	0.26666666666666666	2
+M7	Pesticides – Herbicide	3	0.2	3
+M7	Pesticides – Insecticide	5	0.3333333333333333	1
+M7	Volatile organic compounds(VOC)	1	0.06666666666666667	6
+M8	PFAS	1	0.3333333333333333	2
+M8	Pesticide metabolite	2	0.6666666666666666	1

@@ -1,0 +1,2 @@
+iso3,country,studies,capacity_raw,capacity_score,gbd_need,pm25_need,need_score,research_attention,research_gap,high_capacity,high_need,high_gap
+IRQ,Iraq,0,3.0188675208799016,0.7679558011049724,0.6077348066298343,0.9337016574585635,0.7707182320441989,0.0,1.0,True,True,True

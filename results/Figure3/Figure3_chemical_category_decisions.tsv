@@ -1,0 +1,79 @@
+community	category	n_chemicals	module_total_chemicals	fraction_original	percentage_original	keep_in_this_module	decision	category_final
+M1	Ambient air pollutants	2	171	0.011695906432748537	1.1695906432748537	False	Others: <5% in this module	Others
+M1	Antimicrobial agents	3	171	0.017543859649122806	1.7543859649122806	False	Others: <5% in this module	Others
+M1	Bisphenols and analogues	9	171	0.05263157894736842	5.263157894736842	True	Keep: >=5% in this module	Bisphenols and analogues
+M1	Brominated flame retardants(BFR)	7	171	0.04093567251461988	4.093567251461988	False	Others: <5% in this module	Others
+M1	Heavy metals / Metalloids	2	171	0.011695906432748537	1.1695906432748537	False	Others: <5% in this module	Others
+M1	Industrial chemicals	16	171	0.0935672514619883	9.35672514619883	True	Keep: >=5% in this module	Industrial chemicals
+M1	Organochlorines(OCPs)	28	171	0.16374269005847952	16.374269005847953	True	Keep: >=5% in this module	Organochlorines(OCPs)
+M1	Others	1	171	0.005847953216374269	0.5847953216374269	False	Others: <5% in this module	Others
+M1	PAHs	11	171	0.06432748538011696	6.432748538011696	True	Keep: >=5% in this module	PAHs
+M1	PCBs	42	171	0.24561403508771928	24.561403508771928	True	Keep: >=5% in this module	PCBs
+M1	PFAS	24	171	0.14035087719298245	14.035087719298245	True	Keep: >=5% in this module	PFAS
+M1	Pesticide metabolite	5	171	0.029239766081871343	2.923976608187134	False	Others: <5% in this module	Others
+M1	Pesticides – Herbicide	2	171	0.011695906432748537	1.1695906432748537	False	Others: <5% in this module	Others
+M1	Pesticides – Other	2	171	0.011695906432748537	1.1695906432748537	False	Others: <5% in this module	Others
+M1	Pharmaceuticals	1	171	0.005847953216374269	0.5847953216374269	False	Others: <5% in this module	Others
+M1	Phthalates(PAEs)	13	171	0.07602339181286549	7.602339181286549	True	Keep: >=5% in this module	Phthalates(PAEs)
+M1	Volatile organic compounds(VOC)	3	171	0.017543859649122806	1.7543859649122806	False	Others: <5% in this module	Others
+M2	Ambient air pollutants	1	149	0.006711409395973154	0.6711409395973155	False	Others: <5% in this module	Others
+M2	Chlorinated paraffins (CPs)	2	149	0.013422818791946308	1.342281879194631	False	Others: <5% in this module	Others
+M2	Heavy metals / Metalloids	2	149	0.013422818791946308	1.342281879194631	False	Others: <5% in this module	Others
+M2	Industrial chemicals	21	149	0.14093959731543623	14.093959731543624	True	Keep: >=5% in this module	Industrial chemicals
+M2	Organochlorines(OCPs)	13	149	0.087248322147651	8.724832214765101	True	Keep: >=5% in this module	Organochlorines(OCPs)
+M2	Others	3	149	0.020134228187919462	2.013422818791946	False	Others: <5% in this module	Others
+M2	Pesticide metabolite	1	149	0.006711409395973154	0.6711409395973155	False	Others: <5% in this module	Others
+M2	Pesticides – Fungicide	5	149	0.03355704697986577	3.3557046979865772	False	Others: <5% in this module	Others
+M2	Pesticides – Herbicide	52	149	0.348993288590604	34.899328859060404	True	Keep: >=5% in this module	Pesticides – Herbicide
+M2	Pesticides – Insecticide	21	149	0.14093959731543623	14.093959731543624	True	Keep: >=5% in this module	Pesticides – Insecticide
+M2	Pesticides – Other	1	149	0.006711409395973154	0.6711409395973155	False	Others: <5% in this module	Others
+M2	Pharmaceuticals	11	149	0.0738255033557047	7.38255033557047	True	Keep: >=5% in this module	Pharmaceuticals
+M2	Phthalates(PAEs)	1	149	0.006711409395973154	0.6711409395973155	False	Others: <5% in this module	Others
+M2	Solvents	4	149	0.026845637583892617	2.684563758389262	False	Others: <5% in this module	Others
+M2	Volatile organic compounds(VOC)	11	149	0.0738255033557047	7.38255033557047	True	Keep: >=5% in this module	Volatile organic compounds(VOC)
+M3	Ambient air pollutants	1	102	0.00980392156862745	0.9803921568627451	False	Others: <5% in this module	Others
+M3	Biotoxins	1	102	0.00980392156862745	0.9803921568627451	False	Others: <5% in this module	Others
+M3	Chlorinated paraffins (CPs)	1	102	0.00980392156862745	0.9803921568627451	False	Others: <5% in this module	Others
+M3	Heavy metals / Metalloids	25	102	0.24509803921568626	24.509803921568626	True	Keep: >=5% in this module	Heavy metals / Metalloids
+M3	Industrial chemicals	13	102	0.12745098039215685	12.745098039215685	True	Keep: >=5% in this module	Industrial chemicals
+M3	Organochlorines(OCPs)	4	102	0.0392156862745098	3.9215686274509802	False	Others: <5% in this module	Others
+M3	PAHs	8	102	0.0784313725490196	7.8431372549019605	True	Keep: >=5% in this module	PAHs
+M3	Pharmaceuticals	32	102	0.3137254901960784	31.372549019607842	True	Keep: >=5% in this module	Pharmaceuticals
+M3	Phthalates(PAEs)	2	102	0.0196078431372549	1.9607843137254901	False	Others: <5% in this module	Others
+M3	Volatile organic compounds(VOC)	15	102	0.14705882352941177	14.705882352941178	True	Keep: >=5% in this module	Volatile organic compounds(VOC)
+M4	Ambient air pollutants	10	70	0.14285714285714285	14.285714285714285	True	Keep: >=5% in this module	Ambient air pollutants
+M4	Antibiotics	1	70	0.014285714285714285	1.4285714285714286	False	Others: <5% in this module	Others
+M4	Brominated flame retardants(BFR)	6	70	0.08571428571428572	8.571428571428571	True	Keep: >=5% in this module	Brominated flame retardants(BFR)
+M4	Disinfection by-products (DBPs)	2	70	0.02857142857142857	2.857142857142857	False	Others: <5% in this module	Others
+M4	Heavy metals / Metalloids	5	70	0.07142857142857142	7.142857142857142	True	Keep: >=5% in this module	Heavy metals / Metalloids
+M4	Industrial chemicals	24	70	0.34285714285714286	34.285714285714285	True	Keep: >=5% in this module	Industrial chemicals
+M4	PAHs	1	70	0.014285714285714285	1.4285714285714286	False	Others: <5% in this module	Others
+M4	PCBs	1	70	0.014285714285714285	1.4285714285714286	False	Others: <5% in this module	Others
+M4	Pesticide metabolite	5	70	0.07142857142857142	7.142857142857142	True	Keep: >=5% in this module	Pesticide metabolite
+M4	Pesticides – Fungicide	2	70	0.02857142857142857	2.857142857142857	False	Others: <5% in this module	Others
+M4	Pharmaceuticals	6	70	0.08571428571428572	8.571428571428571	True	Keep: >=5% in this module	Pharmaceuticals
+M4	Phthalates(PAEs)	4	70	0.05714285714285714	5.714285714285714	True	Keep: >=5% in this module	Phthalates(PAEs)
+M4	Solvents	1	70	0.014285714285714285	1.4285714285714286	False	Others: <5% in this module	Others
+M4	Volatile organic compounds(VOC)	2	70	0.02857142857142857	2.857142857142857	False	Others: <5% in this module	Others
+M5	Disinfection by-products (DBPs)	8	32	0.25	25.0	True	Keep: >=5% in this module	Disinfection by-products (DBPs)
+M5	Industrial chemicals	6	32	0.1875	18.75	True	Keep: >=5% in this module	Industrial chemicals
+M5	Others	1	32	0.03125	3.125	False	Others: <5% in this module	Others
+M5	Pesticide metabolite	1	32	0.03125	3.125	False	Others: <5% in this module	Others
+M5	Pesticides – Fungicide	2	32	0.0625	6.25	True	Keep: >=5% in this module	Pesticides – Fungicide
+M5	Pesticides – Herbicide	3	32	0.09375	9.375	True	Keep: >=5% in this module	Pesticides – Herbicide
+M5	Pesticides – Insecticide	2	32	0.0625	6.25	True	Keep: >=5% in this module	Pesticides – Insecticide
+M5	Pharmaceuticals	6	32	0.1875	18.75	True	Keep: >=5% in this module	Pharmaceuticals
+M5	Volatile organic compounds(VOC)	3	32	0.09375	9.375	True	Keep: >=5% in this module	Volatile organic compounds(VOC)
+M6	Biotoxins	9	25	0.36	36.0	True	Keep: >=5% in this module	Biotoxins
+M6	Industrial chemicals	2	25	0.08	8.0	True	Keep: >=5% in this module	Industrial chemicals
+M6	PFAS	1	25	0.04	4.0	False	Others: <5% in this module	Others
+M6	Pharmaceuticals	12	25	0.48	48.0	True	Keep: >=5% in this module	Pharmaceuticals
+M6	Volatile organic compounds(VOC)	1	25	0.04	4.0	False	Others: <5% in this module	Others
+M7	Ambient air pollutants	1	15	0.06666666666666667	6.666666666666667	True	Keep: >=5% in this module	Ambient air pollutants
+M7	Biotoxins	1	15	0.06666666666666667	6.666666666666667	True	Keep: >=5% in this module	Biotoxins
+M7	Pesticides – Fungicide	4	15	0.26666666666666666	26.666666666666668	True	Keep: >=5% in this module	Pesticides – Fungicide
+M7	Pesticides – Herbicide	3	15	0.2	20.0	True	Keep: >=5% in this module	Pesticides – Herbicide
+M7	Pesticides – Insecticide	5	15	0.3333333333333333	33.33333333333333	True	Keep: >=5% in this module	Pesticides – Insecticide
+M7	Volatile organic compounds(VOC)	1	15	0.06666666666666667	6.666666666666667	True	Keep: >=5% in this module	Volatile organic compounds(VOC)
+M8	PFAS	1	3	0.3333333333333333	33.33333333333333	True	Keep: >=5% in this module	PFAS
+M8	Pesticide metabolite	2	3	0.6666666666666666	66.66666666666666	True	Keep: >=5% in this module	Pesticide metabolite
